@@ -29,20 +29,20 @@ jobs:
       - name: Crawl and export
         run: |
           mkdir -p export
-          python superpsx_ps4.py -o export/SuperPSX-scraped.json
+          python superpsx_ps4.py -o export/SuperPSX.json
       - name: Store catalog
-        if: ${{ !cancelled() && hashFiles('export/SuperPSX-scraped.json') != '' }}
+        if: ${{ !cancelled() && hashFiles('export/SuperPSX.json') != '' }}
         uses: actions/upload-artifact@v4
         with:
-          name: SuperPSX-scraped
-          path: export/SuperPSX-scraped.json
+          name: SuperPSX
+          path: export/SuperPSX.json
           if-no-files-found: error
       - name: Publish catalog to the default branch
         run: |
           node - <<'JS'
           const fs = require('node:fs');
           const { validateCatalog } = require('./superpsx_registry_validate.cjs');
-          const result = validateCatalog(fs.readFileSync('export/SuperPSX-scraped.json', 'utf8'));
+          const result = validateCatalog(fs.readFileSync('export/SuperPSX.json', 'utf8'));
           if (!result.ok) {
             for (const { path, message } of result.errors) console.error(`${path}: ${message}`);
             if (result.moreErrors) console.error(`Additional validation errors: ${result.moreErrors}`);
@@ -50,8 +50,8 @@ jobs:
           }
           console.log(`Validated ${result.titles} titles`);
           JS
-          cp export/SuperPSX-scraped.json SuperPSX-scraped.json
-          git add -- SuperPSX-scraped.json
+          cp export/SuperPSX.json SuperPSX.json
+          git add -- SuperPSX.json
           if git diff --cached --quiet; then
             exit 0
           fi
