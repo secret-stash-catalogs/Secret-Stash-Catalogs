@@ -158,7 +158,7 @@ def catalog_json(catalog):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("input", type=Path)
-    parser.add_argument("-o", "--output", type=Path, default=Path("SuperPSX-scraped.json"))
+    parser.add_argument("-o", "--output", type=Path, default=Path("SuperPSX.json"))
     parser.add_argument("--reference", type=Path, help="Optional catalog for matching missing title IDs by URL.")
     args = parser.parse_args()
     data = json.loads(args.input.read_text(encoding="utf-8"))
