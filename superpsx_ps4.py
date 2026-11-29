@@ -182,7 +182,7 @@ def main():
         if last_request is not None:
             time.sleep(max(0, args.delay - (time.monotonic() - last_request)))
         last_request = time.monotonic()
-        request = Request(url, headers={"User-Agent": "SuperPSX-PS4-Exporter/1.0"})
+        request = Request(url)
         with urlopen(request, timeout=25) as response:
             if not site_url(response.geturl()):
                 raise ValueError("Redirect to an external website")
