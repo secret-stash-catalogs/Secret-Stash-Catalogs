@@ -15,6 +15,10 @@ from superpsx_secret_stash import catalog_json, convert_catalog
 
 
 BASE = "https://www.superpsx.com"
+USER_AGENT = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
 CATALOGS = (
     f"{BASE}/category/ps4/ps4-games-free/",
     f"{BASE}/category/ps4/ps4-ported-games/",
@@ -182,7 +186,7 @@ def main():
         if last_request is not None:
             time.sleep(max(0, args.delay - (time.monotonic() - last_request)))
         last_request = time.monotonic()
-        request = Request(url)
+        request = Request(url, headers={"User-Agent": USER_AGENT})
         with urlopen(request, timeout=25) as response:
             if not site_url(response.geturl()):
                 raise ValueError("Redirect to an external website")
