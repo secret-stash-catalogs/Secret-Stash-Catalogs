@@ -1,0 +1,18 @@
+{
+  "((mediatype:software OR mediatype:data) AND (ps4 OR fpkg OR \"PlayStation 4\")) OR subject:PS4 OR subject:FPKG OR title:\"PS4 PKG\" OR format:PKG OR identifier:ps4* OR identifier:cusa*": {
+    "after": "ps4-fpkg-collection-9.00-part004",
+    "retry": [
+      "ps4-fpkg-collection-9.00-part004",
+      "ps4-fpkg-collection-9.00-part02",
+      "libretro-thumbnails_archive",
+      "emulationstation-assets",
+      "minecraft-stuff_202603",
+      "ps-4-retroarch-usbpart-1",
+      "ps-4-theme-pack",
+      "ps4-fpkg-collection",
+      "ps4-fpkg-collection-9.00-part0003"
+    ],
+    "since": null,
+    "until": "2026-12-11T17:58:23Z"
+  }
+}

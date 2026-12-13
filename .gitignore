@@ -1,0 +1,5 @@
+# Local IA-S3 keys for archive_org_ps4.py
+.env
+__pycache__/
+# Original PNGs from the packages; the catalog uses the JPEG copies
+archive-org/images/*.png

@@ -1,0 +1,80 @@
+name: Internet Archive catalog
+
+'on':
+  schedule:
+    - cron: '43 4 * * *'
+      timezone: Europe/Amsterdam
+  workflow_dispatch:
+    inputs:
+      item:
+        description: Archive.org item identifier (empty for normal discovery)
+        type: string
+        required: false
+      since:
+        description: 'Optional start date in UTC (YYYY-MM-DD), for a separate scan'
+        type: string
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: archive-org-catalog
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install Pillow
+        run: python3 -m pip install --quiet pillow
+      - name: Discover and inspect packages
+        id: scan
+        env:
+          ARCHIVE_ITEM: ${{ inputs.item }}
+          ARCHIVE_SINCE: ${{ inputs.since }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          IA_S3_ACCESS_KEY: ${{ secrets.IA_S3_ACCESS_KEY }}
+          IA_S3_SECRET_KEY: ${{ secrets.IA_S3_SECRET_KEY }}
+        run: |
+          args=(--max-items 250 --seconds 7200)
+          if [[ -n "$ARCHIVE_ITEM" ]]; then
+            args+=(--item "$ARCHIVE_ITEM")
+          fi
+          if [[ -n "$ARCHIVE_SINCE" ]]; then
+            args+=(--since "$ARCHIVE_SINCE")
+          fi
+          if [[ "${{ github.event.repository.private }}" == 'false' ]]; then
+            args+=(--asset-url "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$DEFAULT_BRANCH/archive-org")
+          fi
+          python3 -u archive_org_ps4.py "${args[@]}"
+      - name: Publish new packages and scan progress
+        run: |
+          git add -- Internet-Archive.json
+          if [[ -d archive-org ]]; then
+            git add -- archive-org
+          fi
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update Internet Archive catalog'
+          git pull --rebase
+          git push
+      - name: Continue the historical scan
+        if: steps.scan.outputs.continue_history == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: gh workflow run archive-org-nightly.yml --ref "$DEFAULT_BRANCH"
