@@ -442046,7 +442046,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Metro%20Exodus%20%5BCUSA11408%5D%20%5B1.08%5D%20%5B%2B2%20DLC%5D.part1.rar/%5BCUSA11408%5D%5BMetro%20Exodus%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Metro Exodus [CUSA11408] [1.08] [+2 DLC].part1.rar/[CUSA11408][Metro Exodus][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -442089,7 +442089,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Metro%20Exodus%20%5BCUSA11408%5D%20%5B1.08%5D%20%5B%2B2%20DLC%5D.part1.rar/DLC%2F%5BCUSA11408%5D%5BMetro%20Exodus%20-%20The%20Two%20Colonels%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Metro Exodus [CUSA11408] [1.08] [+2 DLC].part1.rar/DLC/[CUSA11408][Metro Exodus - The Two Colonels][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -442116,7 +442116,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Metro%20Exodus%20%5BCUSA11408%5D%20%5B1.08%5D%20%5B%2B2%20DLC%5D.part2.rar/%5BCUSA11408%5D%5BMetro%20Exodus%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Metro Exodus [CUSA11408] [1.08] [+2 DLC].part2.rar/[CUSA11408][Metro Exodus][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -442239,7 +442239,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Metro%20Redux%20%5BCUSA00683%5D%20%5B1.02%5D.rar/%5BCUSA00683%5D%5BMetro%20Redux%5D%5BPatch%5D%5B1.02%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Metro Redux [CUSA00683] [1.02].rar/[CUSA00683][Metro Redux][Patch][1.02].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444202,7 +444202,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BMini%20Game%20Masters%20Skin%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Mini Game Masters Skin Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444210,7 +444210,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BMoana%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Moana Character Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444288,7 +444288,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BPattern%20Texture%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Pattern Texture Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444401,7 +444401,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BRedstone%20Specialists%20Skin%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Redstone Specialists Skin Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444409,7 +444409,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BSkin%20Pack%201%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Skin Pack 1][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444452,7 +444452,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BSkin%20Pack%203%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Skin Pack 3][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444460,7 +444460,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BSkyrim%20Mash-Up%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Skyrim Mash-Up Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444468,7 +444468,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BSolo%20-%20A%20Star%20Wars%20Story%20Skin%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Solo - A Star Wars Story Skin Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444546,7 +444546,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BStar%20Wars%20Rebels%20Skin%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Star Wars Rebels Skin Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444589,7 +444589,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BSteampunk%20Texture%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Steampunk Texture Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444597,7 +444597,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BSteven%20Universe%20Mash-Up%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Steven Universe Mash-Up Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444605,7 +444605,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BStory%20Mode%20Skin%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Story Mode Skin Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444613,7 +444613,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BStranger%20Things%20Skin%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Stranger Things Skin Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444621,7 +444621,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BStrangers%20-%20Biome%20Settlers%203%20Skin%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Strangers - Biome Settlers 3 Skin Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444629,7 +444629,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BSuper%20Cute%20Texture%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Super Cute Texture Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444637,7 +444637,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BThe%20Incredibles%20Skin%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][The Incredibles Skin Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444645,7 +444645,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BThe%20Nightmare%20Before%20Christmas%20Mash-Up%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][The Nightmare Before Christmas Mash-Up Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444653,7 +444653,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BThe%20Simpsons%20Skin%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][The Simpsons Skin Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444661,7 +444661,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BToy%20Story%20Mash-Up%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Toy Story Mash-Up Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444669,7 +444669,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Minecraft%20PlayStation4%20Edition%20%5BCUSA00265%5D%20%5B3.12%5D%20%5B%2B73%20DLC%5D.rar/DLC%2F%5BCUSA00265%5D%5BVillains%20Skin%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Minecraft PlayStation4 Edition [CUSA00265] [3.12] [+73 DLC].rar/DLC/[CUSA00265][Villains Skin Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444748,7 +444748,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NARUTO%20SHIPPUDEN%20Ultimate%20Ninja%20STORM%204%20%5BCUSA02412%5D%20%5B1.11%5D.rar/%5BCUSA02412%5D%5BNARUTO%20SHIPPUDEN%E2%84%A2%20-%20Ultimate%20Ninja%C2%AE%20STORM%204%5D%5BPatch%5D%5B1.11%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NARUTO SHIPPUDEN Ultimate Ninja STORM 4 [CUSA02412] [1.11].rar/[CUSA02412][NARUTO SHIPPUDEN™ - Ultimate Ninja® STORM 4][Patch][1.11].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444791,7 +444791,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Necromunda%20Hired%20Gun%20%5BCUSA25453%5D%20%5B1.09%5D%20%5B%2B4%20DLC%5D.rar/%5BCUSA25453%5D%5BNecromunda%20-%20Hired%20Gun%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Necromunda Hired Gun [CUSA25453] [1.09] [+4 DLC].rar/[CUSA25453][Necromunda - Hired Gun][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -444799,7 +444799,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Necromunda%20Hired%20Gun%20%5BCUSA25453%5D%20%5B1.09%5D%20%5B%2B4%20DLC%5D.rar/%5BCUSA25453%5D%5BNecromunda%20-%20Hired%20Gun%5D%5BPatch%5D%5B1.09%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Necromunda Hired Gun [CUSA25453] [1.09] [+4 DLC].rar/[CUSA25453][Necromunda - Hired Gun][Patch][1.09].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445042,7 +445042,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Need%20for%20Speed%20Heat%20%5BCUSA15081%5D%20%5B1.06%5D%20%5B%2B4%20DLC%5D.rar/%5BCUSA15081%5D%5BNeed%20for%20Speed%E2%84%A2%20Heat%5D%5BPatch%5D%5B1.06%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Need for Speed Heat [CUSA15081] [1.06] [+4 DLC].rar/[CUSA15081][Need for Speed™ Heat][Patch][1.06].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445297,7 +445297,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NieRAutomata%20%5BCUSA04480%5D%20%5B1.06%5D%20%5B%2B11%20DLC%5D.rar/%5BCUSA04480%5D%5BNieR%20-Automata%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NieRAutomata [CUSA04480] [1.06] [+11 DLC].rar/[CUSA04480][NieR -Automata][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445305,7 +445305,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NieRAutomata%20%5BCUSA04480%5D%20%5B1.06%5D%20%5B%2B11%20DLC%5D.rar/%5BCUSA04480%5D%5BNieR%20-Automata%5D%5BPatch%5D%5B1.06%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NieRAutomata [CUSA04480] [1.06] [+11 DLC].rar/[CUSA04480][NieR -Automata][Patch][1.06].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445348,7 +445348,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NieRAutomata%20%5BCUSA04480%5D%20%5B1.06%5D%20%5B%2B11%20DLC%5D.rar/DLC%2F%5BCUSA04480%5D%5BCardboard%20Pod%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NieRAutomata [CUSA04480] [1.06] [+11 DLC].rar/DLC/[CUSA04480][Cardboard Pod Skin][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445356,7 +445356,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NieRAutomata%20%5BCUSA04480%5D%20%5B1.06%5D%20%5B%2B11%20DLC%5D.rar/DLC%2F%5BCUSA04480%5D%5BGrimoire%20Weiss%20Pod%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NieRAutomata [CUSA04480] [1.06] [+11 DLC].rar/DLC/[CUSA04480][Grimoire Weiss Pod][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445364,7 +445364,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NieRAutomata%20%5BCUSA04480%5D%20%5B1.06%5D%20%5B%2B11%20DLC%5D.rar/DLC%2F%5BCUSA04480%5D%5BMachine%20Mask%20Accessory%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NieRAutomata [CUSA04480] [1.06] [+11 DLC].rar/DLC/[CUSA04480][Machine Mask Accessory][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445372,7 +445372,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NieRAutomata%20%5BCUSA04480%5D%20%5B1.06%5D%20%5B%2B11%20DLC%5D.rar/DLC%2F%5BCUSA04480%5D%5BPlay%20System%20Pod%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NieRAutomata [CUSA04480] [1.06] [+11 DLC].rar/DLC/[CUSA04480][Play System Pod Skin][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445380,7 +445380,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NieRAutomata%20%5BCUSA04480%5D%20%5B1.06%5D%20%5B%2B11%20DLC%5D.rar/DLC%2F%5BCUSA04480%5D%5BRetro%20Black%20Pod%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NieRAutomata [CUSA04480] [1.06] [+11 DLC].rar/DLC/[CUSA04480][Retro Black Pod Skin][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445388,7 +445388,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NieRAutomata%20%5BCUSA04480%5D%20%5B1.06%5D%20%5B%2B11%20DLC%5D.rar/DLC%2F%5BCUSA04480%5D%5BRetro%20Grey%20Pod%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NieRAutomata [CUSA04480] [1.06] [+11 DLC].rar/DLC/[CUSA04480][Retro Grey Pod Skin][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445396,7 +445396,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NieRAutomata%20%5BCUSA04480%5D%20%5B1.06%5D%20%5B%2B11%20DLC%5D.rar/DLC%2F%5BCUSA04480%5D%5BRetro%20Purple%20Pod%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NieRAutomata [CUSA04480] [1.06] [+11 DLC].rar/DLC/[CUSA04480][Retro Purple Pod Skin][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445404,7 +445404,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NieRAutomata%20%5BCUSA04480%5D%20%5B1.06%5D%20%5B%2B11%20DLC%5D.rar/DLC%2F%5BCUSA04480%5D%5BRetro%20Red%20Pod%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NieRAutomata [CUSA04480] [1.06] [+11 DLC].rar/DLC/[CUSA04480][Retro Red Pod Skin][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445412,7 +445412,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NieRAutomata%20%5BCUSA04480%5D%20%5B1.06%5D%20%5B%2B11%20DLC%5D.rar/DLC%2F%5BCUSA04480%5D%5BRetro%20White%20Pod%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NieRAutomata [CUSA04480] [1.06] [+11 DLC].rar/DLC/[CUSA04480][Retro White Pod Skin][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445420,7 +445420,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/NieRAutomata%20%5BCUSA04480%5D%20%5B1.06%5D%20%5B%2B11%20DLC%5D.rar/DLC%2F%5BCUSA04480%5D%5Bamazarashi%20Head%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "NieRAutomata [CUSA04480] [1.06] [+11 DLC].rar/DLC/[CUSA04480][amazarashi Head][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -445596,7 +445596,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/ONE%20PIECE%20PIRATE%20WARRIORS%204%20%5BCUSA17196%5D%20%5B1.81%5D%20%5B%2B24%20DLC%5D.rar/%5BCUSA17196%5D%5BONE%20PIECE%20-%20PIRATE%20WARRIORS%204%5D%5BPatch%5D%5B1.81%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "ONE PIECE PIRATE WARRIORS 4 [CUSA17196] [1.81] [+24 DLC].rar/[CUSA17196][ONE PIECE - PIRATE WARRIORS 4][Patch][1.81].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -446581,7 +446581,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%202%20%5BCUSA09193%5D%20%5B1.07%5D%20%5B%2B12%20DLC%5D.rar/%5BCUSA09193%5D%5BRESIDENT%20EVIL%202%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 2 [CUSA09193] [1.07] [+12 DLC].rar/[CUSA09193][RESIDENT EVIL 2][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -446589,7 +446589,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%202%20%5BCUSA09193%5D%20%5B1.07%5D%20%5B%2B12%20DLC%5D.rar/%5BCUSA09193%5D%5BRESIDENT%20EVIL%202%5D%5BPatch%5D%5B1.07%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 2 [CUSA09193] [1.07] [+12 DLC].rar/[CUSA09193][RESIDENT EVIL 2][Patch][1.07].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -446918,20 +446918,96 @@
     "title_id": "CUSA09193"
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%202%20%5BCUSA09193%5D%20%5B1.07%5D%20%5B%2B12%20DLC%5D.rar/DLC%2F%5BCUSA09193%5D%5BDeluxe%20Weapon%20-%20%E2%80%9CSamurai%20Edge%20-%20Chris%20Model%E2%80%9C%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
-    "error": "The read operation timed out",
-    "failures": 1,
+    "archive": "RESIDENT EVIL 2 [CUSA09193] [1.07] [+12 DLC].rar",
     "filename": "RESIDENT EVIL 2 [CUSA09193] [1.07] [+12 DLC].rar/DLC/[CUSA09193][Deluxe Weapon - “Samurai Edge - Chris Model“][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0102-CUSA09193_00-BH20000GUNDLC003",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 8519680
+    },
+    "images": {
+      "cover": "images/c490b49d3721fc5e92431771effab7fb946e10622c210007993ee80121931676.jpg"
+    },
     "item": "ps4-fpkg-collection-9.00-part004",
-    "result": "failed",
-    "size": 8519680
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0102-CUSA09193_00-BH20000GUNDLC003",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20180921,img0_l0_size=9,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Deluxe Weapon: \"Samurai Edge - Chris Model\"",
+      "TITLE_00": "特別武器 「サムライエッジ・クリスモデル」",
+      "TITLE_02": "Arme spéciale : \"Samurai Edge - Chris\"",
+      "TITLE_03": "Arma de lujo: \"Samurai Edge - Modelo de Chris\"",
+      "TITLE_04": "Deluxe-Waffe: \"Samurai Edge - Chris' Modell\"",
+      "TITLE_05": "Arma deluxe: \"Samurai Edge - Chris\"",
+      "TITLE_08": "Премиум-оружие «Клинок самурая — модель Криса»",
+      "TITLE_09": "디럭스 무기: \"사무라이 엣지 - 크리스 모델\"",
+      "TITLE_10": "豪華武器：「武士之刃 - 克里斯型」",
+      "TITLE_11": "豪华武器：“武士之刃 - 克里斯型”",
+      "TITLE_16": "Broń Deluxe: „Miecz samurajski — model Chris”",
+      "TITLE_17": "Arma Deluxe: \"Samurai Edge - Modelo do Chris\"",
+      "TITLE_ID": "CUSA09193",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 8519680,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA09193"
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%202%20%5BCUSA09193%5D%20%5B1.07%5D%20%5B%2B12%20DLC%5D.rar/DLC%2F%5BCUSA09193%5D%5BDeluxe%20Weapon%20-%20%E2%80%9CSamurai%20Edge%20-%20Jill%20Model%E2%80%9C%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
-    "error": "The read operation timed out",
-    "failures": 1,
+    "archive": "RESIDENT EVIL 2 [CUSA09193] [1.07] [+12 DLC].rar",
     "filename": "RESIDENT EVIL 2 [CUSA09193] [1.07] [+12 DLC].rar/DLC/[CUSA09193][Deluxe Weapon - “Samurai Edge - Jill Model“][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0102-CUSA09193_00-BH20000GUNDLC002",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 8454144
+    },
+    "images": {
+      "cover": "images/d2c7319da5aa8475ec449f05e6892e505222121729cb4b6a294af62562b80bfa.jpg"
+    },
     "item": "ps4-fpkg-collection-9.00-part004",
-    "result": "failed",
-    "size": 8454144
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0102-CUSA09193_00-BH20000GUNDLC002",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20180922,img0_l0_size=9,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Deluxe Weapon: \"Samurai Edge - Jill Model\"",
+      "TITLE_00": "特別武器 「サムライエッジ・ジルモデル」",
+      "TITLE_02": "Arme spéciale : \"Samurai Edge - Jill\"",
+      "TITLE_03": "Arma de lujo: \"Samurai Edge - Modelo de Jill\"",
+      "TITLE_04": "Deluxe-Waffe: \"Samurai Edge - Jills Modell\"",
+      "TITLE_05": "Arma deluxe: \"Samurai Edge - Jill\"",
+      "TITLE_08": "Премиум-оружие «Клинок самурая — модель Джилл»",
+      "TITLE_09": "디럭스 무기: \"사무라이 엣지 - 질 모델\"",
+      "TITLE_10": "豪華武器：「武士之刃 - 吉兒型」",
+      "TITLE_11": "豪华武器：“武士之刃 - 姬尔型”",
+      "TITLE_16": "Broń Deluxe: „Miecz samurajski — model Jill”",
+      "TITLE_17": "Arma Deluxe: \"Samurai Edge - Modelo da Jill\"",
+      "TITLE_ID": "CUSA09193",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 8454144,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA09193"
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%202%20%5BCUSA09193%5D%20%5B1.07%5D%20%5B%2B12%20DLC%5D.rar/DLC%2F%5BCUSA09193%5D%5BLeon%20Costume%20-%20%E2%80%9C%2798%E2%80%9C%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "archive": "RESIDENT EVIL 2 [CUSA09193] [1.07] [+12 DLC].rar",
@@ -447143,7 +447219,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%203%20%5BCUSA14168%5D%20%5B1.07%5D.rar/%5BCUSA14168%5D%5BRESIDENT%20EVIL%203%5D%5BPatch%5D%5B1.07%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 3 [CUSA14168] [1.07].rar/[CUSA14168][RESIDENT EVIL 3][Patch][1.07].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447227,7 +447303,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%206%20%5BCUSA03840%5D%20%5B1.01%5D.rar/%5BCUSA03840%5D%5BRESIDENT%20EVIL%206%5D%5BPatch%5D%5B1.01%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 6 [CUSA03840] [1.01].rar/[CUSA03840][RESIDENT EVIL 6][Patch][1.01].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447322,7 +447398,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/%5BCUSA03842%5D%5BRESIDENT%20EVIL%207%20biohazard%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/[CUSA03842][RESIDENT EVIL 7 biohazard][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447330,7 +447406,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/%5BCUSA03842%5D%5BRESIDENT%20EVIL%207%20biohazard%5D%5BPatch%5D%5B1.11%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/[CUSA03842][RESIDENT EVIL 7 biohazard][Patch][1.11].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447373,7 +447449,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5B%E3%80%8CBanned%20Footage%20Vol.1%E3%80%8D-%20%E2%80%9CNightmare%E2%80%9C%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][「Banned Footage Vol.1」- “Nightmare“][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447381,7 +447457,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5B%E3%80%8CBanned%20Footage%20Vol.2%E3%80%8D-%20%E2%80%9C21%E2%80%9C%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][「Banned Footage Vol.2」- “21“][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447389,7 +447465,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5B%E3%80%8CBanned%20Footage%20Vol.2%E3%80%8D-%20%E2%80%9CDaughters%E2%80%9C%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][「Banned Footage Vol.2」- “Daughters“][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447397,7 +447473,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BAttack%20Coin%20%26%20Madhouse%20Mode%20Unlock%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][Attack Coin & Madhouse Mode Unlock][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447405,7 +447481,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BDefense%20Coin%20%26%20Madhouse%20Mode%20Unlock%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][Defense Coin & Madhouse Mode Unlock][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447413,7 +447489,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BEnd%20of%20Zoe%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][End of Zoe][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447421,7 +447497,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BInstinct%20Coin%20%26%20Madhouse%20Mode%20Unlock%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][Instinct Coin & Madhouse Mode Unlock][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447429,7 +447505,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BNot%20a%20Hero%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][Not a Hero][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447437,7 +447513,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BReload%20Coin%20%26%20Madhouse%20Mode%20Unlock%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][Reload Coin & Madhouse Mode Unlock][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -447445,19 +447521,59 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BSurvival%20Pack%20-%20Action%20Set%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][Survival Pack - Action Set][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
     "size": 3538944
   },
-  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BSurvival%20Pack%20-%20Chem%20Fluid%20Set%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BSurvival%20Pack%20-%20Burner%20Set%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
     "failures": 1,
+    "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][Survival Pack - Burner Set][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 15204352
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BSurvival%20Pack%20-%20Chem%20Fluid%20Set%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 2,
     "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][Survival Pack - Chem Fluid Set][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
     "size": 14024704
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BSurvival%20Pack%20-%20Handgun%20Set%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][Survival Pack - Handgun Set][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 14745600
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BSurvival%20Pack%20-%20Recovery%20Set%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][Survival Pack - Recovery Set][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 14876672
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BSurvival%20Pack%20-%20Shotgun%20Set%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][Survival Pack - Shotgun Set][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 14876672
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/RESIDENT%20EVIL%207%20biohazard%20%5BCUSA03842%5D%20%5B1.11%5D%20%5B%2B17%20DLC%5D.rar/DLC%2F%5BCUSA03842%5D%5BUniversal%20Coin%20%26%20Madhouse%20Mode%20Unlock%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "RESIDENT EVIL 7 biohazard [CUSA03842] [1.11] [+17 DLC].rar/DLC/[CUSA03842][Universal Coin & Madhouse Mode Unlock][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 11534336
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Ratchet%20%26%20Clank%20%5BCUSA01047%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.rar": {
     "filename": "Ratchet & Clank [CUSA01047] [1.09] [+1 DLC].rar",
@@ -447550,6 +447666,14 @@
     "status": "cataloged",
     "system_firmware": "2.50",
     "title_id": "CUSA01047"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Ratchet%20%26%20Clank%20%5BCUSA01047%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA01047%5D%5BRatchet%20%26%20Clank%E2%84%A2%5D%5BPatch%5D%5B1.09%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Ratchet & Clank [CUSA01047] [1.09] [+1 DLC].rar/[CUSA01047][Ratchet & Clank™][Patch][1.09].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 134545408
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Ratchet%20%26%20Clank%20%5BCUSA01047%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.rar/DLC%2F%5BCUSA01047%5D%5BRatchet%20%26%20Clank%20-%20Bouncer%20Preorder%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "archive": "Ratchet & Clank [CUSA01047] [1.09] [+1 DLC].rar",
@@ -447668,6 +447792,14 @@
     "status": "cataloged",
     "system_firmware": "10.50",
     "title_id": "CUSA36842"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Red%20Dead%20Redemption%20%5BCUSA36842%5D%20%5B1.04%5D.rar/%5BCUSA36842%5D%5BRed%20Dead%20Redemption%5D%5BPatch%5D%5B1.04%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Red Dead Redemption [CUSA36842] [1.04].rar/[CUSA36842][Red Dead Redemption][Patch][1.04].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 567476224
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Red%20Dead%20Redemption%202%20%5BCUSA03041%5D%20%5B1.32%5D%20%5B%2B2%20DLC%5D.part1.rar": {
     "filename": "Red Dead Redemption 2 [CUSA03041] [1.32] [+2 DLC].part1.rar",
@@ -448103,6 +448235,22 @@
     "sha1": "211e92b2c74493fa4b05b95ef22bc4a5c648c0a7",
     "size": "42135883694"
   },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/%5BCUSA33388%5D%5BResident%20Evil%204%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/[CUSA33388][Resident Evil 4][Game][1.00].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 26151813120
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/%5BCUSA33388%5D%5BResident%20Evil%204%5D%5BPatch%5D%5B1.12%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/[CUSA33388][Resident Evil 4][Patch][1.12].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 6682509312
+  },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5B%27Original%20Ver.%27%20Soundtrack%20Swap%5D%5BAddon%5D.pkg": {
     "archive": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar",
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388]['Original Ver.' Soundtrack Swap][Addon].pkg",
@@ -448137,6 +448285,206 @@
     "status": "cataloged",
     "system_firmware": null,
     "title_id": "CUSA33388"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BAttach%C3%A9%20Case%20-%20%27Classic%27%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Attaché Case - 'Classic'][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 10223616
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BAttach%C3%A9%20Case%20-%20%27Gold%27%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Attaché Case - 'Gold'][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BCharm%20-%20%27Green%20Herb%27%5D%5BAddon%5D.pkg": {
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Charm - 'Green Herb'][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BCharm%20-%20%27Handgun%20Ammo%27%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Charm - 'Handgun Ammo'][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BDeluxe%20Weapon%20-%20%27Sentinel%20Nine%27%5D%5BAddon%5D.pkg": {
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Deluxe Weapon - 'Sentinel Nine'][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 2752512
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BDeluxe%20Weapon%20-%20%27Skull%20Shaker%27%5D%5BAddon%5D.pkg": {
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Deluxe Weapon - 'Skull Shaker'][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 3276800
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BLeon%20%26%20Ashley%20Costumes%20-%20%27Casual%27%5D%5BAddon%5D.pkg": {
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Leon & Ashley Costumes - 'Casual'][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 102367232
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BLeon%20%26%20Ashley%20Costumes%20-%20%27Romantic%27%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Leon & Ashley Costumes - 'Romantic'][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 93585408
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BLeon%20Accessory%20-%20%27Sunglasses%20%28Sporty%29%27%5D%5BAddon%5D.pkg": {
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Leon Accessory - 'Sunglasses (Sporty)'][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 3276800
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BLeon%20Costume%20%26%20Filter%20-%20%27Hero%27%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Leon Costume & Filter - 'Hero'][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 83230720
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BLeon%20Costume%20%26%20Filter%20-%20%27Villain%27%5D%5BAddon%5D.pkg": {
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Leon Costume & Filter - 'Villain'][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 98762752
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BSeparate%20Ways%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Separate Ways][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 6979977216
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BThe%20Mercenaries%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][The Mercenaries][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BTreasure%20Map%20-%20Expansion%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Treasure Map - Expansion][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 9568256
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x1%20%28A%29%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x1 (A)][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 11075584
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x1%20%28B%29%5D%5BAddon%5D.pkg": {
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x1 (B)][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 11075584
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x1%20%28C%29%5D%5BAddon%5D.pkg": {
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x1 (C)][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 11075584
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x1%20%28D%29%5D%5BAddon%5D.pkg": {
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x1 (D)][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 11075584
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x1%20%28E%29%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x1 (E)][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 11075584
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x1%20%28F%29%5D%5BAddon%5D.pkg": {
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x1 (F)][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 11075584
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x3%20%28A%29%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x3 (A)][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 11075584
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x3%20%28B%29%5D%5BAddon%5D.pkg": {
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x3 (B)][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 11075584
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x3%20%28C%29%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x3 (C)][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 11075584
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x3%20%28D%29%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x3 (D)][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 11075584
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x5%20%28A%29%5D%5BAddon%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x5 (A)][Addon].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 11075584
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%205%20%5BCUSA04284%5D%20%5B1.00%5D.rar": {
     "filename": "Resident Evil 5 [CUSA04284] [1.00].rar",
@@ -448203,6 +448551,68 @@
     "status": "cataloged",
     "system_firmware": "4.50",
     "title_id": "CUSA04284"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar": {
+    "filename": "Resident Evil Village [CUSA18008] [1.13] [+5 DLC].rar",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "md5": "2c897d37b22192c43cb370d69aaeb534",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/%5BCUSA18008%5D%5BResident%20Evil%20Village%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA18008][Resident Evil Village][Game][1.00].pkg",
+        "size": 28310306816
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/%5BCUSA18008%5D%5BResident%20Evil%20Village%5D%5BPatch%5D%5B1.14%5D.pkg": {
+        "name": "[CUSA18008][Resident Evil Village][Patch][1.14].pkg",
+        "size": 1185153024
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/%5BCUSA18008%5D%5BStreet%20Wolf%20Outfit%5D%5BGame%5D%5B%5D.pkg": {
+        "name": "[CUSA18008][Street Wolf Outfit][Game][].pkg",
+        "size": 64290816
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/DLC%2F%5BCUSA18008%5D%5BExtra%20Content%20Shop%20All%20Access%20Voucher%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA18008][Extra Content Shop All Access Voucher][Addon][]_1_1_1.pkg",
+        "size": 69009408
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/DLC%2F%5BCUSA18008%5D%5BMr.%20Raccoon%20Weapon%20Parts%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA18008][Mr. Raccoon Weapon Parts][Addon][]_1_1_1.pkg",
+        "size": 2031616
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/DLC%2F%5BCUSA18008%5D%5BSurvival%20Resource%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA18008][Survival Resource Pack][Addon][]_1_1_1.pkg",
+        "size": 1179648
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/DLC%2F%5BCUSA18008%5D%5BTrauma%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA18008][Trauma Pack][Addon][]_1_1_1.pkg",
+        "size": 105447424
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/DLC%2F%5BCUSA18008%5D%5BWinters%27%20Expansion%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA18008][Winters' Expansion][Addon][]_1_1_1.pkg",
+        "size": 7485784064
+      }
+    },
+    "mtime": "1794264832",
+    "result": "archive",
+    "sha1": "99386349bcdf9990d1898a38015be79d801879c2",
+    "size": "38428796372"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Rise%20of%20the%20Tomb%20Raider%20%5BCUSA05794%5D%20%5B1.06%5D.rar": {
+    "filename": "Rise of the Tomb Raider [CUSA05794] [1.06].rar",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "md5": "753ccc2cf0025b50a846e33a102c6552",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Rise%20of%20the%20Tomb%20Raider%20%5BCUSA05794%5D%20%5B1.06%5D.rar/%5BCUSA05794%5D%5BRise%20of%20the%20Tomb%20Raider%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA05794][Rise of the Tomb Raider][Game][1.00].pkg",
+        "size": 14210564096
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Rise%20of%20the%20Tomb%20Raider%20%5BCUSA05794%5D%20%5B1.06%5D.rar/%5BCUSA05794%5D%5BRise%20of%20the%20Tomb%20Raider%5D%5BPatch%5D%5B1.06%5D.pkg": {
+        "name": "[CUSA05794][Rise of the Tomb Raider][Patch][1.06].pkg",
+        "size": 1230766080
+      }
+    },
+    "mtime": "1794267817",
+    "result": "archive",
+    "sha1": "ae9f203172772a2cf10c89fc200c144ec04efc3c",
+    "size": "15944150587"
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/STAR%20WARS%20Jedi%20Survivor%20%5BCUSA33778%5D%20%5B1.03%5D.part1.rar": {
     "filename": "STAR WARS Jedi Survivor [CUSA33778] [1.03].part1.rar",
@@ -448492,6 +448902,14 @@
     "system_firmware": "2.50",
     "title_id": "CUSA02509"
   },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Saint%20Seiya%20Soldiers%20Soul%20%5BCUSA02509%5D%20%5B1.02%5D.rar/%5BCUSA02509%5D%5BSaint%20Seiya%20-%20Soldiers%27%20Soul%5D%5BPatch%5D%5B1.02%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Saint Seiya Soldiers Soul [CUSA02509] [1.02].rar/[CUSA02509][Saint Seiya - Soldiers' Soul][Patch][1.02].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 104398848
+  },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sekiro%20Shadows%20Die%20Twice%20%5BCUSA13801%5D%20%5B1.06%5D.rar": {
     "filename": "Sekiro Shadows Die Twice [CUSA13801] [1.06].rar",
     "item": "ps4-fpkg-collection-9.00-part004",
@@ -448563,6 +448981,14 @@
     "status": "cataloged",
     "system_firmware": "5.50",
     "title_id": "CUSA13801"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sekiro%20Shadows%20Die%20Twice%20%5BCUSA13801%5D%20%5B1.06%5D.rar/%5BCUSA13801%5D%5BSekiro%E2%84%A2%20-%20Shadows%20Die%20Twice%5D%5BPatch%5D%5B1.06%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Sekiro Shadows Die Twice [CUSA13801] [1.06].rar/[CUSA13801][Sekiro™ - Shadows Die Twice][Patch][1.06].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 4428201984
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Shadow%20of%20the%20Colossus%20%5BCUSA08034%5D%20%5B1.00%5D%20%5B%2B6%20DLC%5D.rar": {
     "filename": "Shadow of the Colossus [CUSA08034] [1.00] [+6 DLC].rar",
@@ -448831,6 +449257,14 @@
     "system_firmware": null,
     "title_id": "CUSA08034"
   },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Shadow%20of%20the%20Colossus%20%5BCUSA08034%5D%20%5B1.00%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA08034%5D%5BSpotted%20Steed%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Shadow of the Colossus [CUSA08034] [1.00] [+6 DLC].rar/DLC/[CUSA08034][Spotted Steed][Addon][]_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 1048576
+  },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Shadow%20of%20the%20Tomb%20Raider%20%5BCUSA10872%5D%20%5B2.01%5D%20%5B%2B1%20DLC%5D.rar": {
     "filename": "Shadow of the Tomb Raider [CUSA10872] [2.01] [+1 DLC].rar",
     "item": "ps4-fpkg-collection-9.00-part004",
@@ -448904,6 +449338,14 @@
     "status": "cataloged",
     "system_firmware": "5.50",
     "title_id": "CUSA10872"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Shadow%20of%20the%20Tomb%20Raider%20%5BCUSA10872%5D%20%5B2.01%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA10872%5D%5BShadow%20of%20the%20Tomb%20Raider%5D%5BPatch%5D%5B2.01%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Shadow of the Tomb Raider [CUSA10872] [2.01] [+1 DLC].rar/[CUSA10872][Shadow of the Tomb Raider][Patch][2.01].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 9764864
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Shadow%20of%20the%20Tomb%20Raider%20%5BCUSA10872%5D%20%5B2.01%5D%20%5B%2B1%20DLC%5D.rar/DLC%2F%5BCUSA10872%5D%5BShadow%20of%20the%20Tomb%20Raider%20DLC%20Definitive%20Edition%20Extra%20Content%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "archive": "Shadow of the Tomb Raider [CUSA10872] [2.01] [+1 DLC].rar",
@@ -449126,6 +449568,14 @@
     "system_firmware": "11.00",
     "title_id": "CUSA44067"
   },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part1.rar/%5BCUSA44067%5D%5BSniper%20Elite%20-%20Resistance%5D%5BPatch%5D%5B1.09%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part1.rar/[CUSA44067][Sniper Elite - Resistance][Patch][1.09].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 22059155456
+  },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part1.rar/DLC%2F%5BCUSA44067%5D%5BSniper%20Elite%20-%20Resistance%20-%20Karabiner%2098%20Rifle%5D%5BAddon%5D%5B%5D.pkg": {
     "archive": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part1.rar",
     "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part1.rar/DLC/[CUSA44067][Sniper Elite - Resistance - Karabiner 98 Rifle][Addon][].pkg",
@@ -449238,6 +449688,14 @@
     "result": "archive",
     "sha1": "8e3b0efd8d996db7556634a026f946b9a4b1ca01",
     "size": "13325079502"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part2.rar/%5BCUSA44067%5D%5BSniper%20Elite%20-%20Resistance%5D%5BPatch%5D%5B1.09%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part2.rar/[CUSA44067][Sniper Elite - Resistance][Patch][1.09].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 22059155456
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part2.rar/DLC%2F%5BCUSA44067%5D%5BSniper%20Elite%20Resistance%20-%20Commando%20Weapon%20and%20Skin%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "archive": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part2.rar",
