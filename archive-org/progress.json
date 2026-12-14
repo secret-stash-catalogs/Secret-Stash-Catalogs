@@ -3,13 +3,13 @@
     "after": "ps4-fpkg-collection-9.00-part004",
     "retry": [
       "ps4-fpkg-collection-9.00-part02",
-      "ps4-fpkg-collection-9.00-part0003",
-      "ps4-fpkg-collection-9.00-part004",
       "libretro-thumbnails_archive",
       "minecraft-stuff_202603",
       "ps-4-retroarch-usbpart-1",
       "ps-4-theme-pack",
-      "ps4-fpkg-collection"
+      "ps4-fpkg-collection",
+      "ps4-fpkg-collection-9.00-part0003",
+      "ps4-fpkg-collection-9.00-part004"
     ],
     "since": null,
     "until": "2026-12-11T17:58:23Z"
