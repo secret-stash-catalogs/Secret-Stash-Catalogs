@@ -449031,7 +449031,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/DLC%2F%5BCUSA18008%5D%5BTrauma%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil Village [CUSA18008] [1.13] [+5 DLC].rar/DLC/[CUSA18008][Trauma Pack][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -449039,7 +449039,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/DLC%2F%5BCUSA18008%5D%5BWinters%27%20Expansion%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil Village [CUSA18008] [1.13] [+5 DLC].rar/DLC/[CUSA18008][Winters' Expansion][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -449119,7 +449119,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Rise%20of%20the%20Tomb%20Raider%20%5BCUSA05794%5D%20%5B1.06%5D.rar/%5BCUSA05794%5D%5BRise%20of%20the%20Tomb%20Raider%5D%5BPatch%5D%5B1.06%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Rise of the Tomb Raider [CUSA05794] [1.06].rar/[CUSA05794][Rise of the Tomb Raider][Patch][1.06].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450315,7 +450315,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part2.rar/DLC%2F%5BCUSA44067%5D%5BSniper%20Elite%20Resistance%20-%20Striking%20Range%20Mission%2C%20Weapons%20and%20Skins%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part2.rar/DLC/[CUSA44067][Sniper Elite Resistance - Striking Range Mission, Weapons and Skins Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450323,7 +450323,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part2.rar/DLC%2F%5BCUSA44067%5D%5BSniper%20Elite%20Resistance%20-%20Target%20F%C3%BChrer%20-%20LIGHTS%2C%20CAMERA%2C%20ACHTUNG%21%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part2.rar/DLC/[CUSA44067][Sniper Elite Resistance - Target Führer - LIGHTS, CAMERA, ACHTUNG!][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450331,7 +450331,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part2.rar/DLC%2F%5BCUSA44067%5D%5BSniper%20Elite%20Resistance%20-%20Vercors%20Vendetta%20Mission%20and%20Weapons%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part2.rar/DLC/[CUSA44067][Sniper Elite Resistance - Vercors Vendetta Mission and Weapons Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450339,7 +450339,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part2.rar/DLC%2F%5BCUSA44067%5D%5BSniper%20Elite%20Resistance%20-%20Wrath%20of%20the%20Resistance%20Weapon%20and%20Skins%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part2.rar/DLC/[CUSA44067][Sniper Elite Resistance - Wrath of the Resistance Weapon and Skins Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450444,7 +450444,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part1.rar/%5BCUSA04868%5D%5BSniper%20Ghost%20Warrior%203%5D%5BPatch%5D%5B1.09%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part1.rar/[CUSA04868][Sniper Ghost Warrior 3][Patch][1.09].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450627,7 +450627,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part1.rar/DLC%2F%5BCUSA04868%5D%5BSniper%20Ghost%20Warrior%203%20The%20Sabotage%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part1.rar/DLC/[CUSA04868][Sniper Ghost Warrior 3 The Sabotage][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450686,7 +450686,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/%5BCUSA04868%5D%5BSniper%20Ghost%20Warrior%203%5D%5BPatch%5D%5B1.09%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/[CUSA04868][Sniper Ghost Warrior 3][Patch][1.09].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450799,7 +450799,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Africa%20Tech%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Africa Tech][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450807,7 +450807,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Copperhead%20Snake%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Copperhead Snake][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450815,7 +450815,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Death%20Pool%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Death Pool][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450823,7 +450823,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Grass%20Wave%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Grass Wave][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450831,7 +450831,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Hexagon%20Ice%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Hexagon Ice][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450839,7 +450839,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Unicamo%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Unicamo][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450981,7 +450981,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%20Contracts%202%20%5BCUSA20373%5D%20%5B1.05%5D.rar/%5BCUSA20373%5D%5BSniper%20Ghost%20Warrior%20Contracts%202%5D%5BPatch%5D%5B1.05%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Sniper Ghost Warrior Contracts 2 [CUSA20373] [1.05].rar/[CUSA20373][Sniper Ghost Warrior Contracts 2][Patch][1.05].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -451066,7 +451066,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sonic%20Racing%20CrossWorlds%20%5BCUSA35016%5D%20%5B1.12%5D.rar/%5BCUSA35016%5D%5BSonic%20Racing%20-%20CrossWorlds%5D%5BPatch%5D%5B1.12%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Sonic Racing CrossWorlds [CUSA35016] [1.12].rar/[CUSA35016][Sonic Racing - CrossWorlds][Patch][1.12].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -451202,7 +451202,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/The%20Callisto%20Protocol%20%5BCUSA27372%5D%20%5B1.26%5D%20%5B%2B8%20DLC%5D.part1.rar/%5BCUSA27372%5D%5BThe%20Callisto%20Protocol%E2%84%A2%5D%5BPatch%5D%5B1.26%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "The Callisto Protocol [CUSA27372] [1.26] [+8 DLC].part1.rar/[CUSA27372][The Callisto Protocol™][Patch][1.26].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -451474,7 +451474,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/The%20Callisto%20Protocol%20%5BCUSA27372%5D%20%5B1.26%5D%20%5B%2B8%20DLC%5D.part2.rar/%5BCUSA27372%5D%5BThe%20Callisto%20Protocol%E2%84%A2%5D%5BPatch%5D%5B1.26%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "The Callisto Protocol [CUSA27372] [1.26] [+8 DLC].part2.rar/[CUSA27372][The Callisto Protocol™][Patch][1.26].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -451642,6 +451642,14 @@
     "status": "cataloged",
     "system_firmware": "6.50",
     "title_id": "CUSA14655"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part1.rar/%5BCUSA14655%5D%5BDRAGON%20BALL%20Z%20-%20KAKAROT%5D%5BPatch%5D%5B2.20%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part1.rar/[CUSA14655][DRAGON BALL Z - KAKAROT][Patch][2.20].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 41347383296
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part1.rar/DLC%2F%5BCUSA14655%5D%5B-%20DAIMA%20-%20Adventure%20Through%20The%20Demon%20Realm%20Pack%20Bonus%5D%5BAddon%5D%5B%5D.pkg": {
     "archive": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part1.rar",
@@ -452075,6 +452083,14 @@
     "sha1": "819be7766d7b6c5a237f693d73b2bc50bdf0f841",
     "size": "20594337275"
   },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part2.rar/%5BCUSA14655%5D%5BDRAGON%20BALL%20Z%20-%20KAKAROT%5D%5BPatch%5D%5B2.20%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar/[CUSA14655][DRAGON BALL Z - KAKAROT][Patch][2.20].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 41347383296
+  },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part2.rar/DLC%2F%5BCUSA14655%5D%5BDragon%20Palace%20Bowl%5D%5BAddon%5D%5B%5D.pkg": {
     "archive": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar",
     "filename": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar/DLC/[CUSA14655][Dragon Palace Bowl][Addon][].pkg",
@@ -452100,6 +452116,251 @@
       "PUBTOOLINFO": "c_date=20230113,c_time=110903,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
       "PUBTOOLVER": 59179008,
       "TITLE": "Dragon Palace Bowl",
+      "TITLE_ID": "CUSA14655",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1114112,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA14655"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part2.rar/DLC%2F%5BCUSA14655%5D%5BEarly%20Access%20to%20Training%20Menu%20-%20Fight%20Against%20the%20Mystical%20Member%20of%20the%20Ginyu%20Force%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar",
+    "filename": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar/DLC/[CUSA14655][Early Access to Training Menu - Fight Against the Mystical Member of the Ginyu Force][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0700-CUSA14655_00-NEWDBZRPG0000003",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1114112
+    },
+    "images": {
+      "cover": "images/84c57ea945848bd6d26f7b1628b1f375d7cc7ea67530380600496a223a3b9094.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0700-CUSA14655_00-NEWDBZRPG0000003",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230113,c_time=110903,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Early Access to Training Menu: Fight Against the Mystical Member of the Ginyu Force",
+      "TITLE_ID": "CUSA14655",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1114112,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA14655"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part2.rar/DLC%2F%5BCUSA14655%5D%5BRough%20Seas%20Sparking%20Pasta%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar",
+    "filename": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar/DLC/[CUSA14655][Rough Seas Sparking Pasta][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0700-CUSA14655_00-NEWDBZRPG0000012",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1114112
+    },
+    "images": {
+      "cover": "images/365c89f1431d8224be09eadbb6de1d8f41cfa7873449c5bea91ab17670845382.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0700-CUSA14655_00-NEWDBZRPG0000012",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230113,c_time=110903,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Rough Seas Sparking Pasta",
+      "TITLE_ID": "CUSA14655",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1114112,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA14655"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part2.rar/DLC%2F%5BCUSA14655%5D%5BSea%20Monster%20Soup%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar",
+    "filename": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar/DLC/[CUSA14655][Sea Monster Soup][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0700-CUSA14655_00-NEWDBZRPG0000008",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1114112
+    },
+    "images": {
+      "cover": "images/c7c967f2535d7b227131a235afe7d0cc433685bdc3493bfbf3fb7abbbd446c38.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0700-CUSA14655_00-NEWDBZRPG0000008",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230113,c_time=110903,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Sea Monster Soup",
+      "TITLE_ID": "CUSA14655",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1114112,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA14655"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part2.rar/DLC%2F%5BCUSA14655%5D%5BSmiling%20Ultra%20Mega%20Roast%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar",
+    "filename": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar/DLC/[CUSA14655][Smiling Ultra Mega Roast][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0700-CUSA14655_00-NEWDBZRPG0000004",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1114112
+    },
+    "images": {
+      "cover": "images/84c57ea945848bd6d26f7b1628b1f375d7cc7ea67530380600496a223a3b9094.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0700-CUSA14655_00-NEWDBZRPG0000004",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230113,c_time=110903,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Smiling Ultra Mega Roast",
+      "TITLE_ID": "CUSA14655",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1114112,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA14655"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part2.rar/DLC%2F%5BCUSA14655%5D%5BSteaming-Hot%20Grilled%20Fish%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar",
+    "filename": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar/DLC/[CUSA14655][Steaming-Hot Grilled Fish][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0700-CUSA14655_00-NEWDBZRPG0000007",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1114112
+    },
+    "images": {
+      "cover": "images/84c57ea945848bd6d26f7b1628b1f375d7cc7ea67530380600496a223a3b9094.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0700-CUSA14655_00-NEWDBZRPG0000007",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230113,c_time=110903,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Steaming-Hot Grilled Fish",
+      "TITLE_ID": "CUSA14655",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1114112,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA14655"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part2.rar/DLC%2F%5BCUSA14655%5D%5BSub%20Story%20%E2%80%9CA%20Competitive%20Party%20with%20Friends%E2%80%9C%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar",
+    "filename": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar/DLC/[CUSA14655][Sub Story “A Competitive Party with Friends“][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0700-CUSA14655_00-NEWDBZRPG0000002",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1114112
+    },
+    "images": {
+      "cover": "images/84c57ea945848bd6d26f7b1628b1f375d7cc7ea67530380600496a223a3b9094.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0700-CUSA14655_00-NEWDBZRPG0000002",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230113,c_time=110903,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Sub Story \"A Competitive Party with Friends\"",
+      "TITLE_ID": "CUSA14655",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1114112,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA14655"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part2.rar/DLC%2F%5BCUSA14655%5D%5BTao%20Pai%20Pai%27s%20Pillar%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar",
+    "filename": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar/DLC/[CUSA14655][Tao Pai Pai's Pillar][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0700-CUSA14655_00-NEWDBZRPG0000001",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1114112
+    },
+    "images": {
+      "cover": "images/bf8ce5ba057875ac01a445c9a33714a8945133725d2f404b13945eb6d10aa891.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0700-CUSA14655_00-NEWDBZRPG0000001",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20200619,c_time=110903,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Tao Pai Pai's Pillar",
       "TITLE_ID": "CUSA14655",
       "VERSION": "01.00"
     },
@@ -452240,6 +452501,14 @@
     "status": "cataloged",
     "system_firmware": "8.00",
     "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/%5BCUSA27305%5D%5BDemon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%5D%5BPatch%5D%5B1.81%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/[CUSA27305][Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles][Patch][1.81].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 25114574848
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BAdditional%20Costume%20Pack%20-%20Kimetsu%20Academy%20Summer%20Uniforms%5D%5BAddon%5D%5B%5D.pkg": {
     "archive": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar",
@@ -452415,6 +452684,70 @@
     "status": "cataloged",
     "system_firmware": null,
     "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BGyutaro%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Gyutaro Character Pack][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1572864
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BIn-game%20%E2%80%9CButterfly%20Mansion%20Patient%20Wear%E2%80%9C%20Costumes%20%28Tanjiro%20Kamado%2C%20Zenitsu%20Agatsuma%2C%20Inosuke%20Hashibira%29%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][In-game “Butterfly Mansion Patient Wear“ Costumes (Tanjiro Kamado, Zenitsu Agatsuma, Inosuke Hashibira)][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1572864
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BInosuke%20Hashibira%20%28Entertainment%20District%29%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Inosuke Hashibira (Entertainment District) Character Pack][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1572864
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BKimetsu%20Points%20%288%2C000%20Points%29%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Kimetsu Points (8,000 Points)][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BNezuko%20Kamado%20%28Advanced%20Demon%20Form%29%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Nezuko Kamado (Advanced Demon Form) Character Pack][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1572864
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BTanjiro%20Kamado%20%28Entertainment%20District%29%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Tanjiro Kamado (Entertainment District) Character Pack][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1572864
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BTengen%20Uzui%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Tengen Uzui Character Pack][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1572864
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BZenitsu%20Agatsuma%20%28Entertainment%20District%29%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Zenitsu Agatsuma (Entertainment District) Character Pack][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1572864
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%202%20%5BCUSA44357%5D%20%5B1.05%5D%20%5B%2B6%20DLC%5D.rar": {
     "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2 [CUSA44357] [1.05] [+6 DLC].rar",
@@ -452860,6 +453193,14 @@
     "system_firmware": "5.00",
     "title_id": "CUSA08344"
   },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Detroit%20Become%20Human%20%5BCUSA08344%5D%20%5B1.08%5D.rar/%5BCUSA08344%5D%5BDetroit%20-%20Become%20Human%E2%84%A2%5D%5BPatch%5D%5B1.08%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Detroit Become Human [CUSA08344] [1.08].rar/[CUSA08344][Detroit - Become Human™][Patch][1.08].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 698417152
+  },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%204%20Special%20Edition%20%5BCUSA01708%5D%20%5B1.00%5D.rar": {
     "filename": "Devil May Cry 4 Special Edition [CUSA01708] [1.00].rar",
     "item": "ps4-fpkg-collection-9.00-part02",
@@ -452932,6 +453273,1410 @@
     "status": "cataloged",
     "system_firmware": "2.50",
     "title_id": "CUSA01708"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar": {
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "69cfc1bb372d3ddb47f659e488157ed4",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/%5BCUSA08161%5D%5BDevil%20May%20Cry%205%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA08161][Devil May Cry 5][Game][1.00].pkg",
+        "size": 31479955456
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/%5BCUSA08161%5D%5BDevil%20May%20Cry%205%5D%5BPatch%5D%5B1.10%5D.pkg": {
+        "name": "[CUSA08161][Devil May Cry 5][Patch][1.10].pkg",
+        "size": 5721686016
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BAltHeroColors%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][AltHeroColors][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BAltHeroinesColors%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][AltHeroinesColors][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BAltStyleRankAnnouncers%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][AltStyleRankAnnouncers][Addon][].pkg",
+        "size": 5439488
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BAltTitleCalls%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][AltTitleCalls][Addon][].pkg",
+        "size": 5767168
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BCavaliereR%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][CavaliereR][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BDMC1BattleTrack3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][DMC1BattleTrack3-Pack][Addon][].pkg",
+        "size": 11206656
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BDMC2BattleTrack3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][DMC2BattleTrack3-Pack][Addon][].pkg",
+        "size": 7471104
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BDMC3BattleTrack3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][DMC3BattleTrack3-Pack][Addon][].pkg",
+        "size": 22872064
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BDMC4BattleTrack3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][DMC4BattleTrack3-Pack][Addon][].pkg",
+        "size": 14942208
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BGerberaGP01%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][GerberaGP01][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BLiveActionCutscenes%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][LiveActionCutscenes][Addon][].pkg",
+        "size": 6567755776
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BMegaBuster%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][MegaBuster][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BMonkeyBusiness%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][MonkeyBusiness][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BPastaBreaker%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][PastaBreaker][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BPlayable%20Character%20-%20Vergil%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][Playable Character - Vergil][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BSuper%20Vergil%20Unlock%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][Super Vergil Unlock][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BSuperCharacter3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][SuperCharacter3-Pack][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BSweetSurrender%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][SweetSurrender][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BTauntTrio%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][TauntTrio][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BVAndVergilAltColors%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][VAndVergilAltColors][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BVergil%20Battle%20Track%204-Pack%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][Vergil Battle Track 4-Pack][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BVergil%20EX%20Provocation%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA08161][Vergil EX Provocation][Addon][].pkg",
+        "size": 1048576
+      }
+    },
+    "mtime": "1792151067",
+    "result": "archive",
+    "sha1": "28988ab393c03dab20f14afc3a46e22697f1d619",
+    "size": "43918356209"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/%5BCUSA08161%5D%5BDevil%20May%20Cry%205%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar",
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/[CUSA08161][Devil May Cry 5][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0102-CUSA08161_00-DMC5000000000001",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 31479955456
+    },
+    "images": {
+      "cover": "images/2c1f8b978a728ea47feaf8c0c87cb2c9edccbe12f6ab4ca677cbac49665a0ff5.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "game",
+    "min_fw": "5.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 545325058,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "EP0102-CUSA08161_00-DMC5000000000001",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20181019,c_time=080903,sdk_ver=05508000,st_type=digital50,snd0_loud=-23.30,img0_l0_size=30022,img0_l1_size=0,img0_sc_ksize=16896,img0_pc_ksize=21184",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SAVE_DATA_TRANSFER_TITLE_ID_LIST": "CUSA13447",
+      "SERVICE_ID_ADDCONT_ADD_1": "EP0102-CUSA01708_00",
+      "SERVICE_ID_ADDCONT_ADD_2": "EP0102-CUSA09263_00",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 89161728,
+      "TITLE": "Devil May Cry 5",
+      "TITLE_ID": "CUSA08161",
+      "VERSION": "01.01"
+    },
+    "result": "ok",
+    "sdk_firmware": "5.50",
+    "size": 31479955456,
+    "status": "cataloged",
+    "system_firmware": "5.50",
+    "title_id": "CUSA08161"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/%5BCUSA08161%5D%5BDevil%20May%20Cry%205%5D%5BPatch%5D%5B1.10%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/[CUSA08161][Devil May Cry 5][Patch][1.10].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 5721686016
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BAltHeroColors%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar",
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][AltHeroColors][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0102-CUSA08161_00-DMC5DLCCOLOR0002",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/2c1f8b978a728ea47feaf8c0c87cb2c9edccbe12f6ab4ca677cbac49665a0ff5.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0102-CUSA08161_00-DMC5DLCCOLOR0002",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20181025,c_time=080903,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "AltHeroColors",
+      "TITLE_00": "EXカラー ヒーローパック (ネロ、ダンテ)",
+      "TITLE_09": "EX 컬러 히어로 팩(네로, 단테)",
+      "TITLE_10": "男角色配色包(Nero、Dante)",
+      "TITLE_11": "男角色配色包(Nero、Dante)",
+      "TITLE_17": "Cores alternativas dos heróis",
+      "TITLE_ID": "CUSA08161",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08161"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BAltHeroinesColors%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar",
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][AltHeroinesColors][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0102-CUSA08161_00-DMC5DLCCOLOR0003",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/2c1f8b978a728ea47feaf8c0c87cb2c9edccbe12f6ab4ca677cbac49665a0ff5.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0102-CUSA08161_00-DMC5DLCCOLOR0003",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20181025,c_time=080903,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "AltHeroinesColors",
+      "TITLE_00": "EXカラー ヒロインパック (ニコ、レディ、トリッシュ)",
+      "TITLE_09": "EX 컬러 히로인 팩(니코, 레이디, 트리쉬)",
+      "TITLE_10": "女角色配色包(Nico、Lady、Trish)",
+      "TITLE_11": "女角色配色包(Nico、Lady、Trish)",
+      "TITLE_17": "Cores alternativas das heroínas",
+      "TITLE_ID": "CUSA08161",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08161"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BAltStyleRankAnnouncers%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar",
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][AltStyleRankAnnouncers][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0102-CUSA08161_00-DMC5DLCVOICE0001",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 5439488
+    },
+    "images": {
+      "cover": "images/2c1f8b978a728ea47feaf8c0c87cb2c9edccbe12f6ab4ca677cbac49665a0ff5.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0102-CUSA08161_00-DMC5DLCVOICE0001",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20181025,c_time=080903,img0_l0_size=6,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "AltStyleRankAnnouncers",
+      "TITLE_00": "EXスタイリッシュランクボイス",
+      "TITLE_09": "EX 스타일리쉬 보이스",
+      "TITLE_17": "Narração Alternativa de Estilo",
+      "TITLE_ID": "CUSA08161",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 5439488,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08161"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BAltTitleCalls%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar",
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][AltTitleCalls][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0102-CUSA08161_00-DMC5DLCVOICE0002",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 5767168
+    },
+    "images": {
+      "cover": "images/2c1f8b978a728ea47feaf8c0c87cb2c9edccbe12f6ab4ca677cbac49665a0ff5.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0102-CUSA08161_00-DMC5DLCVOICE0002",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20181025,c_time=080903,img0_l0_size=6,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "AltTitleCalls",
+      "TITLE_00": "EXタイトルコールボイス",
+      "TITLE_09": "EX 타이틀 콜 보이스",
+      "TITLE_17": "Narração Alternativa de Títulos",
+      "TITLE_ID": "CUSA08161",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 5767168,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08161"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BCavaliereR%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar",
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][CavaliereR][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0102-CUSA08161_00-DMC5DLCCOLOR0001",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/2c1f8b978a728ea47feaf8c0c87cb2c9edccbe12f6ab4ca677cbac49665a0ff5.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0102-CUSA08161_00-DMC5DLCCOLOR0001",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20181025,c_time=080903,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "CavaliereR",
+      "TITLE_00": "キャバリエーレR",
+      "TITLE_08": "Кавалерия R",
+      "TITLE_09": "카발리에 R",
+      "TITLE_ID": "CUSA08161",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08161"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BDMC1BattleTrack3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][DMC1BattleTrack3-Pack][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 11206656
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BDMC2BattleTrack3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][DMC2BattleTrack3-Pack][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 7471104
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BDMC3BattleTrack3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][DMC3BattleTrack3-Pack][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 22872064
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BDMC4BattleTrack3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][DMC4BattleTrack3-Pack][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 14942208
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BGerberaGP01%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][GerberaGP01][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BLiveActionCutscenes%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][LiveActionCutscenes][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 6567755776
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BMegaBuster%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][MegaBuster][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BMonkeyBusiness%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][MonkeyBusiness][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BPastaBreaker%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][PastaBreaker][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BPlayable%20Character%20-%20Vergil%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][Playable Character - Vergil][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BSuper%20Vergil%20Unlock%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][Super Vergil Unlock][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BSuperCharacter3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][SuperCharacter3-Pack][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BSweetSurrender%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][SweetSurrender][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BTauntTrio%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][TauntTrio][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BVAndVergilAltColors%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][VAndVergilAltColors][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BVergil%20Battle%20Track%204-Pack%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][Vergil Battle Track 4-Pack][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BVergil%20EX%20Provocation%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][Vergil EX Provocation][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DreadOut%202%20%5BCUSA29106%5D%20%5B1.00%5D.rar": {
+    "filename": "DreadOut 2 [CUSA29106] [1.00].rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "bcb73a7b896d184aa3097eddcb21f6e8",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DreadOut%202%20%5BCUSA29106%5D%20%5B1.00%5D.rar/%5BCUSA29106%5D%5BDreadOut%202%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA29106][DreadOut 2][Game][1.00].pkg",
+        "size": 10475798528
+      }
+    },
+    "mtime": "1792121814",
+    "result": "archive",
+    "sha1": "fb5bb005498012b678955e039c92b96ad73f447e",
+    "size": "10491903150"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DreadOut%202%20%5BCUSA29106%5D%20%5B1.00%5D.rar/%5BCUSA29106%5D%5BDreadOut%202%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "DreadOut 2 [CUSA29106] [1.00].rar",
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "DreadOut 2 [CUSA29106] [1.00].rar/[CUSA29106][DreadOut 2][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP8925-CUSA29106_00-DREADOUT20000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 10475798528
+    },
+    "images": {
+      "cover": "images/6542d45e9b059413c1f53fe83c5cf7bbb98f1c856dc82f0bdd1705aef408d014.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "game",
+    "min_fw": "7.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388640,
+      "ATTRIBUTE2": 8389632,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "EP8925-CUSA29106_00-DREADOUT20000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "DOWNLOAD_DATA_SIZE_1": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20241015,sdk_ver=05050000,st_type=digital50,img0_l0_size=9991,img0_l1_size=0,img0_sc_ksize=6656,img0_pc_ksize=8256",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 59179008,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 122683392,
+      "TITLE": "DreadOut 2",
+      "TITLE_ID": "CUSA29106",
+      "USER_DEFINED_PARAM_1": 1,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.03"
+    },
+    "result": "ok",
+    "sdk_firmware": "5.05",
+    "size": 10475798528,
+    "status": "cataloged",
+    "system_firmware": "7.50",
+    "title_id": "CUSA29106"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar": {
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "febaf1a706a85222d60810a9cf12596f",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/%5BCUSA12584%5D%5BDying%20Light%202%20-%20Stay%20Human%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA12584][Dying Light 2 - Stay Human][Game][1.00].pkg",
+        "size": 21385248768
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/%5BCUSA12584%5D%5BDying%20Light%202%20-%20Stay%20Human%5D%5BPatch%5D%5B1.53%5D.pkg": {
+        "name": "[CUSA12584][Dying Light 2 - Stay Human][Patch][1.53].pkg",
+        "size": 39051329536
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Brecken%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Brecken Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Chicken%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Chicken Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Deluxe%20Digital%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Deluxe Digital Pack][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Expansion%20Pass%201%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Expansion Pass 1][Addon][]_1_1_1.pkg",
+        "size": 1641611264
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Goodies%20Pack%20-%20Arts%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Goodies Pack - Arts][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Goodies%20Pack%20-%20Soundtrack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Goodies Pack - Soundtrack][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Gunslinger%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Gunslinger Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Hakon%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Hakon Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Halloween%20Clown%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Halloween Clown][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Military%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Military Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Nightrunner%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Nightrunner Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Nimble%20Ninja%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Nimble Ninja Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Nutcracker%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Nutcracker Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20PAYDAY%202%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - PAYDAY 2 Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Plague%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Plague Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Post-Apo%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Post-Apo Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Pre-order%20Bonus%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Pre-order Bonus][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Rahim%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Rahim Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Rais%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Rais Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Savage%20Samurai%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Savage Samurai Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Skullface%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Skullface Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      }
+    },
+    "mtime": "1792185494",
+    "result": "archive",
+    "sha1": "b4345de81789250c0e26a06d4075056cc9ac088a",
+    "size": "53687091200"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Brecken%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Brecken Bundle][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-BRECKENBUNDLE000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/ed53c6ebb2e73d35bc2c15300cd043e066478849b7d2eb673620adaeeff91abd.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-BRECKENBUNDLE000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230202,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 - Brecken Bundle",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Chicken%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Chicken Bundle][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-CHICKENBUNDLE000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/c33dfee54d1b46760bc840978a6b919c417ec8cca7f67cf8c27350577df7789e.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-CHICKENBUNDLE000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230227,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 - Chicken Bundle",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Deluxe%20Digital%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Deluxe Digital Pack][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-DELUXEDITIONPACK",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/7384341dd87b685830c9255e0dbea6b512588fc2acd51dde6556e5f162c809a5.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-DELUXEDITIONPACK",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20220204,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 - Deluxe Digital Pack",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Expansion%20Pass%201%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Expansion Pass 1][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-EXPANSIONPASS001",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1641611264
+    },
+    "images": {
+      "cover": "images/3f551ff425cbb4cffedfee85dba26e9555734b7545ed05963c7adb2ef4001fb7.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-EXPANSIONPASS001",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20221007,img0_l0_size=1566,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=1664",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 - Expansion Pass 1",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1641611264,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Goodies%20Pack%20-%20Arts%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Goodies Pack - Arts][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Goodies%20Pack%20-%20Soundtrack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Goodies Pack - Soundtrack][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Gunslinger%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Gunslinger Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Hakon%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Hakon Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Halloween%20Clown%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Halloween Clown][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Military%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Military Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Nightrunner%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Nightrunner Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar": {
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "d392363395fa25e73994a94334df4d93",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/%5BCUSA12584%5D%5BDying%20Light%202%20-%20Stay%20Human%5D%5BPatch%5D%5B1.53%5D.pkg": {
+        "name": "[CUSA12584][Dying Light 2 - Stay Human][Patch][1.53].pkg",
+        "size": 39051329536
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20The%20Aristocrat%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - The Aristocrat Pack][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20The%20Mercenary%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - The Mercenary Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20The%20Walking%20Dead%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - The Walking Dead Bundle][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Ultimate%20Digital%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 - Ultimate Digital Pack][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20Stay%20Human%20-%20Authority%20Pack%20-%20part%201%E2%81%843%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 Stay Human - Authority Pack - part 1⁄3][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20Stay%20Human%20-%20Authority%20Pack%20-%20part%202%E2%81%843%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 Stay Human - Authority Pack - part 2⁄3][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20Stay%20Human%20-%20Authority%20Pack%20-%20part%203%E2%81%843%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 Stay Human - Authority Pack - part 3⁄3][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20Stay%20Human%20-%20Ronin%20Pack%20-%20part%201%E2%81%843%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 Stay Human - Ronin Pack - part 1⁄3][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20Stay%20Human%20-%20Ronin%20Pack%20-%20part%202%E2%81%843%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 Stay Human - Ronin Pack - part 2⁄3][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20Stay%20Human%20-%20Ronin%20Pack%20-%20part%203%E2%81%843%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA12584][Dying Light 2 Stay Human - Ronin Pack - part 3⁄3][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      }
+    },
+    "mtime": "1792187446",
+    "result": "archive",
+    "sha1": "a6c231dfda767b9fead913a5a1e780649165fe0d",
+    "size": "8519503621"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/%5BCUSA12584%5D%5BDying%20Light%202%20-%20Stay%20Human%5D%5BPatch%5D%5B1.53%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar/[CUSA12584][Dying Light 2 - Stay Human][Patch][1.53].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 39051329536
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20The%20Aristocrat%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar/DLC/[CUSA12584][Dying Light 2 - The Aristocrat Pack][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-DLC1PREORDER0000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/6f14d6e9413c5e15cb8528a40d97a3d74058a72aabf4466c60faa3b274d25b61.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-DLC1PREORDER0000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20221006,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 - The Aristocrat Pack",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20The%20Mercenary%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar/DLC/[CUSA12584][Dying Light 2 - The Mercenary Bundle][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-ARMYBUNDLE000000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/5c8680a2044f4e3c1f17289f944565839c92ddd3a427354425b4475a9be269b1.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-ARMYBUNDLE000000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230711,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 - The Mercenary Bundle",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20The%20Walking%20Dead%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar/DLC/[CUSA12584][Dying Light 2 - The Walking Dead Bundle][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-THEWALKINGDEAD00",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/a30486f6db1634896d925f0db62ae6778272c42603cefbf12f98385afebf129a.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-THEWALKINGDEAD00",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230711,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 - The Walking Dead Bundle",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Ultimate%20Digital%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar/DLC/[CUSA12584][Dying Light 2 - Ultimate Digital Pack][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-ULTIMATEPACK0001",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/99bfee94c062ca1b4c17eff277afc08e7c1bd098c0cccfe92fa48fa16329e878.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-ULTIMATEPACK0001",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20220204,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 - Ultimate Digital Pack",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20Stay%20Human%20-%20Authority%20Pack%20-%20part%201%E2%81%843%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar/DLC/[CUSA12584][Dying Light 2 Stay Human - Authority Pack - part 1⁄3][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-000PEACEKEEPER01",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/e37a28b38bb62cafd637409dddd1af2c5afd2b3935bf6ad8169cf2039019db13.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-000PEACEKEEPER01",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20220119,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 Stay Human: Authority Pack - part 1/3",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20Stay%20Human%20-%20Authority%20Pack%20-%20part%202%E2%81%843%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar/DLC/[CUSA12584][Dying Light 2 Stay Human - Authority Pack - part 2⁄3][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-000PEACEKEEPER02",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/8338861685799c9f75bcd014e13b9c0e460ce08449dceb9dc6f68faa13af9b9f.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-000PEACEKEEPER02",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20220119,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 Stay Human: Authority Pack - part 2/3",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20Stay%20Human%20-%20Authority%20Pack%20-%20part%203%E2%81%843%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar/DLC/[CUSA12584][Dying Light 2 Stay Human - Authority Pack - part 3⁄3][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-000PEACEKEEPER03",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/e57b67ff9f99509c55f9e924aea21c08e452af5a337dd87b4b2dbe8b5fb12e7c.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-000PEACEKEEPER03",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20220119,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 Stay Human: Authority Pack - part 3/3",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20Stay%20Human%20-%20Ronin%20Pack%20-%20part%201%E2%81%843%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar/DLC/[CUSA12584][Dying Light 2 Stay Human - Ronin Pack - part 1⁄3][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-000000SURVIVOR01",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/f587e4d512f1e9f052e931e4e03c47bb7439b2d32a264f182699afcceaea8950.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-000000SURVIVOR01",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20220119,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 Stay Human: Ronin Pack - part 1/3",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20Stay%20Human%20-%20Ronin%20Pack%20-%20part%202%E2%81%843%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar/DLC/[CUSA12584][Dying Light 2 Stay Human - Ronin Pack - part 2⁄3][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-000000SURVIVOR02",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/076cf29c6629c21d8f4cdb1d7176e775011fd37c4e07b7e1702a640c6440d218.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-000000SURVIVOR02",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20220119,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 Stay Human: Ronin Pack - part 2/3",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20Stay%20Human%20-%20Ronin%20Pack%20-%20part%203%E2%81%843%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar",
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar/DLC/[CUSA12584][Dying Light 2 Stay Human - Ronin Pack - part 3⁄3][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3050-CUSA12584_00-000000SURVIVOR03",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/5b37ba15013b8d27a1a3a39726a7ebefc6de0a99c2333b80d5fed899b05ff46f.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3050-CUSA12584_00-000000SURVIVOR03",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20220119,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Dying Light 2 Stay Human: Ronin Pack - part 3/3",
+      "TITLE_ID": "CUSA12584",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12584"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/EA%20SPORTS%20FC%2026%20%5BCUSA52342%5D%20%5B1.05%5D.part1.rar": {
+    "filename": "EA SPORTS FC 26 [CUSA52342] [1.05].part1.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "4acc7a1cf38a834beeb95f20d4527996",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/EA%20SPORTS%20FC%2026%20%5BCUSA52342%5D%20%5B1.05%5D.part1.rar/%5BCUSA52342%5D%5BEA%20SPORTS%20FC%2026%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA52342][EA SPORTS FC 26][Game][1.00].pkg",
+        "size": 15947202560
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/EA%20SPORTS%20FC%2026%20%5BCUSA52342%5D%20%5B1.05%5D.part1.rar/%5BCUSA52342%5D%5BEA%20SPORTS%20FC%2026%5D%5BPatch%5D%5B1.05%5D.pkg": {
+        "name": "[CUSA52342][EA SPORTS FC 26][Patch][1.05].pkg",
+        "size": 64983990272
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/EA%20SPORTS%20FC%2026%20%5BCUSA52342%5D%20%5B1.05%5D.part1.rar/DLC%2F%5BCUSA52342%5D%5BEA%20SPORTS%20FC%2026%20Unlock%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA52342][EA SPORTS FC 26 Unlock][Addon][].pkg",
+        "size": 1048576
+      }
+    },
+    "mtime": "1792199383",
+    "result": "archive",
+    "sha1": "d79a8c70273814b8626bad7fcc604af4b0c1fd5d",
+    "size": "53687091200"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/EA%20SPORTS%20FC%2026%20%5BCUSA52342%5D%20%5B1.05%5D.part1.rar/%5BCUSA52342%5D%5BEA%20SPORTS%20FC%2026%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "EA SPORTS FC 26 [CUSA52342] [1.05].part1.rar",
+    "filename": "EA SPORTS FC 26 [CUSA52342] [1.05].part1.rar/[CUSA52342][EA SPORTS FC 26][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0006-CUSA52342_00-EASPORTSFC2026BG",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 15947202560
+    },
+    "images": {
+      "cover": "images/729d91509e28e186717477f8bf9b6c20a81f321cc72eb9a789d40ede9254e68f.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "game",
+    "min_fw": "12.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 545259552,
+      "ATTRIBUTE2": 41944064,
+      "ATTRIBUTE_EXE": 8,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "UP0006-CUSA52342_00-EASPORTSFC2026BG",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20250811,c_time=080903,sdk_ver=12508000,st_type=digital50,asa=03010000002000000066adc8745792,asa0=00000008,asa8=4d7c7138ad74b02f700e776c84,asa9=098573bfa1d91cc38fa4e97e9d,img0_l0_size=15209,img0_l1_size=0,img0_sc_ksize=11776,img0_pc_ksize=11072",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "UP5498-CUSA15087_00",
+      "SERVICE_ID_ADDCONT_ADD_2": "EP5679-CUSA15082_00",
+      "SERVICE_ID_ADDCONT_ADD_3": "UP0006-PPSA27360_00",
+      "SERVICE_ID_ADDCONT_ADD_4": "HP5395-CUSA15167_00",
+      "SERVICE_ID_ADDCONT_ADD_5": "JP5333-CUSA15166_00",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 307265536,
+      "TITLE": "EA SPORTS FC 26",
+      "TITLE_01": "EA SPORTS FC 26",
+      "TITLE_ID": "CUSA52342",
+      "USER_DEFINED_PARAM_1": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "12.50",
+    "size": 15947202560,
+    "status": "cataloged",
+    "system_firmware": "12.50",
+    "title_id": "CUSA52342"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/EA%20SPORTS%20FC%2026%20%5BCUSA52342%5D%20%5B1.05%5D.part1.rar/%5BCUSA52342%5D%5BEA%20SPORTS%20FC%2026%5D%5BPatch%5D%5B1.05%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "EA SPORTS FC 26 [CUSA52342] [1.05].part1.rar/[CUSA52342][EA SPORTS FC 26][Patch][1.05].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 64983990272
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/EA%20SPORTS%20FC%2026%20%5BCUSA52342%5D%20%5B1.05%5D.part1.rar/DLC%2F%5BCUSA52342%5D%5BEA%20SPORTS%20FC%2026%20Unlock%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "EA SPORTS FC 26 [CUSA52342] [1.05].part1.rar",
+    "filename": "EA SPORTS FC 26 [CUSA52342] [1.05].part1.rar/DLC/[CUSA52342][EA SPORTS FC 26 Unlock][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0006-CUSA52342_00-FULLGAMEUNLOCK00",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/729d91509e28e186717477f8bf9b6c20a81f321cc72eb9a789d40ede9254e68f.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0006-CUSA52342_00-FULLGAMEUNLOCK00",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250811,c_time=080903,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "EA SPORTS FC 26 Unlock",
+      "TITLE_00": "EA SPORTS FC 26 Unlock",
+      "TITLE_01": "EA SPORTS FC 26 Unlock",
+      "TITLE_ID": "CUSA52342",
+      "VERSION": "01.03"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA52342"
   },
   "https://archive.org/download/ps4-fpkg-collection-english-a/A%20Hat%20in%20Time%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.04%5D.pkg": {
     "backport_evidence": [
@@ -506873,7 +508618,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x1%20%28B%29%5D%5BAddon%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x1 (B)][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -506881,15 +508626,15 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x1%20%28C%29%5D%5BAddon%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x1 (C)][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 11075584
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x1%20%28D%29%5D%5BAddon%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x1 (D)][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -506897,7 +508642,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x1%20%28E%29%5D%5BAddon%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x1 (E)][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -506905,31 +508650,31 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x1%20%28F%29%5D%5BAddon%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x1 (F)][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 11075584
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x3%20%28A%29%5D%5BAddon%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x3 (A)][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 11075584
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x3%20%28B%29%5D%5BAddon%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x3 (B)][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 11075584
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x3%20%28C%29%5D%5BAddon%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x3 (C)][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -506937,15 +508682,15 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x3%20%28D%29%5D%5BAddon%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x3 (D)][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 11075584
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x5%20%28A%29%5D%5BAddon%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x5 (A)][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -507022,8 +508767,8 @@
     "title_id": "CUSA24899"
   },
   "https://archive.org/download/ps4-fpkg-collection/Stray%20%5BCUSA24899%5D%20%5B1.04%5D.rar/Stray%20%5BCUSA24899%5D%20%5B1.04%5D%2F%5BCUSA24899%5D%5BStray%5D%5BPatch%5D%5B1.04%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Stray [CUSA24899] [1.04].rar/Stray [CUSA24899] [1.04]/[CUSA24899][Stray][Patch][1.04].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
