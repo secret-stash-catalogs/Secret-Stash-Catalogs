@@ -776300,6 +776300,116 @@
     "sha1": "2a9aad92f2d48e3b9f00f08bf0143f218345040f",
     "size": "79243980"
   },
+  "https://archive.org/download/win-xp-sp-3-g-c-03/WinXPSP3_G%26C%2003.rar": {
+    "filename": "WinXPSP3_G&C 03.rar",
+    "item": "win-xp-sp-3-g-c-03",
+    "md5": "5c5d284e42ee73b250a8bcf96c49746e",
+    "members": {},
+    "mtime": "1673203954",
+    "result": "archive",
+    "sha1": "b8281f42a021ec7129a93ae3262e6605f2b2204f",
+    "size": "4120322351"
+  },
+  "https://archive.org/download/windjammers-1994-sports-arcade/wjammers.zip": {
+    "filename": "wjammers.zip",
+    "item": "windjammers-1994-sports-arcade",
+    "md5": "454d1f8b549ec8d034dbf63ac4f73613",
+    "members": {},
+    "mtime": "1693330160",
+    "result": "archive",
+    "sha1": "ee3d4232758e780ca9b2dcbbb25435d7d25a7eb9",
+    "size": "5633946"
+  },
+  "https://archive.org/download/witcher3artbookscanjp/Witcher%203%20%28ArtBook%29%28Scan%29%28JP%29_jp2.zip": {
+    "filename": "Witcher 3 (ArtBook)(Scan)(JP)_jp2.zip",
+    "item": "witcher3artbookscanjp",
+    "md5": "94d7c1920608777bddea02f3621b21a1",
+    "members": {},
+    "mtime": "1567066440",
+    "result": "archive",
+    "sha1": "3d8f7f931104ec4fa0e32803d1f9a35f76ccfc1c",
+    "size": "25819952"
+  },
+  "https://archive.org/download/wonder-boy-anniversary-collection-fully-unique-roms_202509/tool%20compile%20%26%20rom%20extract.mov.zip": {
+    "filename": "tool compile & rom extract.mov.zip",
+    "item": "wonder-boy-anniversary-collection-fully-unique-roms_202509",
+    "md5": "15e35119749d2108e3d6047d0807f3ca",
+    "members": {},
+    "mtime": "1756986004",
+    "result": "archive",
+    "sha1": "b98dc9b3a425c65d10955e040c37f9774d87d06e",
+    "size": "31540675"
+  },
+  "https://archive.org/download/world-cups-94-98-02-06-by-mestrekamika-pes-2021-ps-4/WORLD%20CUPS%2094-98-02-06%20BY%20MESTREKAMIKA%20Pes%202021%20PS%204.zip": {
+    "filename": "WORLD CUPS 94-98-02-06 BY MESTREKAMIKA Pes 2021 PS 4.zip",
+    "item": "world-cups-94-98-02-06-by-mestrekamika-pes-2021-ps-4",
+    "md5": "1b4a98fc1185eedb4106a3f7c53e6ec4",
+    "members": {},
+    "mtime": "1672877500",
+    "result": "archive",
+    "sha1": "c48ea8eaede986473ab8e73914ae6e7dae9c6195",
+    "size": "402134253"
+  },
+  "https://archive.org/download/x-multiply-1989-shoot-em-up-arcade/xmultipl.zip": {
+    "filename": "xmultipl.zip",
+    "item": "x-multiply-1989-shoot-em-up-arcade",
+    "md5": "f980a8ae7860593d0972d269a7aeb1bf",
+    "members": {},
+    "mtime": "1742752086",
+    "result": "archive",
+    "sha1": "369412fb180ce3f0a804be30c2d1b9fb45ba504a",
+    "size": "854685"
+  },
+  "https://archive.org/download/xbox-360-minecraft-rip-src-hijack-assassin/Xbox360%20Minecraft%20rip%20%28Src%20Hijack%20Assassin%29.zip": {
+    "filename": "Xbox360 Minecraft rip (Src Hijack Assassin).zip",
+    "item": "xbox-360-minecraft-rip-src-hijack-assassin",
+    "md5": "74a002987a4d4300ab749b53cf9c15ff",
+    "members": {},
+    "mtime": "1785294456",
+    "result": "archive",
+    "sha1": "c70795e715621dd98d422d58ee526b1d438fc147",
+    "size": "751972667"
+  },
+  "https://archive.org/download/xeno-crisis-neogeocd/XeniCrisisNG.RAR": {
+    "filename": "XeniCrisisNG.RAR",
+    "item": "xeno-crisis-neogeocd",
+    "md5": "902b5a085b4a72fb6996e0cd29b8d015",
+    "members": {},
+    "mtime": "1722805933",
+    "result": "archive",
+    "sha1": "485232ff09ca1aaff6897112630407fc45817baa",
+    "size": "590222466"
+  },
+  "https://archive.org/download/xiii-eu-en-es-fr-us-2003-fps-iso-rvz-game-cube/XIII%20%28EU%29%20%28EN%2CES%2CFR%29%20%282003%29%20%28FPS%29%20%28ISO%29%20%28Game%20Cube%29.zip": {
+    "filename": "XIII (EU) (EN,ES,FR) (2003) (FPS) (ISO) (Game Cube).zip",
+    "item": "xiii-eu-en-es-fr-us-2003-fps-iso-rvz-game-cube",
+    "md5": "bbe1ea2b8fedfbfef202bc968dcbbd22",
+    "members": {},
+    "mtime": "1707158452",
+    "result": "archive",
+    "sha1": "0af88e0e658bbb4d28af7c7f11494fec949913c2",
+    "size": "1358681620"
+  },
+  "https://archive.org/download/xiii-eu-en-es-fr-us-2003-fps-iso-rvz-game-cube/XIII%20%28US%29%20%282003%29%20%28FPS%29%20%28ISO%29%20%28Game%20Cube%29.zip": {
+    "filename": "XIII (US) (2003) (FPS) (ISO) (Game Cube).zip",
+    "item": "xiii-eu-en-es-fr-us-2003-fps-iso-rvz-game-cube",
+    "md5": "6d3675cf95a216af902353cf618b78ee",
+    "members": {},
+    "mtime": "1707158864",
+    "result": "archive",
+    "sha1": "a50ff50989347f4d77e6188d26ceb31903db83ad",
+    "size": "1384745004"
+  },
+  "https://archive.org/download/xiii-eu-en-es-fr-us-2003-fps-iso-rvz-game-cube/XIII%20%28US%29%20%282003%29%20%28FPS%29%20%28RVZ%29%20%28Game%20Cube%29.zip": {
+    "filename": "XIII (US) (2003) (FPS) (RVZ) (Game Cube).zip",
+    "item": "xiii-eu-en-es-fr-us-2003-fps-iso-rvz-game-cube",
+    "md5": "7c7fb2380468cb53267a3bf2dc42fa3e",
+    "members": {},
+    "mtime": "1707159145",
+    "result": "archive",
+    "sha1": "b0294b545c05fc9083f01a10b128680356b20901",
+    "size": "999850201"
+  },
   "https://archive.org/download/xiii_20221125/xiii.pkg": {
     "filename": "xiii.pkg",
     "header": {
@@ -776351,6 +776461,112 @@
     "status": "cataloged",
     "system_firmware": "4.00",
     "title_id": "SLES51244"
+  },
+  "https://archive.org/download/y-2-jb-backup-1.1/7174351201b5260d7780780f4059bebf-b1a7477c719cb11239d19425ff55d68b8f5409e3.zip": {
+    "filename": "7174351201b5260d7780780f4059bebf-b1a7477c719cb11239d19425ff55d68b8f5409e3.zip",
+    "item": "y-2-jb-backup-1.1",
+    "md5": "959e30d5477bedb827d5237ea413268c",
+    "members": {},
+    "mtime": "1768338741",
+    "result": "archive",
+    "sha1": "212d6936b233ec51b1cddce93c32b7bb4e07bc7e",
+    "size": "7283"
+  },
+  "https://archive.org/download/y-2-jb-backup-1.1/EP4350-PPSA01615_00-NETFLIXGEMINI001_sc.pkg": {
+    "filename": "EP4350-PPSA01615_00-NETFLIXGEMINI001_sc.pkg",
+    "header": {
+      "content_flags": 1178730496,
+      "content_id": "EP4350-PPSA01615_00-NETFLIXGEMINI001",
+      "content_type": 38,
+      "drm_type": 0,
+      "iro_tag": 0,
+      "package_size": 105644032
+    },
+    "images": {
+      "cover": "images/6f9109594c245f261b3c7405bd50cc18174ee7144a1be05860bea2937388f67a.jpg"
+    },
+    "item": "y-2-jb-backup-1.1",
+    "kind": "updates",
+    "md5": "3aac65ee2a515fb758f9dcc68405f2de",
+    "min_fw": null,
+    "mtime": "1768339015",
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "47d5de00775180092a27543e975fada1cc361bb9",
+    "size": 34865152,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "PPSA01615"
+  },
+  "https://archive.org/download/y-2-jb-backup-1.1/IV0000-APOL00004_00-APOLLO0000000PS4.pkg": {
+    "filename": "IV0000-APOL00004_00-APOLLO0000000PS4.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "IV0000-APOL00004_00-APOLLO0000000PS4",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 16842752
+    },
+    "images": {
+      "cover": "images/2e316eb70d652044fed06a429d5b77ef8df568f528ba6fd79a07f8b05fc88656.jpg"
+    },
+    "item": "y-2-jb-backup-1.1",
+    "kind": "game",
+    "md5": "af40ea78d369a261b7daca43050f6501",
+    "min_fw": null,
+    "mtime": "1768339135",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "02.24",
+      "ATTRIBUTE": 32,
+      "CATEGORY": "gde",
+      "CONTENT_ID": "IV0000-APOL00004_00-APOLLO0000000PS4",
+      "DOWNLOAD_DATA_SIZE": 0,
+      "PUBTOOLINFO": "c_date=20251102,img0_l0_size=17,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=832",
+      "PUBTOOLVER": 42532864,
+      "SYSTEM_VER": 0,
+      "TITLE": "Apollo Save Tool",
+      "TITLE_ID": "APOL00004",
+      "VERSION": "02.24"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "3722366de1c965d58d7049530ee41e422542b4c6",
+    "size": 16842752,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "APOL00004"
+  },
+  "https://archive.org/download/y-2-jb-backup-1.1/Netflix-N-Hack-main.zip": {
+    "filename": "Netflix-N-Hack-main.zip",
+    "item": "y-2-jb-backup-1.1",
+    "md5": "e7cb0e43fac66fdb394adaa2efc331a7",
+    "members": {},
+    "mtime": "1768339138",
+    "result": "archive",
+    "sha1": "ffbbc3a3e1e2d4acbecd1ebb97560a87696fee6a",
+    "size": "20092"
+  },
+  "https://archive.org/download/y-2-jb-backup-1.1/ps5-app-dumper.zip": {
+    "filename": "ps5-app-dumper.zip",
+    "item": "y-2-jb-backup-1.1",
+    "md5": "681ca2e3a02ae4192c8bd09e05f11604",
+    "members": {},
+    "mtime": "1768339142",
+    "result": "archive",
+    "sha1": "b84ad744afbc3181eff88cef6c2dd2262642b111",
+    "size": "43758"
+  },
+  "https://archive.org/download/yakuza-kiwami-2-traduccion-ps-4/YAKUZA%20KIWAMI%202%20%28Traduccion%20PS4%29.rar": {
+    "filename": "YAKUZA KIWAMI 2 (Traduccion PS4).rar",
+    "item": "yakuza-kiwami-2-traduccion-ps-4",
+    "md5": "b271cb72bc81dee3f20a640fcb74e729",
+    "members": {},
+    "mtime": "1751210485",
+    "result": "archive",
+    "sha1": "851f5727b6361a11e2e9e39f9bbf6ba6e49999a0",
+    "size": "10085529"
   },
   "https://archive.org/download/youtube_202405/Icon%20Mask.pkg": {
     "backport_evidence": [
