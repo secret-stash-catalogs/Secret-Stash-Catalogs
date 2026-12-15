@@ -777468,5 +777468,125 @@
     "status": "cataloged",
     "system_firmware": null,
     "title_id": "RMTC00001"
+  },
+  "https://archive.org/download/ys-ix-monstrum-nox-neoseeker.com-strategy-guide/Ys%20IX%20Monstrum%20Nox%20Neoseeker.com%20Sttrategy%20Guide_daisy.zip": {
+    "filename": "Ys IX Monstrum Nox Neoseeker.com Sttrategy Guide_daisy.zip",
+    "item": "ys-ix-monstrum-nox-neoseeker.com-strategy-guide",
+    "md5": "0f055cfd1786958888d13a8ab27b2b1e",
+    "members": {},
+    "mtime": "1785133386",
+    "result": "archive",
+    "sha1": "c9bcb4c45ba0a76995f97a63fa01ebce91c92a01",
+    "size": "280306"
+  },
+  "https://archive.org/download/ys-ix-monstrum-nox-neoseeker.com-strategy-guide/Ys%20IX%20Monstrum%20Nox%20Neoseeker.com%20Sttrategy%20Guide_jp2.zip": {
+    "filename": "Ys IX Monstrum Nox Neoseeker.com Sttrategy Guide_jp2.zip",
+    "item": "ys-ix-monstrum-nox-neoseeker.com-strategy-guide",
+    "md5": "230ebb7973f8fbf6319a6576388da095",
+    "members": {},
+    "mtime": "1785133154",
+    "result": "archive",
+    "sha1": "7dde00f043049d7be065d76ed35914cae14bbd32",
+    "size": "94929919"
+  },
+  "https://archive.org/download/ys-memories-of-celceta-neoseeker.com-strategy-guide_202604/Ys%20Memories%20of%20Celceta%20Neoseeker.com%20Strategy%20Guide_jp2.zip": {
+    "filename": "Ys Memories of Celceta Neoseeker.com Strategy Guide_jp2.zip",
+    "item": "ys-memories-of-celceta-neoseeker.com-strategy-guide_202604",
+    "md5": "ef3ec19c1aef3c8b4e6293b7b1d70bc4",
+    "members": {},
+    "mtime": "1775362670",
+    "result": "archive",
+    "sha1": "ee1c6f79b785aa595c82b3c274f68170dbe37401",
+    "size": "90502110"
+  },
+  "https://archive.org/download/ys-viii-lacrimosa-of-dana-neoseeker.com-strategy-guide_202604/Ys%20VIII%20Lacrimosa%20of%20Dana%20Neoseeker.com%20Strategy%20Guide_jp2.zip": {
+    "filename": "Ys VIII Lacrimosa of Dana Neoseeker.com Strategy Guide_jp2.zip",
+    "item": "ys-viii-lacrimosa-of-dana-neoseeker.com-strategy-guide_202604",
+    "md5": "ffb821f26c52015af98ef4cf0d601a91",
+    "members": {},
+    "mtime": "1775350695",
+    "result": "archive",
+    "sha1": "47818d607eab0455b0ab4023a158c4f9775d5872",
+    "size": "110476200"
+  },
+  "https://archive.org/download/zankizerojinruisaiseisurvivalstrategyguidescanjpps4vitawindowspc/Zanki%20Zero%20Jinrui%20Saisei%20Survival%20%28Strategy%20Guide%29%28Scan%29%28JP%29%28PS4%29%28Vita%29%28Windows%29%28PC%29_daisy.zip": {
+    "filename": "Zanki Zero Jinrui Saisei Survival (Strategy Guide)(Scan)(JP)(PS4)(Vita)(Windows)(PC)_daisy.zip",
+    "item": "zankizerojinruisaiseisurvivalstrategyguidescanjpps4vitawindowspc",
+    "md5": "e42c8020c9a0c06c4e054bb2027d26ff",
+    "members": {},
+    "mtime": "1705288877",
+    "result": "archive",
+    "sha1": "82913467be92540ad058b45d956d0ad10496fdbd",
+    "size": "66277"
+  },
+  "https://archive.org/download/zankizerojinruisaiseisurvivalstrategyguidescanjpps4vitawindowspc/Zanki%20Zero%20Jinrui%20Saisei%20Survival%20%28Strategy%20Guide%29%28Scan%29%28JP%29%28PS4%29%28Vita%29%28Windows%29%28PC%29_jp2.zip": {
+    "filename": "Zanki Zero Jinrui Saisei Survival (Strategy Guide)(Scan)(JP)(PS4)(Vita)(Windows)(PC)_jp2.zip",
+    "item": "zankizerojinruisaiseisurvivalstrategyguidescanjpps4vitawindowspc",
+    "md5": "f56bae421f1cab3a0e57bea9ac96e0a2",
+    "members": {},
+    "mtime": "1562572602",
+    "result": "archive",
+    "sha1": "cae142097151fc3f8834be025d586cc468107f7a",
+    "size": "31099207"
+  },
+  "https://archive.org/download/zero-gunner-2-jp-2001-shoot-em-up-bin-chd-cdi-gdi-dreamcast/Zero%20Gunner%202%20%28JP%29%20%282001%29%20%28Shoot%20Em%20Up%29%20%28BIN%29%20%28Dreamcast%29.zip": {
+    "filename": "Zero Gunner 2 (JP) (2001) (Shoot Em Up) (BIN) (Dreamcast).zip",
+    "item": "zero-gunner-2-jp-2001-shoot-em-up-bin-chd-cdi-gdi-dreamcast",
+    "md5": "aead581828b01e01322e37912b2713e3",
+    "members": {},
+    "mtime": "1723138834",
+    "result": "archive",
+    "sha1": "2ff1c27ebda568da1888d3a34b976c07647ebaaf",
+    "size": "504521702"
+  },
+  "https://archive.org/download/zero-gunner-2-jp-2001-shoot-em-up-bin-chd-cdi-gdi-dreamcast/Zero%20Gunner%202%20%28JP%29%20%282001%29%20%28Shoot%20Em%20Up%29%20%28CDI%29%20%28Dreamcast%29.zip": {
+    "filename": "Zero Gunner 2 (JP) (2001) (Shoot Em Up) (CDI) (Dreamcast).zip",
+    "item": "zero-gunner-2-jp-2001-shoot-em-up-bin-chd-cdi-gdi-dreamcast",
+    "md5": "9e5426c5e037f776e49c06a6f340ab5e",
+    "members": {},
+    "mtime": "1723140463",
+    "result": "archive",
+    "sha1": "91d87269a44ac12845911e77838407546b59f172",
+    "size": "110472026"
+  },
+  "https://archive.org/download/zero-gunner-2-jp-2001-shoot-em-up-bin-chd-cdi-gdi-dreamcast/Zero%20Gunner%202%20%28JP%29%20%282001%29%20%28Shoot%20Em%20Up%29%20%28CHD%29%20%28Dreamcast%29.zip": {
+    "filename": "Zero Gunner 2 (JP) (2001) (Shoot Em Up) (CHD) (Dreamcast).zip",
+    "item": "zero-gunner-2-jp-2001-shoot-em-up-bin-chd-cdi-gdi-dreamcast",
+    "md5": "26ccce8d1bb9d984eb7d6fbe37d13fb7",
+    "members": {},
+    "mtime": "1723141499",
+    "result": "archive",
+    "sha1": "b545559ecfd65cc143a7978d254b70f41149d151",
+    "size": "367475811"
+  },
+  "https://archive.org/download/zero-gunner-2-jp-2001-shoot-em-up-bin-chd-cdi-gdi-dreamcast/Zero%20Gunner%202%20%28JP%29%20%282001%29%20%28Shoot%20Em%20Up%29%20%28GDI%29%20%28Dreamcast%29.zip": {
+    "filename": "Zero Gunner 2 (JP) (2001) (Shoot Em Up) (GDI) (Dreamcast).zip",
+    "item": "zero-gunner-2-jp-2001-shoot-em-up-bin-chd-cdi-gdi-dreamcast",
+    "md5": "64e7bb164dce3a9543b1e5a3648b9215",
+    "members": {},
+    "mtime": "1723140142",
+    "result": "archive",
+    "sha1": "7dad6bbec5b220dae32ca54d695a069a9bfafc5e",
+    "size": "504520442"
+  },
+  "https://archive.org/download/zero-nuregarasu-no-miko_20240228/Zero%20-%20Nuregarasu%20no%20Miko.zip": {
+    "filename": "Zero - Nuregarasu no Miko.zip",
+    "item": "zero-nuregarasu-no-miko_20240228",
+    "md5": "f61e69b40ac39ef3373f1291bfec85a6",
+    "members": {},
+    "mtime": "1709084485",
+    "result": "archive",
+    "sha1": "13292bbc8ba055f2a6df743cf730864fc4d2bffa",
+    "size": "430721279"
+  },
+  "https://archive.org/download/zero-tsukihami-no-kamen_20240229/Zero%20-%20Tsukihami%20no%20Kamen.zip": {
+    "filename": "Zero - Tsukihami no Kamen.zip",
+    "item": "zero-tsukihami-no-kamen_20240229",
+    "md5": "44c54bd0ee9c782932e2473aa6895026",
+    "members": {},
+    "mtime": "1709180350",
+    "result": "archive",
+    "sha1": "330ac7aab046432eea2691287ab68abdf1947f9d",
+    "size": "411854285"
   }
 }
