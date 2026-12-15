@@ -1,12 +1,10 @@
 {
   "((mediatype:software OR mediatype:data) AND (ps4 OR fpkg OR \"PlayStation 4\")) OR subject:PS4 OR subject:FPKG OR title:\"PS4 PKG\" OR format:PKG OR identifier:ps4* OR identifier:cusa*": {
-    "after": "PS4-Game-Lot-Guide-MADDEN-15-NBA-2K15-valtagz716",
+    "after": "PS4-Patch-Firmwares",
     "retry": [
       "libretro-thumbnails_archive",
       "minecraft-stuff_202603",
       "ps-4-retroarch-usbpart-1",
-      "ps4-fpkg-collection-9.00-part02",
-      "ps4-fpkg-collection-9.00-part05",
       "ps4-games-part1"
     ],
     "since": null,

@@ -456958,7 +456958,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part2.rar/%5BCUSA15778%5D%5BFar%20Cry%C2%AE%206%5D%5BPatch%5D%5B1.12%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Far Cry 6 [CUSA15778] [1.12] [+10 DLC].part2.rar/[CUSA15778][Far Cry® 6][Patch][1.12].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457067,7 +457067,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Ghost%20of%20Tsushima%20%5BCUSA13323%5D%20%5B2.24%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA13323%5D%5BGhost%20of%20Tsushima%5D%5BPatch%5D%5B2.24%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Ghost of Tsushima [CUSA13323] [2.24] [+1 DLC].rar/[CUSA13323][Ghost of Tsushima][Patch][2.24].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457215,7 +457215,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part1.rar/%5BCUSA34388%5D%5BGod%20of%20War%20Ragnar%C3%B6k%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part1.rar/[CUSA34388][God of War Ragnarök][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457323,7 +457323,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA34386%5D%5BPreorder%20Armor%20and%20Tunic%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part1.rar/DLC/[CUSA34386][Preorder Armor and Tunic][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457350,7 +457350,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part2.rar/%5BCUSA34388%5D%5BGod%20of%20War%20Ragnar%C3%B6k%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part2.rar/[CUSA34388][God of War Ragnarök][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457494,7 +457494,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Grand%20Theft%20Auto%20V%20%5BCUSA00411%5D%20%5B1.52%5D%20%5B%2B1%20DLC%5D.part1.rar/%5BCUSA00411%5D%5BGrand%20Theft%20Auto%20V%5D%5BPatch%5D%5B1.52%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Grand Theft Auto V [CUSA00411] [1.52] [+1 DLC].part1.rar/[CUSA00411][Grand Theft Auto V][Patch][1.52].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457521,7 +457521,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Grand%20Theft%20Auto%20V%20%5BCUSA00411%5D%20%5B1.52%5D%20%5B%2B1%20DLC%5D.part2.rar/%5BCUSA00411%5D%5BGrand%20Theft%20Auto%20V%5D%5BPatch%5D%5B1.52%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Grand Theft Auto V [CUSA00411] [1.52] [+1 DLC].part2.rar/[CUSA00411][Grand Theft Auto V][Patch][1.52].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457642,7 +457642,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/GreedFall%20%5BCUSA14211%5D%20%5B1.08%5D%20%5B%2B2%20DLC%5D.rar/%5BCUSA14211%5D%5BGreedFall%5D%5BPatch%5D%5B1.08%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "GreedFall [CUSA14211] [1.08] [+2 DLC].rar/[CUSA14211][GreedFall][Patch][1.08].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457685,7 +457685,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/GreedFall%20%5BCUSA14211%5D%20%5B1.08%5D%20%5B%2B2%20DLC%5D.rar/DLC%2F%5BCUSA14211%5D%5BThe%20De%20Vespe%20Conspiracy%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "GreedFall [CUSA14211] [1.08] [+2 DLC].rar/DLC/[CUSA14211][The De Vespe Conspiracy][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457728,7 +457728,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/%5BCUSA00203%5D%5BThe%20Evil%20Within%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part1.rar/[CUSA00203][The Evil Within][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -457736,7 +457736,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/%5BCUSA00203%5D%5BThe%20Evil%20Within%5D%5BPatch%5D%5B1.06%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part1.rar/[CUSA00203][The Evil Within][Patch][1.06].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -457849,7 +457849,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/DLC%2F%5BCUSA00203%5D%5BThe%20Consequence%5D%5BAddon%5D%5B%5D_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part1.rar/DLC/[CUSA00203][The Consequence][Addon][]_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458093,7 +458093,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20Guardian%20%5BCUSA03627%5D%20%5B1.03%5D.rar/%5BCUSA03627%5D%5BThe%20Last%20Guardian%E2%84%A2%5D%5BPatch%5D%5B1.03%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "The Last Guardian [CUSA03627] [1.03].rar/[CUSA03627][The Last Guardian™][Patch][1.03].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458343,7 +458343,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Remastered%20%5BCUSA00552%5D%20%5B1.11%5D.rar/%5BCUSA00552%5D%5BThe%20Last%20of%20Us%E2%84%A2%20Remastered%5D%5BPatch%5D%5B1.11%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "The Last of Us Remastered [CUSA00552] [1.11].rar/[CUSA00552][The Last of Us™ Remastered][Patch][1.11].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458508,7 +458508,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Tomb%20Raider%20Definitive%20Edition%20%5BCUSA00107%5D%20%5B1.01%5D.rar/%5BCUSA00107%5D%5BTomb%20Raider%20-%20Definitive%20Edition%5D%5BPatch%5D%5B1.01%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Tomb Raider Definitive Edition [CUSA00107] [1.01].rar/[CUSA00107][Tomb Raider - Definitive Edition][Patch][1.01].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458597,7 +458597,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Uncharted%204%20A%20Thiefs%20End%20%5BCUSA00341%5D%20%5B1.33%5D%20%5B%2B7%20DLC%5D.part1.rar/%5BCUSA00341%5D%5BUncharted%204%20-%20A%20Thief%E2%80%99s%20End%E2%84%A2%5D%5BPatch%5D%5B1.33%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Uncharted 4 A Thiefs End [CUSA00341] [1.33] [+7 DLC].part1.rar/[CUSA00341][Uncharted 4 - A Thief’s End™][Patch][1.33].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458676,7 +458676,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Uncharted%204%20A%20Thiefs%20End%20%5BCUSA00341%5D%20%5B1.33%5D%20%5B%2B7%20DLC%5D.part2.rar/%5BCUSA00341%5D%5BUncharted%204%20-%20A%20Thief%E2%80%99s%20End%E2%84%A2%5D%5BPatch%5D%5B1.33%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Uncharted 4 A Thiefs End [CUSA00341] [1.33] [+7 DLC].part2.rar/[CUSA00341][Uncharted 4 - A Thief’s End™][Patch][1.33].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458947,7 +458947,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Uncharted%20The%20Lost%20Legacy%20%5BCUSA07737%5D%20%5B1.09%5D.rar/%5BCUSA07737%5D%5BUncharted%20-%20The%20Lost%20Legacy%E2%84%A2%5D%5BPatch%5D%5B1.09%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Uncharted The Lost Legacy [CUSA07737] [1.09].rar/[CUSA07737][Uncharted - The Lost Legacy™][Patch][1.09].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -459026,7 +459026,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Uncharted%20The%20Nathan%20Drake%20Collection%20%5BCUSA02320%5D%20%5B1.02%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA02320%5D%5BUncharted%20-%20The%20Nathan%20Drake%20Collection%E2%84%A2%5D%5BPatch%5D%5B1.02%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Uncharted The Nathan Drake Collection [CUSA02320] [1.02] [+1 DLC].rar/[CUSA02320][Uncharted - The Nathan Drake Collection™][Patch][1.02].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -459167,7 +459167,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Unknown%209%20Awakening%20%5BCUSA34016%5D%20%5B1.03%5D%20%5B%2B5%20DLC%5D.rar/%5BCUSA34016%5D%5BUnknown%209%20-%20Awakening%5D%5BPatch%5D%5B1.03%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Unknown 9 Awakening [CUSA34016] [1.03] [+5 DLC].rar/[CUSA34016][Unknown 9 - Awakening][Patch][1.03].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -459422,7 +459422,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Until%20Dawn%20%5BCUSA02636%5D%20%5B1.03%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA02636%5D%5BUntil%20Dawn%E2%84%A2%5D%5BPatch%5D%5B1.03%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Until Dawn [CUSA02636] [1.03] [+1 DLC].rar/[CUSA02636][Until Dawn™][Patch][1.03].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -459547,7 +459547,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/WWE%202K24%20%5BCUSA43272%5D%20%5B1.24%5D.part1.rar/%5BCUSA43272%5D%5BWWE%202K24%5D%5BPatch%5D%5B1.24%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "WWE 2K24 [CUSA43272] [1.24].part1.rar/[CUSA43272][WWE 2K24][Patch][1.24].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -459570,7 +459570,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/WWE%202K24%20%5BCUSA43272%5D%20%5B1.24%5D.part2.rar/%5BCUSA43272%5D%5BWWE%202K24%5D%5BPatch%5D%5B1.24%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "WWE 2K24 [CUSA43272] [1.24].part2.rar/[CUSA43272][WWE 2K24][Patch][1.24].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -515725,6 +515725,76 @@
     "system_firmware": null,
     "title_id": "CUSA27305"
   },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%2812%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (12).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00012",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/d7331e54a0524655f3f4e04523ae03bf7e6965f7d641650798d38b91fb36502e.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00012",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230103,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Additional Costume Pack - Kimetsu Academy Summer Uniforms",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%2813%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (13).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/15a413a8eb7b49a81ef1f0f2c4331338ddaf3a3d4efaffe18c853f191a412a1a.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230102,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Character Unlock Key (Academy Tanjiro Kamado)",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
   "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%282%29.pkg": {
     "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
     "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (2).pkg",
@@ -516135,7 +516205,7 @@
   },
   "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%281%29.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (1).pkg",
     "item": "ps4-games-part1",
     "result": "failed",
@@ -516143,7 +516213,7 @@
   },
   "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%282%29.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (2).pkg",
     "item": "ps4-games-part1",
     "result": "failed",
@@ -516151,7 +516221,7 @@
   },
   "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%283%29.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (3).pkg",
     "item": "ps4-games-part1",
     "result": "failed",
@@ -516159,7 +516229,7 @@
   },
   "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%284%29.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (4).pkg",
     "item": "ps4-games-part1",
     "result": "failed",
@@ -516167,7 +516237,7 @@
   },
   "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%285%29.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (5).pkg",
     "item": "ps4-games-part1",
     "result": "failed",
@@ -516175,7 +516245,7 @@
   },
   "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%286%29.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (6).pkg",
     "item": "ps4-games-part1",
     "result": "failed",
@@ -516183,7 +516253,7 @@
   },
   "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%287%29.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (7).pkg",
     "item": "ps4-games-part1",
     "result": "failed",
@@ -516191,7 +516261,7 @@
   },
   "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%288%29.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (8).pkg",
     "item": "ps4-games-part1",
     "result": "failed",
@@ -516199,7 +516269,7 @@
   },
   "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%289%29.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (9).pkg",
     "item": "ps4-games-part1",
     "result": "failed",
@@ -516306,6 +516376,77 @@
     "status": "cataloged",
     "system_firmware": null,
     "title_id": "PGBA00001"
+  },
+  "https://archive.org/download/ps4-homebrew-pkg-collection/RetroArch_PS4_r3.pkg": {
+    "filename": "RetroArch_PS4_r3.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0001-SSNE10000_00-0000000000000001",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 27525120
+    },
+    "images": {
+      "cover": "images/148632c5b1eb0580f82d0753313fd33d1a46b6cb2368914f9ef3f1a3c530f1d2.jpg"
+    },
+    "item": "ps4-homebrew-pkg-collection",
+    "kind": "game",
+    "md5": "244531d20a9007092abcafafc1a4d4c9",
+    "min_fw": "4.00",
+    "mtime": "1783647913",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 545341462,
+      "ATTRIBUTE2": 6,
+      "CATEGORY": "gde",
+      "CONTENT_ID": "UP0001-SSNE10000_00-0000000000000001",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20180925,st_type=bd25,img0_l0_size=27,img0_l1_size=0,img0_sc_ksize=5632,img0_pc_ksize=576",
+      "PUBTOOLVER": 54001664,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 67108864,
+      "TITLE": "RetroArch",
+      "TITLE_ID": "SSNE10000",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "a12bf22057f5f6bd23f1d57c825980da11c94c57",
+    "size": 27525120,
+    "status": "cataloged",
+    "system_firmware": "4.00",
+    "title_id": "SSNE10000"
+  },
+  "https://archive.org/download/ps4-instruction-manual/ps4-instruction-manual_daisy.zip": {
+    "filename": "ps4-instruction-manual_daisy.zip",
+    "item": "ps4-instruction-manual",
+    "md5": "2ef4b7b121f88c70d52c6c4399df672b",
+    "members": {},
+    "mtime": "1778721003",
+    "result": "archive",
+    "sha1": "98649a62653b47a4ff7443780a6873c9923a002c",
+    "size": "68559"
+  },
+  "https://archive.org/download/ps4-instruction-manual/ps4-instruction-manual_jp2.zip": {
+    "filename": "ps4-instruction-manual_jp2.zip",
+    "item": "ps4-instruction-manual",
+    "md5": "8d69bc61e04b836e0c6d57168f52fb4e",
+    "members": {},
+    "mtime": "1778720850",
+    "result": "archive",
+    "sha1": "471b9a33cfdff027d6c1a89f6e0d29b88405f0a5",
+    "size": "6920725"
   },
   "https://archive.org/download/ps4-jailbreak-backups-us-eu-cusa/AMONG%20THE%20SLEEP%20US-CUSA05251%20.pkg": {
     "backport_evidence": [
@@ -566351,6 +566492,686 @@
     "system_firmware": "2.00",
     "title_id": "CUSA01715"
   },
+  "https://archive.org/download/ps4-jb-avatars/Extra%20Avatars%20-%20Anime.pkg": {
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "Extra Avatars - Anime.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "ED1234-LAPY90015_00-0000000000000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 157810688
+    },
+    "images": {
+      "cover": "images/8496ab19f9da1ae7c8cb6d764b187a3b2014bc71f26edc6caef7f721f6369229.jpg"
+    },
+    "item": "ps4-jb-avatars",
+    "kind": "game",
+    "md5": "2018c4aefbdce211c6e415feaf6c33f5",
+    "min_fw": "4.70",
+    "mtime": "1741884518",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 2,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "ED1234-LAPY90015_00-0000000000000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20250307,sdk_ver=04508000,st_type=digital50,img0_l0_size=151,img0_l1_size=0,img0_sc_ksize=2560,img0_pc_ksize=704",
+      "PUBTOOLVER": 51511296,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 74448896,
+      "TITLE": "Extra Avatars - Anime",
+      "TITLE_ID": "LAPY90015",
+      "USER_DEFINED_PARAM_1": 0,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "sha1": "4a29b159e1c5a4adf2d290fdaf16d846e69e92c4",
+    "size": 157810688,
+    "status": "cataloged",
+    "system_firmware": "4.70",
+    "title_id": "LAPY90015"
+  },
+  "https://archive.org/download/ps4-jb-avatars/Extra%20Avatars%20-%20PSN.pkg": {
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "Extra Avatars - PSN.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "ED1234-LAPY90014_00-0000000000000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 263389184
+    },
+    "images": {
+      "cover": "images/8496ab19f9da1ae7c8cb6d764b187a3b2014bc71f26edc6caef7f721f6369229.jpg"
+    },
+    "item": "ps4-jb-avatars",
+    "kind": "game",
+    "md5": "fb91b33a05589facbdfc63f25b217e3e",
+    "min_fw": "4.70",
+    "mtime": "1741886009",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 2,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "ED1234-LAPY90014_00-0000000000000000",
+      "DEV_FLAG": 4,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20250313,sdk_ver=04508000,st_type=digital50,img0_l0_size=252,img0_l1_size=0,img0_sc_ksize=35328,img0_pc_ksize=33152",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 74448896,
+      "TITLE": "Extra Avatars",
+      "TITLE_ID": "LAPY90014",
+      "USER_DEFINED_PARAM_1": 0,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "sha1": "b6721d64a5f461476374ce672616657db7873fb9",
+    "size": 263389184,
+    "status": "cataloged",
+    "system_firmware": "4.70",
+    "title_id": "LAPY90014"
+  },
+  "https://archive.org/download/ps4-jb-avatars/Extra%20Avatars.pkg": {
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "Extra Avatars.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "ED1234-LAPY90014_00-0000000000000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 724893696
+    },
+    "images": {
+      "cover": "images/8496ab19f9da1ae7c8cb6d764b187a3b2014bc71f26edc6caef7f721f6369229.jpg"
+    },
+    "item": "ps4-jb-avatars",
+    "kind": "game",
+    "md5": "b7854290ba86c4b735ca91449835fad5",
+    "min_fw": "4.70",
+    "mtime": "1740503627",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 2,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "ED1234-LAPY90014_00-0000000000000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20250220,sdk_ver=04508000,st_type=digital50,img0_l0_size=692,img0_l1_size=0,img0_sc_ksize=2560,img0_pc_ksize=1088",
+      "PUBTOOLVER": 51511296,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 74448896,
+      "TITLE": "Extra Avatars",
+      "TITLE_ID": "LAPY90014",
+      "USER_DEFINED_PARAM_1": 0,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "sha1": "fff52d7fc22d8c4787f21686dce1e21f24755c1a",
+    "size": 724893696,
+    "status": "cataloged",
+    "system_firmware": "4.70",
+    "title_id": "LAPY90014"
+  },
+  "https://archive.org/download/ps4-jb-avatars/PS4_LAPY20015_v1.00.pkg": {
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "PS4_LAPY20015_v1.00.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "ED1234-LAPY20015_00-0000000000000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 55705600
+    },
+    "images": {
+      "cover": "images/bc5f54a915a2b5ff74ab3563c775e87399815221d2ad01b6e346f016cecd02d3.jpg"
+    },
+    "item": "ps4-jb-avatars",
+    "kind": "game",
+    "md5": "e0498952e14cc9842fa05b604040c3be",
+    "min_fw": "5.00",
+    "mtime": "1740499796",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 2,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "ED1234-LAPY20015_00-0000000000000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20250224,sdk_ver=04508000,st_type=digital50,img0_l0_size=54,img0_l1_size=0,img0_sc_ksize=4096,img0_pc_ksize=576",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 51511296,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 83918848,
+      "TITLE": "Avatar Changer",
+      "TITLE_ID": "LAPY20015",
+      "USER_DEFINED_PARAM_1": 0,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "sha1": "faabff47b6f7d19adb144e138c803d710059ef41",
+    "size": 55705600,
+    "status": "cataloged",
+    "system_firmware": "5.00",
+    "title_id": "LAPY20015"
+  },
+  "https://archive.org/download/ps4-jb-avatars/PS4_LAPY20015_v1.02.pkg": {
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "PS4_LAPY20015_v1.02.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "ED1234-LAPY20015_00-0000000000000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 54788096
+    },
+    "images": {
+      "cover": "images/bc5f54a915a2b5ff74ab3563c775e87399815221d2ad01b6e346f016cecd02d3.jpg"
+    },
+    "item": "ps4-jb-avatars",
+    "kind": "game",
+    "md5": "0d02387a6778d4a5406dd38258526b69",
+    "min_fw": "5.00",
+    "mtime": "1741883775",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 2,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "ED1234-LAPY20015_00-0000000000000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20250302,sdk_ver=04508000,st_type=digital50,img0_l0_size=53,img0_l1_size=0,img0_sc_ksize=4096,img0_pc_ksize=576",
+      "PUBTOOLVER": 42532864,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 83918848,
+      "TITLE": "Avatar Changer",
+      "TITLE_ID": "LAPY20015",
+      "USER_DEFINED_PARAM_1": 0,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.02"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "sha1": "573d3d17c12e940045be52427c63022242d54a0f",
+    "size": 54788096,
+    "status": "cataloged",
+    "system_firmware": "5.00",
+    "title_id": "LAPY20015"
+  },
+  "https://archive.org/download/ps4-jb-avatars/ps-avatars.zip": {
+    "filename": "ps-avatars.zip",
+    "item": "ps4-jb-avatars",
+    "md5": "d71722b365d437dc49c2d2133d8eaee1",
+    "members": {},
+    "mtime": "1746308730",
+    "result": "archive",
+    "sha1": "ce240caf1ee17942c94466981ea3211f3d06af99",
+    "size": "310227695"
+  },
+  "https://archive.org/download/ps4-jb-avatars/ps4-xavatar-maker-bin.zip": {
+    "filename": "ps4-xavatar-maker-bin.zip",
+    "item": "ps4-jb-avatars",
+    "md5": "74ba918edaf48df0ee53a02f5307c9b2",
+    "members": {},
+    "mtime": "1746214764",
+    "result": "archive",
+    "sha1": "331f740170bab512195800cdac7348037760f266",
+    "size": "387487"
+  },
+  "https://archive.org/download/ps4-jb-avatars/ps4-xavatar-maker-src.zip": {
+    "filename": "ps4-xavatar-maker-src.zip",
+    "item": "ps4-jb-avatars",
+    "md5": "e5b631dc806ac97b8f0e4f09429f3ca2",
+    "members": {},
+    "mtime": "1746214943",
+    "result": "archive",
+    "sha1": "aad2c1d50632814a02a5d69cab06668202757fc8",
+    "size": "14194134"
+  },
+  "https://archive.org/download/ps4-kingdom-hearts-hd-2.8-final-chapter-prologue-undub-by-flared/%5BPS4%5D%20Kingdom%20Hearts%20HD%202.8%20Final%20Chapter%20Prologue%20%5BUNDUB%20by%20Flared%5D.zip": {
+    "filename": "[PS4] Kingdom Hearts HD 2.8 Final Chapter Prologue [UNDUB by Flared].zip",
+    "item": "ps4-kingdom-hearts-hd-2.8-final-chapter-prologue-undub-by-flared",
+    "md5": "fe360fd30d4b0fbb1aeab13b8749ed3a",
+    "members": {
+      "https://archive.org/download/ps4-kingdom-hearts-hd-2.8-final-chapter-prologue-undub-by-flared/%5BPS4%5D%20Kingdom%20Hearts%20HD%202.8%20Final%20Chapter%20Prologue%20%5BUNDUB%20by%20Flared%5D.zip/EP0082-CUSA05787_00-KINGDOMHEARTSX28-A0100-V0100.pkg": {
+        "name": "EP0082-CUSA05787_00-KINGDOMHEARTSX28-A0100-V0100.pkg",
+        "size": 29689905152
+      },
+      "https://archive.org/download/ps4-kingdom-hearts-hd-2.8-final-chapter-prologue-undub-by-flared/%5BPS4%5D%20Kingdom%20Hearts%20HD%202.8%20Final%20Chapter%20Prologue%20%5BUNDUB%20by%20Flared%5D.zip/EP0082-CUSA05787_00-KINGDOMHEARTSX28-A0102-V0100.pkg": {
+        "name": "EP0082-CUSA05787_00-KINGDOMHEARTSX28-A0102-V0100.pkg",
+        "size": 3931504640
+      }
+    },
+    "mtime": "1681681389",
+    "result": "archive",
+    "sha1": "5744a92f54e64fb6f2533dfa62d4c9b4a8c8dc56",
+    "size": "33628083101"
+  },
+  "https://archive.org/download/ps4-kingdom-hearts-hd-2.8-final-chapter-prologue-undub-by-flared/%5BPS4%5D%20Kingdom%20Hearts%20HD%202.8%20Final%20Chapter%20Prologue%20%5BUNDUB%20by%20Flared%5D.zip/EP0082-CUSA05787_00-KINGDOMHEARTSX28-A0100-V0100.pkg": {
+    "archive": "[PS4] Kingdom Hearts HD 2.8 Final Chapter Prologue [UNDUB by Flared].zip",
+    "filename": "[PS4] Kingdom Hearts HD 2.8 Final Chapter Prologue [UNDUB by Flared].zip/EP0082-CUSA05787_00-KINGDOMHEARTSX28-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0082-CUSA05787_00-KINGDOMHEARTSX28",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 29689905152
+    },
+    "images": {
+      "cover": "images/768faffaf590c5b3ed93e461bebac2be6fe12dfa485e712e0fd8882782415a90.jpg"
+    },
+    "item": "ps4-kingdom-hearts-hd-2.8-final-chapter-prologue-undub-by-flared",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388610,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "EP0082-CUSA05787_00-KINGDOMHEARTSX28",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 5,
+      "PUBTOOLINFO": "c_date=20190910,sdk_ver=04500000,st_type=digital50,img0_l0_size=28315,img0_l1_size=0,img0_sc_ksize=12800,img0_pc_ksize=20416",
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72351744,
+      "TITLE": "KINGDOM HEARTS HD 2.8 FINAL CHAPTER PROLOGUE [Undub]",
+      "TITLE_ID": "CUSA05787",
+      "USER_DEFINED_PARAM_1": 2,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 29689905152,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUSA05787"
+  },
+  "https://archive.org/download/ps4-kingdom-hearts-hd-2.8-final-chapter-prologue-undub-by-flared/%5BPS4%5D%20Kingdom%20Hearts%20HD%202.8%20Final%20Chapter%20Prologue%20%5BUNDUB%20by%20Flared%5D.zip/EP0082-CUSA05787_00-KINGDOMHEARTSX28-A0102-V0100.pkg": {
+    "archive": "[PS4] Kingdom Hearts HD 2.8 Final Chapter Prologue [UNDUB by Flared].zip",
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "[PS4] Kingdom Hearts HD 2.8 Final Chapter Prologue [UNDUB by Flared].zip/EP0082-CUSA05787_00-KINGDOMHEARTSX28-A0102-V0100.pkg",
+    "header": {
+      "content_flags": 1647312896,
+      "content_id": "EP0082-CUSA05787_00-KINGDOMHEARTSX28",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 3931504640
+    },
+    "item": "ps4-kingdom-hearts-hd-2.8-final-chapter-prologue-undub-by-flared",
+    "kind": "updates",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.02",
+      "ATTRIBUTE": 8388610,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gp",
+      "CONTENT_ID": "EP0082-CUSA05787_00-KINGDOMHEARTSX28",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 5,
+      "PUBTOOLINFO": "c_date=20191021,sdk_ver=03508000,st_type=digital25,img0_l0_size=3750,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=3136",
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72351744,
+      "TITLE": "KINGDOM HEARTS HD 2.8 FINAL CHAPTER PROLOGUE [Undub]",
+      "TITLE_ID": "CUSA05787",
+      "USER_DEFINED_PARAM_1": 2,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "3.50",
+    "size": 3931504640,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUSA05787"
+  },
+  "https://archive.org/download/ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub/%5BPS4%5D%20Kingdom%20Hearts%20HD%20I.5%20%2B%20II.5%20ReMIX%20%28UNDUB%29.zip": {
+    "filename": "[PS4] Kingdom Hearts HD I.5 + II.5 ReMIX (UNDUB).zip",
+    "item": "ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub",
+    "md5": "9b7981365219d4030bc13809c75d4bc6",
+    "members": {
+      "https://archive.org/download/ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub/%5BPS4%5D%20Kingdom%20Hearts%20HD%20I.5%20%2B%20II.5%20ReMIX%20%28UNDUB%29.zip/EP0082-CUSA05786_00-KINGDOMHEART1525-A0100-V0100.pkg": {
+        "name": "EP0082-CUSA05786_00-KINGDOMHEART1525-A0100-V0100.pkg",
+        "size": 44277235712
+      },
+      "https://archive.org/download/ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub/%5BPS4%5D%20Kingdom%20Hearts%20HD%20I.5%20%2B%20II.5%20ReMIX%20%28UNDUB%29.zip/EP0082-CUSA05786_00-KINGDOMHEART1525-A0104-V0100.pkg": {
+        "name": "EP0082-CUSA05786_00-KINGDOMHEART1525-A0104-V0100.pkg",
+        "size": 10407116800
+      },
+      "https://archive.org/download/ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub/%5BPS4%5D%20Kingdom%20Hearts%20HD%20I.5%20%2B%20II.5%20ReMIX%20%28UNDUB%29.zip/EP0082-CUSA05786_00-KINGDOMHEARTADD0-A0000-V0100.pkg": {
+        "name": "EP0082-CUSA05786_00-KINGDOMHEARTADD0-A0000-V0100.pkg",
+        "size": 9893052416
+      },
+      "https://archive.org/download/ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub/%5BPS4%5D%20Kingdom%20Hearts%20HD%20I.5%20%2B%20II.5%20ReMIX%20%28UNDUB%29.zip/EP0082-CUSA05786_00-KINGDOMHEARTADD1-A0000-V0100.pkg": {
+        "name": "EP0082-CUSA05786_00-KINGDOMHEARTADD1-A0000-V0100.pkg",
+        "size": 353370112
+      }
+    },
+    "mtime": "1681682730",
+    "result": "archive",
+    "sha1": "191ba3489ab0674ab45b7a724e668914220c6856",
+    "size": "64946189660"
+  },
+  "https://archive.org/download/ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub/%5BPS4%5D%20Kingdom%20Hearts%20HD%20I.5%20%2B%20II.5%20ReMIX%20%28UNDUB%29.zip/EP0082-CUSA05786_00-KINGDOMHEART1525-A0100-V0100.pkg": {
+    "archive": "[PS4] Kingdom Hearts HD I.5 + II.5 ReMIX (UNDUB).zip",
+    "filename": "[PS4] Kingdom Hearts HD I.5 + II.5 ReMIX (UNDUB).zip/EP0082-CUSA05786_00-KINGDOMHEART1525-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0082-CUSA05786_00-KINGDOMHEART1525",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 44277235712
+    },
+    "images": {
+      "cover": "images/323c1067e7cc79bd9ccef453fc2c1d517876b2fa50e182bbddfa45d0a9bfbec4.jpg"
+    },
+    "item": "ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388610,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "EP0082-CUSA05786_00-KINGDOMHEART1525",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 5,
+      "PUBTOOLINFO": "c_date=20201015,sdk_ver=04500000,st_type=digital50,snd0_loud=-24.11,img0_l0_size=42227,img0_l1_size=0,img0_sc_ksize=22528,img0_pc_ksize=29568",
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72351744,
+      "TITLE": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_01": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_02": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_03": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_04": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_05": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_18": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_ID": "CUSA05786",
+      "USER_DEFINED_PARAM_1": 2,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 44277235712,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUSA05786"
+  },
+  "https://archive.org/download/ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub/%5BPS4%5D%20Kingdom%20Hearts%20HD%20I.5%20%2B%20II.5%20ReMIX%20%28UNDUB%29.zip/EP0082-CUSA05786_00-KINGDOMHEART1525-A0104-V0100.pkg": {
+    "archive": "[PS4] Kingdom Hearts HD I.5 + II.5 ReMIX (UNDUB).zip",
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "[PS4] Kingdom Hearts HD I.5 + II.5 ReMIX (UNDUB).zip/EP0082-CUSA05786_00-KINGDOMHEART1525-A0104-V0100.pkg",
+    "header": {
+      "content_flags": 1647312896,
+      "content_id": "EP0082-CUSA05786_00-KINGDOMHEART1525",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 10407116800
+    },
+    "item": "ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub",
+    "kind": "updates",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.04",
+      "ATTRIBUTE": 8388610,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gp",
+      "CONTENT_ID": "EP0082-CUSA05786_00-KINGDOMHEART1525",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 5,
+      "PUBTOOLINFO": "c_date=20201205,sdk_ver=04008000,st_type=digital25,img0_l0_size=9925,img0_l1_size=0,img0_sc_ksize=5632,img0_pc_ksize=7424",
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72351744,
+      "TITLE": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_01": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_02": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_03": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_04": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_05": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_18": "KINGDOM HEARTS - HD 1.5+2.5 ReMIX - [Undub]",
+      "TITLE_ID": "CUSA05786",
+      "USER_DEFINED_PARAM_1": 2,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.00",
+    "size": 10407116800,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUSA05786"
+  },
+  "https://archive.org/download/ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub/%5BPS4%5D%20Kingdom%20Hearts%20HD%20I.5%20%2B%20II.5%20ReMIX%20%28UNDUB%29.zip/EP0082-CUSA05786_00-KINGDOMHEARTADD0-A0000-V0100.pkg": {
+    "archive": "[PS4] Kingdom Hearts HD I.5 + II.5 ReMIX (UNDUB).zip",
+    "filename": "[PS4] Kingdom Hearts HD I.5 + II.5 ReMIX (UNDUB).zip/EP0082-CUSA05786_00-KINGDOMHEARTADD0-A0000-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0082-CUSA05786_00-KINGDOMHEARTADD0",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 9893052416
+    },
+    "images": {
+      "cover": "images/cf7da4cba0cef4b98c689c05641a4e0b12409647faea67fd239610b8fe3229ce.jpg"
+    },
+    "item": "ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0082-CUSA05786_00-KINGDOMHEARTADD0",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20200121,img0_l0_size=9435,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=7040",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "KINGDOM HEARTS HD 1.5 + 2.5 ReMIX – KINGDOM HEARTS Theater",
+      "TITLE_02": "KINGDOM HEARTS HD 1.5 + 2.5 ReMIX – KINGDOM HEARTS - Ajout du mode Théâtre",
+      "TITLE_03": "Añadido el modo Escenas a KINGDOM HEARTS HD 1.5 + 2.5 ReMIX – KINGDOM HEARTS.",
+      "TITLE_04": "KINGDOM HEARTS HD 1.5 + 2.5 ReMIX – KINGDOM HEARTS Kino",
+      "TITLE_05": "Aggiunto il Teatro di KINGDOM HEARTS - KINGDOM HEARTS HD 1.5 + 2.5 ReMIX",
+      "TITLE_18": "KINGDOM HEARTS HD 1.5 + 2.5 ReMIX – KINGDOM HEARTS Theater",
+      "TITLE_ID": "CUSA05786",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 9893052416,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA05786"
+  },
+  "https://archive.org/download/ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub/%5BPS4%5D%20Kingdom%20Hearts%20HD%20I.5%20%2B%20II.5%20ReMIX%20%28UNDUB%29.zip/EP0082-CUSA05786_00-KINGDOMHEARTADD1-A0000-V0100.pkg": {
+    "archive": "[PS4] Kingdom Hearts HD I.5 + II.5 ReMIX (UNDUB).zip",
+    "filename": "[PS4] Kingdom Hearts HD I.5 + II.5 ReMIX (UNDUB).zip/EP0082-CUSA05786_00-KINGDOMHEARTADD1-A0000-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0082-CUSA05786_00-KINGDOMHEARTADD1",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 353370112
+    },
+    "images": {
+      "cover": "images/edf2c478b66bf1d8bcc7d8fa7d556d2356de1e0ab1ba7a3356d7047db97db2c3.jpg"
+    },
+    "item": "ps4-kingdom-hearts-hd-i.5-ii.5-remix-undub",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0082-CUSA05786_00-KINGDOMHEARTADD1",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20200121,img0_l0_size=337,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=768",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "KINGDOM HEARTS HD 1.5 + 2.5 ReMIX – KINGDOM HEARTS 358/2 Days Additional Scene",
+      "TITLE_02": "KINGDOM HEARTS HD 1.5 + 2.5 ReMIX – KINGDOM HEARTS 358/2 -   Ajout d'une scène supplémentaire",
+      "TITLE_03": "Añadida una escena adicional a KINGDOM HEARTS HD 1.5 + 2.5 ReMIX – KINGDOM HEARTS 358/2.",
+      "TITLE_04": "KINGDOM HEARTS HD 1.5 + 2.5 ReMIX – KINGDOM HEARTS 358/2 Days Zusätzliche Szene",
+      "TITLE_05": "Aggiunta una scene extra per KINGDOM HEARTS 358/2 Days - KINGDOM HEARTS HD 1.5 + 2.5 ReMIX",
+      "TITLE_18": "KINGDOM HEARTS HD 1.5 + 2.5 ReMIX – KINGDOM HEARTS 358/2 Days Additional Scene",
+      "TITLE_ID": "CUSA05786",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 353370112,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA05786"
+  },
   "https://archive.org/download/ps4-kiosk-idu-discs/P.T%20%28Silent%20Hills%29%20Demo%20%28USA%29/UP4511-CUSA01127_00-PPPPPPPPTTTTTTTT.pkg": {
     "backport_evidence": [
       "sdk_below_system_ver"
@@ -566409,6 +567230,2468 @@
     "status": "cataloged",
     "system_firmware": "1.72",
     "title_id": "CUSA01127"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/ANONYMOUS%20DYNAMIC%20THEME.zip": {
+    "filename": "ANONYMOUS DYNAMIC THEME.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "aa767cca9ff56aaf2cdc41fe195e8ea9",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/ANONYMOUS%20DYNAMIC%20THEME.zip/UP2099-CUSA02478_00-0000000000000169_1.pkg": {
+        "name": "UP2099-CUSA02478_00-0000000000000169_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/ANONYMOUS%20DYNAMIC%20THEME.zip/UP2099-CUSA02478_00-0000000000000169_2.pkg": {
+        "name": "UP2099-CUSA02478_00-0000000000000169_2.pkg",
+        "size": 19136512
+      }
+    },
+    "mtime": "1783547883",
+    "result": "archive",
+    "sha1": "2434b57aae1c7316e624911bf679c2bcecd9f923",
+    "size": "19683484"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/ANONYMOUS%20DYNAMIC%20THEME.zip/UP2099-CUSA02478_00-0000000000000169_1.pkg": {
+    "archive": "ANONYMOUS DYNAMIC THEME.zip",
+    "filename": "ANONYMOUS DYNAMIC THEME.zip/UP2099-CUSA02478_00-0000000000000169_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP2099-CUSA02478_00-0000000000000169",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP2099-CUSA02478_00-0000000000000169",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "POPULAS MEDIA",
+      "PUBTOOLINFO": "c_date=20251206,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "ANONYMOUS DYNAMIC THEME",
+      "TITLE_ID": "CUSA02478",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/ANONYMOUS%20DYNAMIC%20THEME.zip/UP2099-CUSA02478_00-0000000000000169_2.pkg": {
+    "archive": "ANONYMOUS DYNAMIC THEME.zip",
+    "filename": "ANONYMOUS DYNAMIC THEME.zip/UP2099-CUSA02478_00-0000000000000169_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP2099-CUSA02478_00-0000000000000169",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 19136512
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP2099-CUSA02478_00-0000000000000169",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "POPULAS MEDIA",
+      "PUBTOOLINFO": "c_date=20160516,img0_l0_size=19,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 37158912,
+      "TITLE": "ANONYMOUS DYNAMIC THEME",
+      "TITLE_ID": "CUSA02478",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 19136512,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/ARK%20Survival%20Evolved%20Theme.zip": {
+    "filename": "ARK Survival Evolved Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "c6fb4296534cee3f9b10e3f7152adcdf",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/ARK%20Survival%20Evolved%20Theme.zip/UP0691-CUSA06676_00-UTH0000000007865_1.pkg": {
+        "name": "UP0691-CUSA06676_00-UTH0000000007865_1.pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/ARK%20Survival%20Evolved%20Theme.zip/UP0691-CUSA06676_00-UTH0000000007865_2.pkg": {
+        "name": "UP0691-CUSA06676_00-UTH0000000007865_2.pkg",
+        "size": 13500416
+      }
+    },
+    "mtime": "1783548115",
+    "result": "archive",
+    "sha1": "294acfdb73d9830ea1ba615b2f5cc041b26c9c3b",
+    "size": "13810019"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/ARK%20Survival%20Evolved%20Theme.zip/UP0691-CUSA06676_00-UTH0000000007865_1.pkg": {
+    "archive": "ARK Survival Evolved Theme.zip",
+    "filename": "ARK Survival Evolved Theme.zip/UP0691-CUSA06676_00-UTH0000000007865_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0691-CUSA06676_00-UTH0000000007865",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1572864
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0691-CUSA06676_00-UTH0000000007865",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Studio Wildcard",
+      "PUBTOOLINFO": "c_date=20251206,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "ARK: Survival Evolved Theme",
+      "TITLE_ID": "CUSA06676",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/ARK%20Survival%20Evolved%20Theme.zip/UP0691-CUSA06676_00-UTH0000000007865_2.pkg": {
+    "archive": "ARK Survival Evolved Theme.zip",
+    "filename": "ARK Survival Evolved Theme.zip/UP0691-CUSA06676_00-UTH0000000007865_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP0691-CUSA06676_00-UTH0000000007865",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 13500416
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0691-CUSA06676_00-UTH0000000007865",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Studio Wildcard",
+      "PUBTOOLINFO": "c_date=20190725,img0_l0_size=13,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 56754176,
+      "TITLE": "ARK: Survival Evolved Theme",
+      "TITLE_ID": "CUSA06676",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 13500416,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Adams%20Venture%20Origins.zip": {
+    "filename": "Adams Venture Origins.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "a4a3c206e76e3c89996c8b8846d07b05",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Adams%20Venture%20Origins.zip/UP1470-CUSA03524_00-AVOTHEME00000000_1.pkg": {
+        "name": "UP1470-CUSA03524_00-AVOTHEME00000000_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Adams%20Venture%20Origins.zip/UP1470-CUSA03524_00-AVOTHEME00000000_2.pkg": {
+        "name": "UP1470-CUSA03524_00-AVOTHEME00000000_2.pkg",
+        "size": 8192000
+      }
+    },
+    "mtime": "1783546488",
+    "result": "archive",
+    "sha1": "62c5af94d60f7dd444698adeafda5c5fcb1071e1",
+    "size": "8726023"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Adams%20Venture%20Origins.zip/UP1470-CUSA03524_00-AVOTHEME00000000_1.pkg": {
+    "archive": "Adams Venture Origins.zip",
+    "filename": "Adams Venture Origins.zip/UP1470-CUSA03524_00-AVOTHEME00000000_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP1470-CUSA03524_00-AVOTHEME00000000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA03524_00-AVOTHEME00000000",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20251206,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Adam's Venture: Origins",
+      "TITLE_ID": "CUSA03524",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Adams%20Venture%20Origins.zip/UP1470-CUSA03524_00-AVOTHEME00000000_2.pkg": {
+    "archive": "Adams Venture Origins.zip",
+    "filename": "Adams Venture Origins.zip/UP1470-CUSA03524_00-AVOTHEME00000000_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP1470-CUSA03524_00-AVOTHEME00000000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 8192000
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA03524_00-AVOTHEME00000000",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20160615,img0_l0_size=8,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 37158912,
+      "TITLE": "Adam's Venture: Origins",
+      "TITLE_ID": "CUSA03524",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 8192000,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Boss%20Theme.zip": {
+    "filename": "AereA Boss Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "44290f63fdd5b3b4cdb1f24e0bfae84c",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Boss%20Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME200_1.pkg": {
+        "name": "UP1470-CUSA08128_00-AEREAUSSTHEME200_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Boss%20Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME200_2.pkg": {
+        "name": "UP1470-CUSA08128_00-AEREAUSSTHEME200_2.pkg",
+        "size": 7602176
+      }
+    },
+    "mtime": "1783546629",
+    "result": "archive",
+    "sha1": "4479292c911818d23ae781f4813f5203b531f1a5",
+    "size": "7826714"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Boss%20Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME200_1.pkg": {
+    "archive": "AereA Boss Theme.zip",
+    "filename": "AereA Boss Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME200_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP1470-CUSA08128_00-AEREAUSSTHEME200",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA08128_00-AEREAUSSTHEME200",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20260619,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "AereA: Boss Theme",
+      "TITLE_ID": "CUSA08128",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Boss%20Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME200_2.pkg": {
+    "archive": "AereA Boss Theme.zip",
+    "filename": "AereA Boss Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME200_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP1470-CUSA08128_00-AEREAUSSTHEME200",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 7602176
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA08128_00-AEREAUSSTHEME200",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20170421,bgmhome_loud=-32.40,img0_l0_size=8,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 42139648,
+      "TITLE": "AereA: Boss Theme",
+      "TITLE_ID": "CUSA08128",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 7602176,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Concert%20Hall%20Theme.zip": {
+    "filename": "AereA Concert Hall Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "29853f0bf1bf87b507ade5c8220daf9f",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Concert%20Hall%20Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME300_1.pkg": {
+        "name": "UP1470-CUSA08128_00-AEREAUSSTHEME300_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Concert%20Hall%20Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME300_2.pkg": {
+        "name": "UP1470-CUSA08128_00-AEREAUSSTHEME300_2.pkg",
+        "size": 15073280
+      }
+    },
+    "mtime": "1783546840",
+    "result": "archive",
+    "sha1": "0ee5f7ae4d2b12acfe43c11acebd4eac6f10d8e6",
+    "size": "15756651"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Concert%20Hall%20Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME300_1.pkg": {
+    "archive": "AereA Concert Hall Theme.zip",
+    "filename": "AereA Concert Hall Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME300_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP1470-CUSA08128_00-AEREAUSSTHEME300",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA08128_00-AEREAUSSTHEME300",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20260619,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "AereA: Concert Hall Theme",
+      "TITLE_ID": "CUSA08128",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Concert%20Hall%20Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME300_2.pkg": {
+    "archive": "AereA Concert Hall Theme.zip",
+    "filename": "AereA Concert Hall Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME300_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP1470-CUSA08128_00-AEREAUSSTHEME300",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 15073280
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA08128_00-AEREAUSSTHEME300",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20170421,bgmhome_loud=-35.99,img0_l0_size=15,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 42139648,
+      "TITLE": "AereA: Concert Hall Theme",
+      "TITLE_ID": "CUSA08128",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 15073280,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Dynamic%20Airship%20Theme.zip": {
+    "filename": "AereA Dynamic Airship Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "24b757ff3b6bf88f0d4bb416b1606949",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Dynamic%20Airship%20Theme.zip/UP1470-CUSA08128_00-AEREAUSDTHEME100_1.pkg": {
+        "name": "UP1470-CUSA08128_00-AEREAUSDTHEME100_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Dynamic%20Airship%20Theme.zip/UP1470-CUSA08128_00-AEREAUSDTHEME100_2.pkg": {
+        "name": "UP1470-CUSA08128_00-AEREAUSDTHEME100_2.pkg",
+        "size": 15597568
+      }
+    },
+    "mtime": "1783547051",
+    "result": "archive",
+    "sha1": "26b45b8b36b67c84113c1b26e7bf51736e11d169",
+    "size": "15984370"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Dynamic%20Airship%20Theme.zip/UP1470-CUSA08128_00-AEREAUSDTHEME100_1.pkg": {
+    "archive": "AereA Dynamic Airship Theme.zip",
+    "filename": "AereA Dynamic Airship Theme.zip/UP1470-CUSA08128_00-AEREAUSDTHEME100_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP1470-CUSA08128_00-AEREAUSDTHEME100",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA08128_00-AEREAUSDTHEME100",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20260619,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "AereA: Dynamic Airship Theme",
+      "TITLE_ID": "CUSA08128",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Dynamic%20Airship%20Theme.zip/UP1470-CUSA08128_00-AEREAUSDTHEME100_2.pkg": {
+    "archive": "AereA Dynamic Airship Theme.zip",
+    "filename": "AereA Dynamic Airship Theme.zip/UP1470-CUSA08128_00-AEREAUSDTHEME100_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP1470-CUSA08128_00-AEREAUSDTHEME100",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 15597568
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA08128_00-AEREAUSDTHEME100",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20170426,bgmhome_loud=-33.86,img0_l0_size=15,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 42139648,
+      "TITLE": "AereA: Dynamic Airship Theme",
+      "TITLE_ID": "CUSA08128",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 15597568,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Hero%20Theme.zip": {
+    "filename": "AereA Hero Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "a4ebde28de63a03c6aa8b8dc831004c5",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Hero%20Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME100_1.pkg": {
+        "name": "UP1470-CUSA08128_00-AEREAUSSTHEME100_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Hero%20Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME100_2.pkg": {
+        "name": "UP1470-CUSA08128_00-AEREAUSSTHEME100_2.pkg",
+        "size": 12451840
+      }
+    },
+    "mtime": "1783547246",
+    "result": "archive",
+    "sha1": "90b08360ecf53037d06638b2819feca5dd04b084",
+    "size": "12960314"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Hero%20Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME100_1.pkg": {
+    "archive": "AereA Hero Theme.zip",
+    "filename": "AereA Hero Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME100_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP1470-CUSA08128_00-AEREAUSSTHEME100",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA08128_00-AEREAUSSTHEME100",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20260619,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "AereA: Hero Theme",
+      "TITLE_ID": "CUSA08128",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/AereA%20Hero%20Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME100_2.pkg": {
+    "archive": "AereA Hero Theme.zip",
+    "filename": "AereA Hero Theme.zip/UP1470-CUSA08128_00-AEREAUSSTHEME100_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP1470-CUSA08128_00-AEREAUSSTHEME100",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 12451840
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA08128_00-AEREAUSSTHEME100",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20170421,bgmhome_loud=-32.92,img0_l0_size=12,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 42139648,
+      "TITLE": "AereA: Hero Theme",
+      "TITLE_ID": "CUSA08128",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 12451840,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Allied%20Assault.zip": {
+    "filename": "Allied Assault.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "fb0986ddb3826d3fe36eff7c7200918f",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Allied%20Assault.zip/UP8812-CUSA05210_00-0000000000000004_1.pkg": {
+        "name": "UP8812-CUSA05210_00-0000000000000004_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Allied%20Assault.zip/UP8812-CUSA05210_00-0000000000000004_2.pkg": {
+        "name": "UP8812-CUSA05210_00-0000000000000004_2.pkg",
+        "size": 5767168
+      }
+    },
+    "mtime": "1783547343",
+    "result": "archive",
+    "sha1": "89666010006d6a7a8c2ea2cff128f5d05ddbb6fb",
+    "size": "5883605"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Allied%20Assault.zip/UP8812-CUSA05210_00-0000000000000004_1.pkg": {
+    "archive": "Allied Assault.zip",
+    "filename": "Allied Assault.zip/UP8812-CUSA05210_00-0000000000000004_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP8812-CUSA05210_00-0000000000000004",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP8812-CUSA05210_00-0000000000000004",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Top Rated | ★★★★★",
+      "PUBTOOLINFO": "c_date=20251206,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Allied Assault",
+      "TITLE_ID": "CUSA05210",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Allied%20Assault.zip/UP8812-CUSA05210_00-0000000000000004_2.pkg": {
+    "archive": "Allied Assault.zip",
+    "filename": "Allied Assault.zip/UP8812-CUSA05210_00-0000000000000004_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP8812-CUSA05210_00-0000000000000004",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 5767168
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP8812-CUSA05210_00-0000000000000004",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Top Rated | ★★★★★",
+      "PUBTOOLINFO": "c_date=20160420,img0_l0_size=6,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 34930688,
+      "TITLE": "Allied Assault",
+      "TITLE_ID": "CUSA05210",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 5767168,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Allied%20Victory.zip": {
+    "filename": "Allied Victory.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "709d680db0b148011caba67b2fa1b637",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Allied%20Victory.zip/UP8812-CUSA05210_00-0000000000000013_1.pkg": {
+        "name": "UP8812-CUSA05210_00-0000000000000013_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Allied%20Victory.zip/UP8812-CUSA05210_00-0000000000000013_2.pkg": {
+        "name": "UP8812-CUSA05210_00-0000000000000013_2.pkg",
+        "size": 4784128
+      }
+    },
+    "mtime": "1783547352",
+    "result": "archive",
+    "sha1": "ff2d78b1d5ee80c8b01118244224eb293caf7bd8",
+    "size": "4926054"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Allied%20Victory.zip/UP8812-CUSA05210_00-0000000000000013_1.pkg": {
+    "archive": "Allied Victory.zip",
+    "filename": "Allied Victory.zip/UP8812-CUSA05210_00-0000000000000013_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP8812-CUSA05210_00-0000000000000013",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP8812-CUSA05210_00-0000000000000013",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Top Rated | ★★★★★",
+      "PUBTOOLINFO": "c_date=20251206,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Allied Victory",
+      "TITLE_ID": "CUSA05210",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Allied%20Victory.zip/UP8812-CUSA05210_00-0000000000000013_2.pkg": {
+    "archive": "Allied Victory.zip",
+    "filename": "Allied Victory.zip/UP8812-CUSA05210_00-0000000000000013_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP8812-CUSA05210_00-0000000000000013",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 4784128
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP8812-CUSA05210_00-0000000000000013",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Top Rated | ★★★★★",
+      "PUBTOOLINFO": "c_date=20160513,img0_l0_size=5,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 37158912,
+      "TITLE": "Allied Victory",
+      "TITLE_ID": "CUSA05210",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 4784128,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Amazing%20Space%20Dream%20Dynamic%20Theme.zip": {
+    "filename": "Amazing Space Dream Dynamic Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "33cffc9a24796ff0d2c4e834e340d086",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Amazing%20Space%20Dream%20Dynamic%20Theme.zip/UP1415-CUSA03724_00-2016120411350005_1.pkg": {
+        "name": "UP1415-CUSA03724_00-2016120411350005_1.pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Amazing%20Space%20Dream%20Dynamic%20Theme.zip/UP1415-CUSA03724_00-2016120411350005_2.pkg": {
+        "name": "UP1415-CUSA03724_00-2016120411350005_2.pkg",
+        "size": 18087936
+      }
+    },
+    "mtime": "1783547607",
+    "result": "archive",
+    "sha1": "2da23c42b7ca641f9ed9b371592071b08bd37bcb",
+    "size": "18760806"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Amazing%20Space%20Dream%20Dynamic%20Theme.zip/UP1415-CUSA03724_00-2016120411350005_1.pkg": {
+    "archive": "Amazing Space Dream Dynamic Theme.zip",
+    "filename": "Amazing Space Dream Dynamic Theme.zip/UP1415-CUSA03724_00-2016120411350005_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP1415-CUSA03724_00-2016120411350005",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1572864
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1415-CUSA03724_00-2016120411350005",
+      "CONTENT_VER": "01.01",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Warlock",
+      "PROVIDER_01": "Warlock",
+      "PROVIDER_02": "Warlock",
+      "PROVIDER_17": "Warlock",
+      "PROVIDER_20": "Warlock",
+      "PUBTOOLINFO": "c_date=20251206,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Amazing Space Dream Dynamic Theme",
+      "TITLE_01": "Amazing Space Dream Dynamic Theme",
+      "TITLE_02": "Incroyable rêve spatial thème dynamique",
+      "TITLE_17": "Sonho espantoso do espaço tema dinâmico",
+      "TITLE_20": "Increíble sueño del espacio tema dinámico",
+      "TITLE_ID": "CUSA03724",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Amazing%20Space%20Dream%20Dynamic%20Theme.zip/UP1415-CUSA03724_00-2016120411350005_2.pkg": {
+    "archive": "Amazing Space Dream Dynamic Theme.zip",
+    "filename": "Amazing Space Dream Dynamic Theme.zip/UP1415-CUSA03724_00-2016120411350005_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP1415-CUSA03724_00-2016120411350005",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 18087936
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1415-CUSA03724_00-2016120411350005",
+      "CONTENT_VER": "01.01",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Warlock",
+      "PROVIDER_01": "Warlock",
+      "PROVIDER_02": "Warlock",
+      "PROVIDER_17": "Warlock",
+      "PROVIDER_20": "Warlock",
+      "PUBTOOLINFO": "c_date=20161206,bgmhome_loud=-26.89,img0_l0_size=18,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 40435712,
+      "TITLE": "Amazing Space Dream Dynamic Theme",
+      "TITLE_01": "Amazing Space Dream Dynamic Theme",
+      "TITLE_02": "Incroyable rêve spatial thème dynamique",
+      "TITLE_17": "Sonho espantoso do espaço tema dinâmico",
+      "TITLE_20": "Increíble sueño del espacio tema dinámico",
+      "TITLE_ID": "CUSA03724",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 18087936,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Aztec%20Temple.zip": {
+    "filename": "Aztec Temple.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "091c57d86763d77f504c309ae979a834",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Aztec%20Temple.zip/UP4396-CUSA04449_00-DYNAMICTHEME0033_1.pkg": {
+        "name": "UP4396-CUSA04449_00-DYNAMICTHEME0033_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Aztec%20Temple.zip/UP4396-CUSA04449_00-DYNAMICTHEME0033_2.pkg": {
+        "name": "UP4396-CUSA04449_00-DYNAMICTHEME0033_2.pkg",
+        "size": 21299200
+      }
+    },
+    "mtime": "1783548409",
+    "result": "archive",
+    "sha1": "4f71d8e0ea454b70d7edc414f2bde57b0099d454",
+    "size": "21686341"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Aztec%20Temple.zip/UP4396-CUSA04449_00-DYNAMICTHEME0033_1.pkg": {
+    "archive": "Aztec Temple.zip",
+    "filename": "Aztec Temple.zip/UP4396-CUSA04449_00-DYNAMICTHEME0033_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP4396-CUSA04449_00-DYNAMICTHEME0033",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP4396-CUSA04449_00-DYNAMICTHEME0033",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Mass Creation",
+      "PUBTOOLINFO": "c_date=20251206,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Aztec Temple",
+      "TITLE_ID": "CUSA04449",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Aztec%20Temple.zip/UP4396-CUSA04449_00-DYNAMICTHEME0033_2.pkg": {
+    "archive": "Aztec Temple.zip",
+    "filename": "Aztec Temple.zip/UP4396-CUSA04449_00-DYNAMICTHEME0033_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP4396-CUSA04449_00-DYNAMICTHEME0033",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 21299200
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP4396-CUSA04449_00-DYNAMICTHEME0033",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Mass Creation",
+      "PUBTOOLINFO": "c_date=20161124,bgmhome_loud=-33.43,img0_l0_size=21,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 40370176,
+      "TITLE": "Aztec Temple",
+      "TITLE_ID": "CUSA04449",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 21299200,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Borderlands%203%20Dynamic%20Theme.zip": {
+    "filename": "Borderlands 3 Dynamic Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "95e3a93250173f19c294c3cab6c35a8a",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Borderlands%203%20Dynamic%20Theme.zip/UP1001-CUSA07823_00-ETH0000000002703_1.pkg": {
+        "name": "UP1001-CUSA07823_00-ETH0000000002703_1.pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Borderlands%203%20Dynamic%20Theme.zip/UP1001-CUSA07823_00-ETH0000000002703_2.pkg": {
+        "name": "UP1001-CUSA07823_00-ETH0000000002703_2.pkg",
+        "size": 67960832
+      }
+    },
+    "mtime": "1783549401",
+    "result": "archive",
+    "sha1": "9f23478be333ad7dbb6493015b9422ab26497398",
+    "size": "68284817"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Borderlands%203%20Dynamic%20Theme.zip/UP1001-CUSA07823_00-ETH0000000002703_1.pkg": {
+    "archive": "Borderlands 3 Dynamic Theme.zip",
+    "filename": "Borderlands 3 Dynamic Theme.zip/UP1001-CUSA07823_00-ETH0000000002703_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP1001-CUSA07823_00-ETH0000000002703",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1572864
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1001-CUSA07823_00-ETH0000000002703",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "2K",
+      "PUBTOOLINFO": "c_date=20251207,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Borderlands 3 Dynamic Theme",
+      "TITLE_ID": "CUSA07823",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Borderlands%203%20Dynamic%20Theme.zip/UP1001-CUSA07823_00-ETH0000000002703_2.pkg": {
+    "archive": "Borderlands 3 Dynamic Theme.zip",
+    "filename": "Borderlands 3 Dynamic Theme.zip/UP1001-CUSA07823_00-ETH0000000002703_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP1001-CUSA07823_00-ETH0000000002703",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 67960832
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1001-CUSA07823_00-ETH0000000002703",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "2K",
+      "PUBTOOLINFO": "c_date=20190301,bgmhome_loud=-41.87,img0_l0_size=65,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 55902208,
+      "TITLE": "Borderlands 3 Dynamic Theme",
+      "TITLE_ID": "CUSA07823",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 67960832,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Brain%20Breaker%20Aurora%20Space%20Nature%20Mountain%20Dynamic%20Theme.zip": {
+    "filename": "Brain Breaker Aurora Space Nature Mountain Dynamic Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "818cf74aac3d8399b794db6ff9e780b8",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Brain%20Breaker%20Aurora%20Space%20Nature%20Mountain%20Dynamic%20Theme.zip/UP5641-CUSA16631_00-ERIKGAMESTHAV022_1.pkg": {
+        "name": "UP5641-CUSA16631_00-ERIKGAMESTHAV022_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Brain%20Breaker%20Aurora%20Space%20Nature%20Mountain%20Dynamic%20Theme.zip/UP5641-CUSA16631_00-ERIKGAMESTHAV022_2.pkg": {
+        "name": "UP5641-CUSA16631_00-ERIKGAMESTHAV022_2.pkg",
+        "size": 11206656
+      }
+    },
+    "mtime": "1783549572",
+    "result": "archive",
+    "sha1": "e2166d3daa6579bbfb0c63a35c33680f541375f8",
+    "size": "11785930"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Brain%20Breaker%20Aurora%20Space%20Nature%20Mountain%20Dynamic%20Theme.zip/UP5641-CUSA16631_00-ERIKGAMESTHAV022_1.pkg": {
+    "archive": "Brain Breaker Aurora Space Nature Mountain Dynamic Theme.zip",
+    "filename": "Brain Breaker Aurora Space Nature Mountain Dynamic Theme.zip/UP5641-CUSA16631_00-ERIKGAMESTHAV022_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP5641-CUSA16631_00-ERIKGAMESTHAV022",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP5641-CUSA16631_00-ERIKGAMESTHAV022",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Erik Games",
+      "PUBTOOLINFO": "c_date=20251206,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Brain Breaker Aurora Space Nature Mountain Dynamic Theme",
+      "TITLE_ID": "CUSA16631",
+      "VERSION": "01.01"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Brain%20Breaker%20Aurora%20Space%20Nature%20Mountain%20Dynamic%20Theme.zip/UP5641-CUSA16631_00-ERIKGAMESTHAV022_2.pkg": {
+    "archive": "Brain Breaker Aurora Space Nature Mountain Dynamic Theme.zip",
+    "filename": "Brain Breaker Aurora Space Nature Mountain Dynamic Theme.zip/UP5641-CUSA16631_00-ERIKGAMESTHAV022_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP5641-CUSA16631_00-ERIKGAMESTHAV022",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 11206656
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP5641-CUSA16631_00-ERIKGAMESTHAV022",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Erik Games",
+      "PUBTOOLINFO": "c_date=20191002,bgmhome_loud=-30.52,img0_l0_size=11,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 56754176,
+      "TITLE": "Brain Breaker Aurora Space Nature Mountain Dynamic Theme",
+      "TITLE_ID": "CUSA16631",
+      "VERSION": "01.01"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 11206656,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Concrete%20Genie%20-%20Lighthouse%20Dynamic%20Theme.zip": {
+    "filename": "Concrete Genie - Lighthouse Dynamic Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "d51659f56346f62b5a697d4a2b7cfcf4",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Concrete%20Genie%20-%20Lighthouse%20Dynamic%20Theme.zip/EP9000-CUSA11875_00-CGLIGHTHOUSEDT00_1.pkg": {
+        "name": "EP9000-CUSA11875_00-CGLIGHTHOUSEDT00_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Concrete%20Genie%20-%20Lighthouse%20Dynamic%20Theme.zip/EP9000-CUSA11875_00-CGLIGHTHOUSEDT00_2.pkg": {
+        "name": "EP9000-CUSA11875_00-CGLIGHTHOUSEDT00_2.pkg",
+        "size": 31653888
+      }
+    },
+    "mtime": "1783550011",
+    "result": "archive",
+    "sha1": "de1ba40cb25e45f8cc727cb477b51c424e96e8d5",
+    "size": "31980838"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Concrete%20Genie%20-%20Lighthouse%20Dynamic%20Theme.zip/EP9000-CUSA11875_00-CGLIGHTHOUSEDT00_1.pkg": {
+    "archive": "Concrete Genie - Lighthouse Dynamic Theme.zip",
+    "filename": "Concrete Genie - Lighthouse Dynamic Theme.zip/EP9000-CUSA11875_00-CGLIGHTHOUSEDT00_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP9000-CUSA11875_00-CGLIGHTHOUSEDT00",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP9000-CUSA11875_00-CGLIGHTHOUSEDT00",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_02": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_03": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_04": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_05": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_06": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_07": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_08": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_12": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_13": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_14": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_15": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_16": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_17": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_18": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_19": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_20": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_21": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_22": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_23": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_24": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_25": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_26": "Sony Interactive Entertainment Inc.",
+      "PUBTOOLINFO": "c_date=20251217,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Concrete Genie - Lighthouse Dynamic Theme",
+      "TITLE_02": "Concrete Genie - Thème dynamique Phare",
+      "TITLE_03": "Concrete Genie - Tema dinámico de faro",
+      "TITLE_04": "Concrete Genie - Dynamisches Leuchtturm-Design",
+      "TITLE_05": "Concrete Genie - Tema dinamico Faro",
+      "TITLE_06": "Concrete Genie - Dynamisch thema - Vuurtoren",
+      "TITLE_07": "Concrete Genie - Tema Dinâmico Farol",
+      "TITLE_08": "Concrete Genie - Динамическая тема «Маяк»",
+      "TITLE_12": "Concrete Genie - Dynaaminen Majakka-teema",
+      "TITLE_13": "Concrete Genie - Dynamiskt Fyrtornstema",
+      "TITLE_14": "Concrete Genie - Dynamisk Fyrtårns-tema",
+      "TITLE_15": "Concrete Genie - Dynamisk Fyrtårn-tema.",
+      "TITLE_16": "Concrete Genie - Dynamiczny motyw - Latarnia morska",
+      "TITLE_17": "Concrete Genie - Tema Dinâmico Farol",
+      "TITLE_18": "Concrete Genie - Lighthouse Dynamic Theme",
+      "TITLE_19": "Concrete Genie - Deniz Feneri Dinamik Teması",
+      "TITLE_20": "Concrete Genie - Tema dinámico de faro",
+      "TITLE_21": "سمة المنارة الديناميكية - Concrete Genie",
+      "TITLE_22": "Concrete Genie - Thème dynamique Phare",
+      "TITLE_23": "Concrete Genie - Dynamický motiv Maják",
+      "TITLE_24": "Concrete Genie - Világítótorony dinamikus téma",
+      "TITLE_25": "Concrete Genie - Δυναμικό Θέμα Φάρος",
+      "TITLE_26": "Concrete Genie - Tema Muzicala Farul",
+      "TITLE_ID": "CUSA11875",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Concrete%20Genie%20-%20Lighthouse%20Dynamic%20Theme.zip/EP9000-CUSA11875_00-CGLIGHTHOUSEDT00_2.pkg": {
+    "archive": "Concrete Genie - Lighthouse Dynamic Theme.zip",
+    "filename": "Concrete Genie - Lighthouse Dynamic Theme.zip/EP9000-CUSA11875_00-CGLIGHTHOUSEDT00_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "EP9000-CUSA11875_00-CGLIGHTHOUSEDT00",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 31653888
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP9000-CUSA11875_00-CGLIGHTHOUSEDT00",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_02": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_03": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_04": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_05": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_06": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_07": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_08": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_12": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_13": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_14": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_15": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_16": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_17": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_18": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_19": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_20": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_21": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_22": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_23": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_24": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_25": "Sony Interactive Entertainment Inc.",
+      "PROVIDER_26": "Sony Interactive Entertainment Inc.",
+      "PUBTOOLINFO": "c_date=20190220,bgmhome_loud=-35.71,img0_l0_size=31,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 55902208,
+      "TITLE": "Concrete Genie - Lighthouse Dynamic Theme",
+      "TITLE_02": "Concrete Genie - Thème dynamique Phare",
+      "TITLE_03": "Concrete Genie - Tema dinámico de faro",
+      "TITLE_04": "Concrete Genie - Dynamisches Leuchtturm-Design",
+      "TITLE_05": "Concrete Genie - Tema dinamico Faro",
+      "TITLE_06": "Concrete Genie - Dynamisch thema - Vuurtoren",
+      "TITLE_07": "Concrete Genie - Tema Dinâmico Farol",
+      "TITLE_08": "Concrete Genie - Динамическая тема «Маяк»",
+      "TITLE_12": "Concrete Genie - Dynaaminen Majakka-teema",
+      "TITLE_13": "Concrete Genie - Dynamiskt Fyrtornstema",
+      "TITLE_14": "Concrete Genie - Dynamisk Fyrtårns-tema",
+      "TITLE_15": "Concrete Genie - Dynamisk Fyrtårn-tema.",
+      "TITLE_16": "Concrete Genie - Dynamiczny motyw - Latarnia morska",
+      "TITLE_17": "Concrete Genie - Tema Dinâmico Farol",
+      "TITLE_18": "Concrete Genie - Lighthouse Dynamic Theme",
+      "TITLE_19": "Concrete Genie - Deniz Feneri Dinamik Teması",
+      "TITLE_20": "Concrete Genie - Tema dinámico de faro",
+      "TITLE_21": "سمة المنارة الديناميكية - Concrete Genie",
+      "TITLE_22": "Concrete Genie - Thème dynamique Phare",
+      "TITLE_23": "Concrete Genie - Dynamický motiv Maják",
+      "TITLE_24": "Concrete Genie - Világítótorony dinamikus téma",
+      "TITLE_25": "Concrete Genie - Δυναμικό Θέμα Φάρος",
+      "TITLE_26": "Concrete Genie - Tema Muzicala Farul",
+      "TITLE_ID": "CUSA11875",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 31653888,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Crash%20Team%20Racing%20Nitro-Fueled%20-%20Tiger%20Temple%20Theme.zip": {
+    "filename": "Crash Team Racing Nitro-Fueled - Tiger Temple Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "1d8b53d95249045cce7ec3e8aad932e6",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Crash%20Team%20Racing%20Nitro-Fueled%20-%20Tiger%20Temple%20Theme.zip/UP0002-CUSA13795_00-CTRTHEME00000003_1.pkg": {
+        "name": "UP0002-CUSA13795_00-CTRTHEME00000003_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Crash%20Team%20Racing%20Nitro-Fueled%20-%20Tiger%20Temple%20Theme.zip/UP0002-CUSA13795_00-CTRTHEME00000003_2.pkg": {
+        "name": "UP0002-CUSA13795_00-CTRTHEME00000003_2.pkg",
+        "size": 23527424
+      }
+    },
+    "mtime": "1783550377",
+    "result": "archive",
+    "sha1": "bbeebac8ad7547c1076292651f8e60099cb51599",
+    "size": "24119821"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Crash%20Team%20Racing%20Nitro-Fueled%20-%20Tiger%20Temple%20Theme.zip/UP0002-CUSA13795_00-CTRTHEME00000003_1.pkg": {
+    "archive": "Crash Team Racing Nitro-Fueled - Tiger Temple Theme.zip",
+    "filename": "Crash Team Racing Nitro-Fueled - Tiger Temple Theme.zip/UP0002-CUSA13795_00-CTRTHEME00000003_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0002-CUSA13795_00-CTRTHEME00000003",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0002-CUSA13795_00-CTRTHEME00000003",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Activision, Inc.",
+      "PUBTOOLINFO": "c_date=20260619,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Crash™ Team Racing Nitro-Fueled - Tiger Temple Theme",
+      "TITLE_ID": "CUSA13795",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Crash%20Team%20Racing%20Nitro-Fueled%20-%20Tiger%20Temple%20Theme.zip/UP0002-CUSA13795_00-CTRTHEME00000003_2.pkg": {
+    "archive": "Crash Team Racing Nitro-Fueled - Tiger Temple Theme.zip",
+    "filename": "Crash Team Racing Nitro-Fueled - Tiger Temple Theme.zip/UP0002-CUSA13795_00-CTRTHEME00000003_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP0002-CUSA13795_00-CTRTHEME00000003",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 23527424
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0002-CUSA13795_00-CTRTHEME00000003",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Activision, Inc.",
+      "PUBTOOLINFO": "c_date=20190531,bgmhome_loud=-34.17,img0_l0_size=23,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 56754176,
+      "TITLE": "Crash™ Team Racing Nitro-Fueled - Tiger Temple Theme",
+      "TITLE_ID": "CUSA13795",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 23527424,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Crunch%20The%20Numbers.zip": {
+    "filename": "Crunch The Numbers.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "01fed1c924d95728db1305d66df07fa4",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Crunch%20The%20Numbers.zip/EP3470-CUSA10061_00-CRUNCHTHENUMBERS_1.pkg": {
+        "name": "EP3470-CUSA10061_00-CRUNCHTHENUMBERS_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Crunch%20The%20Numbers.zip/EP3470-CUSA10061_00-CRUNCHTHENUMBERS_2.pkg": {
+        "name": "EP3470-CUSA10061_00-CRUNCHTHENUMBERS_2.pkg",
+        "size": 9437184
+      }
+    },
+    "mtime": "1783550513",
+    "result": "archive",
+    "sha1": "7cc1b19c2ff75a050fc90cedbffa19d97e331c01",
+    "size": "9571316"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Crunch%20The%20Numbers.zip/EP3470-CUSA10061_00-CRUNCHTHENUMBERS_1.pkg": {
+    "archive": "Crunch The Numbers.zip",
+    "filename": "Crunch The Numbers.zip/EP3470-CUSA10061_00-CRUNCHTHENUMBERS_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP3470-CUSA10061_00-CRUNCHTHENUMBERS",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP3470-CUSA10061_00-CRUNCHTHENUMBERS",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Crows Crows Crows",
+      "PUBTOOLINFO": "c_date=20260520,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Crunch The Numbers",
+      "TITLE_ID": "CUSA10061",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Crunch%20The%20Numbers.zip/EP3470-CUSA10061_00-CRUNCHTHENUMBERS_2.pkg": {
+    "archive": "Crunch The Numbers.zip",
+    "filename": "Crunch The Numbers.zip/EP3470-CUSA10061_00-CRUNCHTHENUMBERS_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "EP3470-CUSA10061_00-CRUNCHTHENUMBERS",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 9437184
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP3470-CUSA10061_00-CRUNCHTHENUMBERS",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Crows Crows Crows",
+      "PUBTOOLINFO": "c_date=20171212,bgmhome_loud=-32.83,img0_l0_size=9,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 51511296,
+      "TITLE": "Crunch The Numbers",
+      "TITLE_ID": "CUSA10061",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 9437184,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Days%20of%20Play%202021%20PlayStation%20Characters%20Theme.zip": {
+    "filename": "Days of Play 2021 PlayStation Characters Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "7f8fa4098faecc8782c07ed181334f43",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Days%20of%20Play%202021%20PlayStation%20Characters%20Theme.zip/UT0016-CUSA06833_00-DOP2021PSCHTHEME_1.pkg": {
+        "name": "UT0016-CUSA06833_00-DOP2021PSCHTHEME_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Days%20of%20Play%202021%20PlayStation%20Characters%20Theme.zip/UT0016-CUSA06833_00-DOP2021PSCHTHEME_2.pkg": {
+        "name": "UT0016-CUSA06833_00-DOP2021PSCHTHEME_2.pkg",
+        "size": 19202048
+      }
+    },
+    "mtime": "1783550841",
+    "result": "archive",
+    "sha1": "0adfeff68616c6923aa2f9e18dbf7c0f6b6a51b5",
+    "size": "19864500"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Days%20of%20Play%202021%20PlayStation%20Characters%20Theme.zip/UT0016-CUSA06833_00-DOP2021PSCHTHEME_1.pkg": {
+    "archive": "Days of Play 2021 PlayStation Characters Theme.zip",
+    "filename": "Days of Play 2021 PlayStation Characters Theme.zip/UT0016-CUSA06833_00-DOP2021PSCHTHEME_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UT0016-CUSA06833_00-DOP2021PSCHTHEME",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UT0016-CUSA06833_00-DOP2021PSCHTHEME",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Interactive Entertainment Inc.",
+      "PUBTOOLINFO": "c_date=20251206,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Days of Play™ 2021 PlayStation® Characters Theme",
+      "TITLE_ID": "CUSA06833",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Days%20of%20Play%202021%20PlayStation%20Characters%20Theme.zip/UT0016-CUSA06833_00-DOP2021PSCHTHEME_2.pkg": {
+    "archive": "Days of Play 2021 PlayStation Characters Theme.zip",
+    "filename": "Days of Play 2021 PlayStation Characters Theme.zip/UT0016-CUSA06833_00-DOP2021PSCHTHEME_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UT0016-CUSA06833_00-DOP2021PSCHTHEME",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 19202048
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UT0016-CUSA06833_00-DOP2021PSCHTHEME",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Interactive Entertainment Inc.",
+      "PUBTOOLINFO": "c_date=20210429,bgmhome_loud=-36.48,img0_l0_size=19,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Days of Play™ 2021 PlayStation® Characters Theme",
+      "TITLE_ID": "CUSA06833",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 19202048,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Days%20of%20Play%202021%20Theme.zip": {
+    "filename": "Days of Play 2021 Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "6ee20d14b68dc072fd8a8471c927da50",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Days%20of%20Play%202021%20Theme.zip/UT0016-CUSA06833_00-DOP2021THEME0000_1.pkg": {
+        "name": "UT0016-CUSA06833_00-DOP2021THEME0000_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Days%20of%20Play%202021%20Theme.zip/UT0016-CUSA06833_00-DOP2021THEME0000_2.pkg": {
+        "name": "UT0016-CUSA06833_00-DOP2021THEME0000_2.pkg",
+        "size": 10420224
+      }
+    },
+    "mtime": "1783551018",
+    "result": "archive",
+    "sha1": "e3c23aa52e3c71ea4157a5cd65643776fde3d4ca",
+    "size": "10419467"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Days%20of%20Play%202021%20Theme.zip/UT0016-CUSA06833_00-DOP2021THEME0000_1.pkg": {
+    "archive": "Days of Play 2021 Theme.zip",
+    "filename": "Days of Play 2021 Theme.zip/UT0016-CUSA06833_00-DOP2021THEME0000_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UT0016-CUSA06833_00-DOP2021THEME0000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UT0016-CUSA06833_00-DOP2021THEME0000",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Interactive Entertainment Inc.",
+      "PUBTOOLINFO": "c_date=20251206,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Days of Play™ 2021 Theme",
+      "TITLE_ID": "CUSA06833",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Days%20of%20Play%202021%20Theme.zip/UT0016-CUSA06833_00-DOP2021THEME0000_2.pkg": {
+    "archive": "Days of Play 2021 Theme.zip",
+    "filename": "Days of Play 2021 Theme.zip/UT0016-CUSA06833_00-DOP2021THEME0000_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UT0016-CUSA06833_00-DOP2021THEME0000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 10420224
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UT0016-CUSA06833_00-DOP2021THEME0000",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Interactive Entertainment Inc.",
+      "PUBTOOLINFO": "c_date=20210429,bgmhome_loud=-32.28,img0_l0_size=10,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Days of Play™ 2021 Theme",
+      "TITLE_ID": "CUSA06833",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 10420224,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Defunct%20Dust%20Racer%20Dynamic%20Theme.zip": {
+    "filename": "Defunct Dust Racer Dynamic Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "d6e4f74b39583f16a40e9380848ed8c9",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Defunct%20Dust%20Racer%20Dynamic%20Theme.zip/UP1470-CUSA08384_00-DEFUNCTUSDT00000_1.pkg": {
+        "name": "UP1470-CUSA08384_00-DEFUNCTUSDT00000_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Defunct%20Dust%20Racer%20Dynamic%20Theme.zip/UP1470-CUSA08384_00-DEFUNCTUSDT00000_2.pkg": {
+        "name": "UP1470-CUSA08384_00-DEFUNCTUSDT00000_2.pkg",
+        "size": 6094848
+      }
+    },
+    "mtime": "1783551202",
+    "result": "archive",
+    "sha1": "567e93f508132a5887eb38187bf964afcc6472ab",
+    "size": "6409121"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Defunct%20Dust%20Racer%20Dynamic%20Theme.zip/UP1470-CUSA08384_00-DEFUNCTUSDT00000_1.pkg": {
+    "archive": "Defunct Dust Racer Dynamic Theme.zip",
+    "filename": "Defunct Dust Racer Dynamic Theme.zip/UP1470-CUSA08384_00-DEFUNCTUSDT00000_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP1470-CUSA08384_00-DEFUNCTUSDT00000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA08384_00-DEFUNCTUSDT00000",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20260619,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Defunct: Dust Racer Dynamic Theme",
+      "TITLE_ID": "CUSA08384",
+      "VERSION": "01.01"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Defunct%20Dust%20Racer%20Dynamic%20Theme.zip/UP1470-CUSA08384_00-DEFUNCTUSDT00000_2.pkg": {
+    "archive": "Defunct Dust Racer Dynamic Theme.zip",
+    "filename": "Defunct Dust Racer Dynamic Theme.zip/UP1470-CUSA08384_00-DEFUNCTUSDT00000_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP1470-CUSA08384_00-DEFUNCTUSDT00000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 6094848
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA08384_00-DEFUNCTUSDT00000",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20171201,img0_l0_size=6,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 51511296,
+      "TITLE": "Defunct: Dust Racer Dynamic Theme",
+      "TITLE_ID": "CUSA08384",
+      "VERSION": "01.01"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 6094848,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Defunct%20Lost%20Woods%20Theme.zip": {
+    "filename": "Defunct Lost Woods Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "c2c91651495341bded6d4b57956b14f4",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Defunct%20Lost%20Woods%20Theme.zip/UP1470-CUSA08384_00-DEFUNCTEUST00000_1.pkg": {
+        "name": "UP1470-CUSA08384_00-DEFUNCTEUST00000_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Defunct%20Lost%20Woods%20Theme.zip/UP1470-CUSA08384_00-DEFUNCTEUST00000_2.pkg": {
+        "name": "UP1470-CUSA08384_00-DEFUNCTEUST00000_2.pkg",
+        "size": 10027008
+      }
+    },
+    "mtime": "1783551362",
+    "result": "archive",
+    "sha1": "6faa83af65dd90446a6af5fb21ad7c8561e8671b",
+    "size": "10578477"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Defunct%20Lost%20Woods%20Theme.zip/UP1470-CUSA08384_00-DEFUNCTEUST00000_1.pkg": {
+    "archive": "Defunct Lost Woods Theme.zip",
+    "filename": "Defunct Lost Woods Theme.zip/UP1470-CUSA08384_00-DEFUNCTEUST00000_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP1470-CUSA08384_00-DEFUNCTEUST00000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA08384_00-DEFUNCTEUST00000",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20260619,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Defunct: Lost Woods Theme",
+      "TITLE_ID": "CUSA08384",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Defunct%20Lost%20Woods%20Theme.zip/UP1470-CUSA08384_00-DEFUNCTEUST00000_2.pkg": {
+    "archive": "Defunct Lost Woods Theme.zip",
+    "filename": "Defunct Lost Woods Theme.zip/UP1470-CUSA08384_00-DEFUNCTEUST00000_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP1470-CUSA08384_00-DEFUNCTEUST00000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 10027008
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1470-CUSA08384_00-DEFUNCTEUST00000",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SOEDESCO Publishing",
+      "PUBTOOLINFO": "c_date=20171123,img0_l0_size=10,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 51511296,
+      "TITLE": "Defunct: Lost Woods Theme",
+      "TITLE_ID": "CUSA08384",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 10027008,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Dont%20Starve%20Autumn%20Theme.zip": {
+    "filename": "Dont Starve Autumn Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "bb160a366ffc27dde3ca7dd9fcb80fc7",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Dont%20Starve%20Autumn%20Theme.zip/EP2107-CUSA00327_00-ETH0000000000201_1.pkg": {
+        "name": "EP2107-CUSA00327_00-ETH0000000000201_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Dont%20Starve%20Autumn%20Theme.zip/EP2107-CUSA00327_00-ETH0000000000201_2.pkg": {
+        "name": "EP2107-CUSA00327_00-ETH0000000000201_2.pkg",
+        "size": 21430272
+      }
+    },
+    "mtime": "1783551662",
+    "result": "archive",
+    "sha1": "82dc512bc128c337f1d146fcb976d78f5d741088",
+    "size": "22064500"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Dont%20Starve%20Autumn%20Theme.zip/EP2107-CUSA00327_00-ETH0000000000201_1.pkg": {
+    "archive": "Dont Starve Autumn Theme.zip",
+    "filename": "Dont Starve Autumn Theme.zip/EP2107-CUSA00327_00-ETH0000000000201_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP2107-CUSA00327_00-ETH0000000000201",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP2107-CUSA00327_00-ETH0000000000201",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Klei Entertainment ",
+      "PUBTOOLINFO": "c_date=20260520,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Don't Starve: Autumn Theme",
+      "TITLE_ID": "CUSA00327",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Dont%20Starve%20Autumn%20Theme.zip/EP2107-CUSA00327_00-ETH0000000000201_2.pkg": {
+    "archive": "Dont Starve Autumn Theme.zip",
+    "filename": "Dont Starve Autumn Theme.zip/EP2107-CUSA00327_00-ETH0000000000201_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "EP2107-CUSA00327_00-ETH0000000000201",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 21430272
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP2107-CUSA00327_00-ETH0000000000201",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Klei Entertainment ",
+      "PUBTOOLINFO": "c_date=20150925,bgmhome_loud=-33.28,img0_l0_size=21,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 26411008,
+      "TITLE": "Don't Starve: Autumn Theme",
+      "TITLE_ID": "CUSA00327",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 21430272,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Dont%20Starve%20Shipwrecked%20Theme.zip": {
+    "filename": "Dont Starve Shipwrecked Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "d7e0a30598092807b7d489fa37ee1ba7",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Dont%20Starve%20Shipwrecked%20Theme.zip/EP2107-CUSA00327_00-ETH0000000000407_1.pkg": {
+        "name": "EP2107-CUSA00327_00-ETH0000000000407_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Dont%20Starve%20Shipwrecked%20Theme.zip/EP2107-CUSA00327_00-ETH0000000000407_2.pkg": {
+        "name": "EP2107-CUSA00327_00-ETH0000000000407_2.pkg",
+        "size": 19988480
+      }
+    },
+    "mtime": "1783551962",
+    "result": "archive",
+    "sha1": "11003e886e1164d94e55079ea9625f9dc0e975b2",
+    "size": "20219400"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Dont%20Starve%20Shipwrecked%20Theme.zip/EP2107-CUSA00327_00-ETH0000000000407_1.pkg": {
+    "archive": "Dont Starve Shipwrecked Theme.zip",
+    "filename": "Dont Starve Shipwrecked Theme.zip/EP2107-CUSA00327_00-ETH0000000000407_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP2107-CUSA00327_00-ETH0000000000407",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP2107-CUSA00327_00-ETH0000000000407",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Klei Entertainment",
+      "PUBTOOLINFO": "c_date=20260520,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Don't Starve: Shipwrecked Theme",
+      "TITLE_ID": "CUSA00327",
+      "VERSION": "01.01"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Dont%20Starve%20Shipwrecked%20Theme.zip/EP2107-CUSA00327_00-ETH0000000000407_2.pkg": {
+    "archive": "Dont Starve Shipwrecked Theme.zip",
+    "filename": "Dont Starve Shipwrecked Theme.zip/EP2107-CUSA00327_00-ETH0000000000407_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "EP2107-CUSA00327_00-ETH0000000000407",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 19988480
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP2107-CUSA00327_00-ETH0000000000407",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Klei Entertainment",
+      "PUBTOOLINFO": "c_date=20160707,bgmhome_loud=-31.22,img0_l0_size=20,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 38141952,
+      "TITLE": "Don't Starve: Shipwrecked Theme",
+      "TITLE_ID": "CUSA00327",
+      "VERSION": "01.01"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 19988480,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Fist%20of%20the%20North%20Star%20Lost%20Paradise%20%E2%80%93%20Cast%20Theme.zip": {
+    "filename": "Fist of the North Star Lost Paradise – Cast Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "6285b20eb3680ea7ef00287cf727efb9",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Fist%20of%20the%20North%20Star%20Lost%20Paradise%20%E2%80%93%20Cast%20Theme.zip/UP0177-CUSA12776_00-UTH0000000007470_1.pkg": {
+        "name": "UP0177-CUSA12776_00-UTH0000000007470_1.pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Fist%20of%20the%20North%20Star%20Lost%20Paradise%20%E2%80%93%20Cast%20Theme.zip/UP0177-CUSA12776_00-UTH0000000007470_2.pkg": {
+        "name": "UP0177-CUSA12776_00-UTH0000000007470_2.pkg",
+        "size": 11862016
+      }
+    },
+    "mtime": "1783552139",
+    "result": "archive",
+    "sha1": "04c9897b1f3f18b3366cd967ab95f36eb65b2f76",
+    "size": "12121035"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Fist%20of%20the%20North%20Star%20Lost%20Paradise%20%E2%80%93%20Cast%20Theme.zip/UP0177-CUSA12776_00-UTH0000000007470_1.pkg": {
+    "archive": "Fist of the North Star Lost Paradise – Cast Theme.zip",
+    "filename": "Fist of the North Star Lost Paradise – Cast Theme.zip/UP0177-CUSA12776_00-UTH0000000007470_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA12776_00-UTH0000000007470",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1572864
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA12776_00-UTH0000000007470",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SEGA",
+      "PUBTOOLINFO": "c_date=20251217,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Fist of the North Star: Lost Paradise – Cast Theme",
+      "TITLE_ID": "CUSA12776",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Fist%20of%20the%20North%20Star%20Lost%20Paradise%20%E2%80%93%20Cast%20Theme.zip/UP0177-CUSA12776_00-UTH0000000007470_2.pkg": {
+    "archive": "Fist of the North Star Lost Paradise – Cast Theme.zip",
+    "filename": "Fist of the North Star Lost Paradise – Cast Theme.zip/UP0177-CUSA12776_00-UTH0000000007470_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP0177-CUSA12776_00-UTH0000000007470",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 11862016
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA12776_00-UTH0000000007470",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "SEGA",
+      "PUBTOOLINFO": "c_date=20180803,bgmhome_loud=-35.92,img0_l0_size=12,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 54067200,
+      "TITLE": "Fist of the North Star: Lost Paradise – Cast Theme",
+      "TITLE_ID": "CUSA12776",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 11862016,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/God%20of%20War%20Ragnarok%20Theme.zip": {
+    "filename": "God of War Ragnarok Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "776ae7e7aabb4b1d8be05fe458ea9d1f",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/God%20of%20War%20Ragnarok%20Theme.zip/UP9000-CUSA34384_00-GOWRGTHEME000000_1.pkg": {
+        "name": "UP9000-CUSA34384_00-GOWRGTHEME000000_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/God%20of%20War%20Ragnarok%20Theme.zip/UP9000-CUSA34384_00-GOWRGTHEME000000_2.pkg": {
+        "name": "UP9000-CUSA34384_00-GOWRGTHEME000000_2.pkg",
+        "size": 28180480
+      }
+    },
+    "mtime": "1783552546",
+    "result": "archive",
+    "sha1": "2bd43fdd47163d00fe5dda034fbe808ffe6b5a8b",
+    "size": "28907358"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/God%20of%20War%20Ragnarok%20Theme.zip/UP9000-CUSA34384_00-GOWRGTHEME000000_1.pkg": {
+    "archive": "God of War Ragnarok Theme.zip",
+    "filename": "God of War Ragnarok Theme.zip/UP9000-CUSA34384_00-GOWRGTHEME000000_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP9000-CUSA34384_00-GOWRGTHEME000000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP9000-CUSA34384_00-GOWRGTHEME000000",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Interactive Entertainment Inc.",
+      "PUBTOOLINFO": "c_date=20251206,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "God of War Ragnarök Theme",
+      "TITLE_ID": "CUSA34384",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/God%20of%20War%20Ragnarok%20Theme.zip/UP9000-CUSA34384_00-GOWRGTHEME000000_2.pkg": {
+    "archive": "God of War Ragnarok Theme.zip",
+    "filename": "God of War Ragnarok Theme.zip/UP9000-CUSA34384_00-GOWRGTHEME000000_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UP9000-CUSA34384_00-GOWRGTHEME000000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 28180480
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP9000-CUSA34384_00-GOWRGTHEME000000",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Interactive Entertainment Inc.",
+      "PUBTOOLINFO": "c_date=20220617,bgmhome_loud=-34.72,img0_l0_size=27,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 60227584,
+      "TITLE": "God of War Ragnarök Theme",
+      "TITLE_ID": "CUSA34384",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 28180480,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/HAPPY%20HOLIDAYS%202018%20EN.zip": {
+    "filename": "HAPPY HOLIDAYS 2018 EN.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "8d98ff1468d158a7d2d8afdb5aee1cc3",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/HAPPY%20HOLIDAYS%202018%20EN.zip/UT0016-CUSA06833_00-UTH0000000007490_1.pkg": {
+        "name": "UT0016-CUSA06833_00-UTH0000000007490_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/HAPPY%20HOLIDAYS%202018%20EN.zip/UT0016-CUSA06833_00-UTH0000000007490_2.pkg": {
+        "name": "UT0016-CUSA06833_00-UTH0000000007490_2.pkg",
+        "size": 17170432
+      }
+    },
+    "mtime": "1783553330",
+    "result": "archive",
+    "sha1": "5f2d99116e0ef553d81a163defb7bb76c070cc84",
+    "size": "17741335"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/HAPPY%20HOLIDAYS%202018%20EN.zip/UT0016-CUSA06833_00-UTH0000000007490_1.pkg": {
+    "archive": "HAPPY HOLIDAYS 2018 EN.zip",
+    "filename": "HAPPY HOLIDAYS 2018 EN.zip/UT0016-CUSA06833_00-UTH0000000007490_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UT0016-CUSA06833_00-UTH0000000007490",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UT0016-CUSA06833_00-UTH0000000007490",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Interactive Entertainment Inc.",
+      "PUBTOOLINFO": "c_date=20251206,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "HAPPY HOLIDAYS 2018 EN",
+      "TITLE_ID": "CUSA06833",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/HAPPY%20HOLIDAYS%202018%20EN.zip/UT0016-CUSA06833_00-UTH0000000007490_2.pkg": {
+    "archive": "HAPPY HOLIDAYS 2018 EN.zip",
+    "filename": "HAPPY HOLIDAYS 2018 EN.zip/UT0016-CUSA06833_00-UTH0000000007490_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UT0016-CUSA06833_00-UTH0000000007490",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 17170432
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UT0016-CUSA06833_00-UTH0000000007490",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Interactive Entertainment Inc.",
+      "PUBTOOLINFO": "c_date=20181129,bgmhome_loud=-38.20,img0_l0_size=17,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 55902208,
+      "TITLE": "HAPPY HOLIDAYS 2018 EN",
+      "TITLE_ID": "CUSA06833",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 17170432,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/HELLDIVERS%20Dynamic%20Theme.zip": {
+    "filename": "HELLDIVERS Dynamic Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "c91b1b15a6e0ca8ea9cfdd252c3937a8",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/HELLDIVERS%20Dynamic%20Theme.zip/EP9000-CUSA00231_00-ETH0000000000093_1.pkg": {
+        "name": "EP9000-CUSA00231_00-ETH0000000000093_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/HELLDIVERS%20Dynamic%20Theme.zip/EP9000-CUSA00231_00-ETH0000000000093_2.pkg": {
+        "name": "EP9000-CUSA00231_00-ETH0000000000093_2.pkg",
+        "size": 28114944
+      }
+    },
+    "mtime": "1783553735",
+    "result": "archive",
+    "sha1": "450b304c2f2c14ebd8733d28c88adcc01a4fd581",
+    "size": "28329274"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/HELLDIVERS%20Dynamic%20Theme.zip/EP9000-CUSA00231_00-ETH0000000000093_1.pkg": {
+    "archive": "HELLDIVERS Dynamic Theme.zip",
+    "filename": "HELLDIVERS Dynamic Theme.zip/EP9000-CUSA00231_00-ETH0000000000093_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP9000-CUSA00231_00-ETH0000000000093",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP9000-CUSA00231_00-ETH0000000000093",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Computer Entertainment America",
+      "PROVIDER_02": "Sony Computer Entertainment America",
+      "PROVIDER_03": "Sony Computer Entertainment America",
+      "PROVIDER_04": "Sony Computer Entertainment America",
+      "PROVIDER_05": "Sony Computer Entertainment America",
+      "PROVIDER_06": "Sony Computer Entertainment America",
+      "PROVIDER_07": "Sony Computer Entertainment America",
+      "PROVIDER_08": "Sony Computer Entertainment America",
+      "PROVIDER_12": "Sony Computer Entertainment America",
+      "PROVIDER_13": "Sony Computer Entertainment America",
+      "PROVIDER_14": "Sony Computer Entertainment America",
+      "PROVIDER_15": "Sony Computer Entertainment America",
+      "PROVIDER_16": "Sony Computer Entertainment America",
+      "PROVIDER_18": "Sony Computer Entertainment America",
+      "PUBTOOLINFO": "c_date=20251220,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "HELLDIVERS™ Dynamic Theme",
+      "TITLE_02": "HELLDIVERS™ Thème dynamique",
+      "TITLE_03": "HELLDIVERS™ Tema dinámico",
+      "TITLE_04": "HELLDIVERS™ Dynamisches Design",
+      "TITLE_05": "HELLDIVERS™ Tema dinamico",
+      "TITLE_06": "HELLDIVERS™ Dynamisch thema",
+      "TITLE_07": "HELLDIVERS™ Tema Dinâmico",
+      "TITLE_08": "HELLDIVERS™ Динамическая тема",
+      "TITLE_12": "HELLDIVERS™ Dynaaminen teema",
+      "TITLE_13": "HELLDIVERS™ Dynamiskt tema",
+      "TITLE_14": "HELLDIVERS™ Dynamisk tema",
+      "TITLE_15": "HELLDIVERS™ Dynamisk tema",
+      "TITLE_16": "HELLDIVERS™ Dynamiczny motyw",
+      "TITLE_18": "HELLDIVERS™ Dynamic Theme ",
+      "TITLE_ID": "CUSA00231",
+      "VERSION": "01.01"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/HELLDIVERS%20Dynamic%20Theme.zip/EP9000-CUSA00231_00-ETH0000000000093_2.pkg": {
+    "archive": "HELLDIVERS Dynamic Theme.zip",
+    "filename": "HELLDIVERS Dynamic Theme.zip/EP9000-CUSA00231_00-ETH0000000000093_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "EP9000-CUSA00231_00-ETH0000000000093",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 28114944
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP9000-CUSA00231_00-ETH0000000000093",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Computer Entertainment America",
+      "PROVIDER_02": "Sony Computer Entertainment America",
+      "PROVIDER_03": "Sony Computer Entertainment America",
+      "PROVIDER_04": "Sony Computer Entertainment America",
+      "PROVIDER_05": "Sony Computer Entertainment America",
+      "PROVIDER_06": "Sony Computer Entertainment America",
+      "PROVIDER_07": "Sony Computer Entertainment America",
+      "PROVIDER_08": "Sony Computer Entertainment America",
+      "PROVIDER_12": "Sony Computer Entertainment America",
+      "PROVIDER_13": "Sony Computer Entertainment America",
+      "PROVIDER_14": "Sony Computer Entertainment America",
+      "PROVIDER_15": "Sony Computer Entertainment America",
+      "PROVIDER_16": "Sony Computer Entertainment America",
+      "PROVIDER_18": "Sony Computer Entertainment America",
+      "PUBTOOLINFO": "c_date=20150729,bgmhome_loud=-32.41,img0_l0_size=27,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 26411008,
+      "TITLE": "HELLDIVERS™ Dynamic Theme",
+      "TITLE_02": "HELLDIVERS™ Thème dynamique",
+      "TITLE_03": "HELLDIVERS™ Tema dinámico",
+      "TITLE_04": "HELLDIVERS™ Dynamisches Design",
+      "TITLE_05": "HELLDIVERS™ Tema dinamico",
+      "TITLE_06": "HELLDIVERS™ Dynamisch thema",
+      "TITLE_07": "HELLDIVERS™ Tema Dinâmico",
+      "TITLE_08": "HELLDIVERS™ Динамическая тема",
+      "TITLE_12": "HELLDIVERS™ Dynaaminen teema",
+      "TITLE_13": "HELLDIVERS™ Dynamiskt tema",
+      "TITLE_14": "HELLDIVERS™ Dynamisk tema",
+      "TITLE_15": "HELLDIVERS™ Dynamisk tema",
+      "TITLE_16": "HELLDIVERS™ Dynamiczny motyw",
+      "TITLE_18": "HELLDIVERS™ Dynamic Theme ",
+      "TITLE_ID": "CUSA00231",
+      "VERSION": "01.01"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 28114944,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Happy%20Holiday%202019.zip": {
+    "filename": "Happy Holiday 2019.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "908b7ced131fc46d63eef985540c3058",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Happy%20Holiday%202019.zip/UT0016-CUSA06833_00-UTH0000000007903_1.pkg": {
+        "name": "UT0016-CUSA06833_00-UTH0000000007903_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Happy%20Holiday%202019.zip/UT0016-CUSA06833_00-UTH0000000007903_2.pkg": {
+        "name": "UT0016-CUSA06833_00-UTH0000000007903_2.pkg",
+        "size": 13369344
+      }
+    },
+    "mtime": "1783552742",
+    "result": "archive",
+    "sha1": "b5ea90b28f4386ada123078b5f4f870746487e93",
+    "size": "13914773"
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Happy%20Holiday%202019.zip/UT0016-CUSA06833_00-UTH0000000007903_1.pkg": {
+    "archive": "Happy Holiday 2019.zip",
+    "filename": "Happy Holiday 2019.zip/UT0016-CUSA06833_00-UTH0000000007903_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UT0016-CUSA06833_00-UTH0000000007903",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 1048576
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UT0016-CUSA06833_00-UTH0000000007903",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Interactive Entertainment Inc.",
+      "PUBTOOLINFO": "c_date=20251217,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Happy Holiday 2019",
+      "TITLE_ID": "CUSA06833",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Happy%20Holiday%202019.zip/UT0016-CUSA06833_00-UTH0000000007903_2.pkg": {
+    "archive": "Happy Holiday 2019.zip",
+    "filename": "Happy Holiday 2019.zip/UT0016-CUSA06833_00-UTH0000000007903_2.pkg",
+    "header": {
+      "content_flags": 33554432,
+      "content_id": "UT0016-CUSA06833_00-UTH0000000007903",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 2,
+      "package_size": 13369344
+    },
+    "item": "ps4-permanent-themes-archive",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UT0016-CUSA06833_00-UTH0000000007903",
+      "CONTENT_VER": "01.00",
+      "FORMAT": "obs",
+      "IRO_TAG": 2,
+      "PROVIDER": "Sony Interactive Entertainment Inc.",
+      "PUBTOOLINFO": "c_date=20191031,bgmhome_loud=-24.82,img0_l0_size=13,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 56754176,
+      "TITLE": "Happy Holiday 2019",
+      "TITLE_ID": "CUSA06833",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 13369344,
+    "status": "theme",
+    "system_firmware": null
+  },
+  "https://archive.org/download/ps4-permanent-themes-archive/Happy%20Holidays%202016%20Theme.zip": {
+    "filename": "Happy Holidays 2016 Theme.zip",
+    "item": "ps4-permanent-themes-archive",
+    "md5": "bba44597247a6002083a97ee097d1a90",
+    "members": {
+      "https://archive.org/download/ps4-permanent-themes-archive/Happy%20Holidays%202016%20Theme.zip/US0045-CUSA01751_00-UTH0000000007183_1.pkg": {
+        "name": "US0045-CUSA01751_00-UTH0000000007183_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-permanent-themes-archive/Happy%20Holidays%202016%20Theme.zip/US0045-CUSA01751_00-UTH0000000007183_2.pkg": {
+        "name": "US0045-CUSA01751_00-UTH0000000007183_2.pkg",
+        "size": 15532032
+      }
+    },
+    "mtime": "1783552989",
+    "result": "archive",
+    "sha1": "152358d01be83bba8e2c2ac525705e491f6f2535",
+    "size": "15776170"
   },
   "https://archive.org/download/ps4-pvzgw-2-beta/UP0006-CUSA03919_00-PVZGW2BETAGAME00-merged.pkg": {
     "backport_evidence": [
