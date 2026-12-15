@@ -450831,7 +450831,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Hexagon%20Ice%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Hexagon Ice][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450839,7 +450839,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Unicamo%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Unicamo][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450981,7 +450981,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%20Contracts%202%20%5BCUSA20373%5D%20%5B1.05%5D.rar/%5BCUSA20373%5D%5BSniper%20Ghost%20Warrior%20Contracts%202%5D%5BPatch%5D%5B1.05%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Ghost Warrior Contracts 2 [CUSA20373] [1.05].rar/[CUSA20373][Sniper Ghost Warrior Contracts 2][Patch][1.05].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -451066,7 +451066,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sonic%20Racing%20CrossWorlds%20%5BCUSA35016%5D%20%5B1.12%5D.rar/%5BCUSA35016%5D%5BSonic%20Racing%20-%20CrossWorlds%5D%5BPatch%5D%5B1.12%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sonic Racing CrossWorlds [CUSA35016] [1.12].rar/[CUSA35016][Sonic Racing - CrossWorlds][Patch][1.12].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -451202,7 +451202,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/The%20Callisto%20Protocol%20%5BCUSA27372%5D%20%5B1.26%5D%20%5B%2B8%20DLC%5D.part1.rar/%5BCUSA27372%5D%5BThe%20Callisto%20Protocol%E2%84%A2%5D%5BPatch%5D%5B1.26%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "The Callisto Protocol [CUSA27372] [1.26] [+8 DLC].part1.rar/[CUSA27372][The Callisto Protocol™][Patch][1.26].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -451474,7 +451474,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/The%20Callisto%20Protocol%20%5BCUSA27372%5D%20%5B1.26%5D%20%5B%2B8%20DLC%5D.part2.rar/%5BCUSA27372%5D%5BThe%20Callisto%20Protocol%E2%84%A2%5D%5BPatch%5D%5B1.26%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "The Callisto Protocol [CUSA27372] [1.26] [+8 DLC].part2.rar/[CUSA27372][The Callisto Protocol™][Patch][1.26].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -451645,7 +451645,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part1.rar/%5BCUSA14655%5D%5BDRAGON%20BALL%20Z%20-%20KAKAROT%5D%5BPatch%5D%5B2.20%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part1.rar/[CUSA14655][DRAGON BALL Z - KAKAROT][Patch][2.20].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -452085,7 +452085,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/DRAGON%20BALL%20Z%20KAKAROT%20%5BCUSA14655%5D%20%5B2.20%5D%20%5B%2B19%20DLC%5D.part2.rar/%5BCUSA14655%5D%5BDRAGON%20BALL%20Z%20-%20KAKAROT%5D%5BPatch%5D%5B2.20%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "DRAGON BALL Z KAKAROT [CUSA14655] [2.20] [+19 DLC].part2.rar/[CUSA14655][DRAGON BALL Z - KAKAROT][Patch][2.20].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -452504,7 +452504,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/%5BCUSA27305%5D%5BDemon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%5D%5BPatch%5D%5B1.81%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/[CUSA27305][Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles][Patch][1.81].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -452687,7 +452687,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BGyutaro%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Gyutaro Character Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -452695,7 +452695,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BIn-game%20%E2%80%9CButterfly%20Mansion%20Patient%20Wear%E2%80%9C%20Costumes%20%28Tanjiro%20Kamado%2C%20Zenitsu%20Agatsuma%2C%20Inosuke%20Hashibira%29%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][In-game “Butterfly Mansion Patient Wear“ Costumes (Tanjiro Kamado, Zenitsu Agatsuma, Inosuke Hashibira)][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -452703,7 +452703,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BInosuke%20Hashibira%20%28Entertainment%20District%29%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Inosuke Hashibira (Entertainment District) Character Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -452711,7 +452711,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BKimetsu%20Points%20%288%2C000%20Points%29%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Kimetsu Points (8,000 Points)][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -452719,7 +452719,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BNezuko%20Kamado%20%28Advanced%20Demon%20Form%29%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Nezuko Kamado (Advanced Demon Form) Character Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -452727,7 +452727,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BTanjiro%20Kamado%20%28Entertainment%20District%29%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Tanjiro Kamado (Entertainment District) Character Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -452735,7 +452735,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BTengen%20Uzui%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Tengen Uzui Character Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -452743,7 +452743,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Demon%20Slayer%20-Kimetsu%20no%20Yaiba-%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B1.81%5D%20%5B%2B13%20DLC%5D.rar/DLC%2F%5BCUSA27305%5D%5BZenitsu%20Agatsuma%20%28Entertainment%20District%29%20Character%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles [CUSA27305] [1.81] [+13 DLC].rar/DLC/[CUSA27305][Zenitsu Agatsuma (Entertainment District) Character Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453195,7 +453195,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Detroit%20Become%20Human%20%5BCUSA08344%5D%20%5B1.08%5D.rar/%5BCUSA08344%5D%5BDetroit%20-%20Become%20Human%E2%84%A2%5D%5BPatch%5D%5B1.08%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Detroit Become Human [CUSA08344] [1.08].rar/[CUSA08344][Detroit - Become Human™][Patch][1.08].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453435,7 +453435,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/%5BCUSA08161%5D%5BDevil%20May%20Cry%205%5D%5BPatch%5D%5B1.10%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/[CUSA08161][Devil May Cry 5][Patch][1.10].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453637,7 +453637,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BDMC1BattleTrack3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][DMC1BattleTrack3-Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453645,7 +453645,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BDMC2BattleTrack3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][DMC2BattleTrack3-Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453653,7 +453653,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BDMC3BattleTrack3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][DMC3BattleTrack3-Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453661,7 +453661,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BDMC4BattleTrack3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][DMC4BattleTrack3-Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453669,7 +453669,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BGerberaGP01%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][GerberaGP01][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453677,7 +453677,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BLiveActionCutscenes%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][LiveActionCutscenes][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453685,7 +453685,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BMegaBuster%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][MegaBuster][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453693,7 +453693,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BMonkeyBusiness%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][MonkeyBusiness][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453701,7 +453701,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BPastaBreaker%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][PastaBreaker][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453709,7 +453709,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BPlayable%20Character%20-%20Vergil%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][Playable Character - Vergil][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453717,7 +453717,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BSuper%20Vergil%20Unlock%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][Super Vergil Unlock][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453725,7 +453725,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BSuperCharacter3-Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][SuperCharacter3-Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453733,7 +453733,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BSweetSurrender%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][SweetSurrender][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453741,7 +453741,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BTauntTrio%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][TauntTrio][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453749,7 +453749,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BVAndVergilAltColors%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][VAndVergilAltColors][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453757,7 +453757,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BVergil%20Battle%20Track%204-Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][Vergil Battle Track 4-Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453765,7 +453765,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Devil%20May%20Cry%205%20%5BCUSA08161%5D%20%5B1.10%5D%20%5B%2B22%20DLC%5D.rar/DLC%2F%5BCUSA08161%5D%5BVergil%20EX%20Provocation%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Devil May Cry 5 [CUSA08161] [1.10] [+22 DLC].rar/DLC/[CUSA08161][Vergil EX Provocation][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -453947,6 +453947,22 @@
     "sha1": "b4345de81789250c0e26a06d4075056cc9ac088a",
     "size": "53687091200"
   },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/%5BCUSA12584%5D%5BDying%20Light%202%20-%20Stay%20Human%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/[CUSA12584][Dying Light 2 - Stay Human][Game][1.00].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 21385248768
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/%5BCUSA12584%5D%5BDying%20Light%202%20-%20Stay%20Human%5D%5BPatch%5D%5B1.53%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/[CUSA12584][Dying Light 2 - Stay Human][Patch][1.53].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 39051329536
+  },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Brecken%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "archive": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar",
     "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Brecken Bundle][Addon][]_1_1_1.pkg",
@@ -454089,7 +454105,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Goodies%20Pack%20-%20Arts%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Goodies Pack - Arts][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -454097,7 +454113,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Goodies%20Pack%20-%20Soundtrack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Goodies Pack - Soundtrack][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -454105,7 +454121,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Gunslinger%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Gunslinger Bundle][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -454113,7 +454129,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Hakon%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Hakon Bundle][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -454121,7 +454137,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Halloween%20Clown%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Halloween Clown][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -454129,7 +454145,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Military%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Military Bundle][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -454137,8 +454153,88 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Nightrunner%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Nightrunner Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Nimble%20Ninja%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Nimble Ninja Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Nutcracker%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Nutcracker Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20PAYDAY%202%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - PAYDAY 2 Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Plague%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Plague Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Post-Apo%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Post-Apo Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Pre-order%20Bonus%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Pre-order Bonus][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Rahim%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Rahim Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Rais%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Rais Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Savage%20Samurai%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Savage Samurai Bundle][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part1.rar/DLC%2F%5BCUSA12584%5D%5BDying%20Light%202%20-%20Skullface%20Bundle%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part1.rar/DLC/[CUSA12584][Dying Light 2 - Skullface Bundle][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
     "size": 1048576
@@ -454200,7 +454296,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Dying%20Light%202%20Stay%20Human%20%5BCUSA12584%5D%20%5B1.53%5D%20%5B%2B31%20DLC%5D.part2.rar/%5BCUSA12584%5D%5BDying%20Light%202%20-%20Stay%20Human%5D%5BPatch%5D%5B1.53%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Dying Light 2 Stay Human [CUSA12584] [1.53] [+31 DLC].part2.rar/[CUSA12584][Dying Light 2 - Stay Human][Patch][1.53].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -454635,7 +454731,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/EA%20SPORTS%20FC%2026%20%5BCUSA52342%5D%20%5B1.05%5D.part1.rar/%5BCUSA52342%5D%5BEA%20SPORTS%20FC%2026%5D%5BPatch%5D%5B1.05%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "EA SPORTS FC 26 [CUSA52342] [1.05].part1.rar/[CUSA52342][EA SPORTS FC 26][Patch][1.05].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -454677,6 +454773,1970 @@
     "status": "cataloged",
     "system_firmware": null,
     "title_id": "CUSA52342"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/EA%20SPORTS%20FC%2026%20%5BCUSA52342%5D%20%5B1.05%5D.part2.rar": {
+    "filename": "EA SPORTS FC 26 [CUSA52342] [1.05].part2.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "9da77882c11142823e68209bd399cc02",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/EA%20SPORTS%20FC%2026%20%5BCUSA52342%5D%20%5B1.05%5D.part2.rar/%5BCUSA52342%5D%5BEA%20SPORTS%20FC%2026%5D%5BPatch%5D%5B1.05%5D.pkg": {
+        "name": "[CUSA52342][EA SPORTS FC 26][Patch][1.05].pkg",
+        "size": 64983990272
+      }
+    },
+    "mtime": "1792203423",
+    "result": "archive",
+    "sha1": "adf1045f377104678d44d2998f5d2349fab75209",
+    "size": "27383364178"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/EA%20SPORTS%20FC%2026%20%5BCUSA52342%5D%20%5B1.05%5D.part2.rar/%5BCUSA52342%5D%5BEA%20SPORTS%20FC%2026%5D%5BPatch%5D%5B1.05%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "EA SPORTS FC 26 [CUSA52342] [1.05].part2.rar/[CUSA52342][EA SPORTS FC 26][Patch][1.05].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 64983990272
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part1.rar": {
+    "filename": "ELDEN RING [CUSA18723] [1.18] [+3 DLC].part1.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "e9b29f2021d349646f4e42afdb3000dd",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part1.rar/%5BCUSA18723%5D%5BELDEN%20RING%E2%84%A2%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA18723][ELDEN RING™][Game][1.00].pkg",
+        "size": 31619219456
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part1.rar/%5BCUSA18723%5D%5BELDEN%20RING%E2%84%A2%5D%5BPatch%5D%5B1.18%5D.pkg": {
+        "name": "[CUSA18723][ELDEN RING™][Patch][1.18].pkg",
+        "size": 17315987456
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA18723%5D%5BELDEN%20RING%E2%84%A2%20Bonus%20Gesture%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+        "name": "DLC/[CUSA18723][ELDEN RING™ Bonus Gesture][Addon][]_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA18723%5D%5BELDEN%20RING%E2%84%A2%20Shadow%20of%20the%20Erdtree%20Bonus%20Gesture%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+        "name": "DLC/[CUSA18723][ELDEN RING™ Shadow of the Erdtree Bonus Gesture][Addon][]_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA18723%5D%5BELDEN%20RING%E2%84%A2%20Shadow%20of%20the%20Erdtree%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+        "name": "DLC/[CUSA18723][ELDEN RING™ Shadow of the Erdtree][Addon][]_1_1.pkg",
+        "size": 8490450944
+      }
+    },
+    "mtime": "1792220140",
+    "result": "archive",
+    "sha1": "e1641749b38b76d860acee91d9071de123be9d39",
+    "size": "53687091200"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part1.rar/%5BCUSA18723%5D%5BELDEN%20RING%E2%84%A2%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "ELDEN RING [CUSA18723] [1.18] [+3 DLC].part1.rar/[CUSA18723][ELDEN RING™][Game][1.00].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 31619219456
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part1.rar/%5BCUSA18723%5D%5BELDEN%20RING%E2%84%A2%5D%5BPatch%5D%5B1.18%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "ELDEN RING [CUSA18723] [1.18] [+3 DLC].part1.rar/[CUSA18723][ELDEN RING™][Patch][1.18].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 17315987456
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA18723%5D%5BELDEN%20RING%E2%84%A2%20Bonus%20Gesture%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+    "archive": "ELDEN RING [CUSA18723] [1.18] [+3 DLC].part1.rar",
+    "filename": "ELDEN RING [CUSA18723] [1.18] [+3 DLC].part1.rar/DLC/[CUSA18723][ELDEN RING™ Bonus Gesture][Addon][]_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0700-CUSA18723_00-ELDENRINGBONUS01",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/c545b5b672f1855d1254f5f4f9c99b09f5b952f33a2404bcc1abb244e75f6eb7.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0700-CUSA18723_00-ELDENRINGBONUS01",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20220222,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "ELDEN RING™ Bonus Gesture",
+      "TITLE_ID": "CUSA18723",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA18723"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA18723%5D%5BELDEN%20RING%E2%84%A2%20Shadow%20of%20the%20Erdtree%20Bonus%20Gesture%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+    "archive": "ELDEN RING [CUSA18723] [1.18] [+3 DLC].part1.rar",
+    "filename": "ELDEN RING [CUSA18723] [1.18] [+3 DLC].part1.rar/DLC/[CUSA18723][ELDEN RING™ Shadow of the Erdtree Bonus Gesture][Addon][]_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0700-CUSA18723_00-ELDENRINGBONUS02",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/0f4cea0479fd0ecef7c707e435efd6aaba7df27e52741d1a4ab9c975e26e040e.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0700-CUSA18723_00-ELDENRINGBONUS02",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20240504,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "ELDEN RING™ Shadow of the Erdtree Bonus Gesture",
+      "TITLE_ID": "CUSA18723",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA18723"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA18723%5D%5BELDEN%20RING%E2%84%A2%20Shadow%20of%20the%20Erdtree%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+    "archive": "ELDEN RING [CUSA18723] [1.18] [+3 DLC].part1.rar",
+    "filename": "ELDEN RING [CUSA18723] [1.18] [+3 DLC].part1.rar/DLC/[CUSA18723][ELDEN RING™ Shadow of the Erdtree][Addon][]_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0700-CUSA18723_00-ELDENRINGDLC0000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 8490450944
+    },
+    "images": {
+      "cover": "images/1e4277e8644f52303547a7408c8379f69c0cbc5a0022c1e649f57f0533c75015.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0700-CUSA18723_00-ELDENRINGDLC0000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20240516,img0_l0_size=8098,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=6784",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "ELDEN RING™ Shadow of the Erdtree",
+      "TITLE_ID": "CUSA18723",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 8490450944,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA18723"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part2.rar": {
+    "filename": "ELDEN RING [CUSA18723] [1.18] [+3 DLC].part2.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "5473bca48290199d76b88dbc69d5b00b",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part2.rar/%5BCUSA18723%5D%5BELDEN%20RING%E2%84%A2%5D%5BPatch%5D%5B1.18%5D.pkg": {
+        "name": "[CUSA18723][ELDEN RING™][Patch][1.18].pkg",
+        "size": 17315987456
+      }
+    },
+    "mtime": "1792221696",
+    "result": "archive",
+    "sha1": "32b4a57bfb7a2712c6590e07b6982ed0df3d6b34",
+    "size": "3841403391"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20%5BCUSA18723%5D%20%5B1.18%5D%20%5B%2B3%20DLC%5D.part2.rar/%5BCUSA18723%5D%5BELDEN%20RING%E2%84%A2%5D%5BPatch%5D%5B1.18%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "ELDEN RING [CUSA18723] [1.18] [+3 DLC].part2.rar/[CUSA18723][ELDEN RING™][Patch][1.18].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 17315987456
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20NIGHTREIGN%20%5BCUSA50617%5D%20%5B1.10%5D%20%5B%2B1%20DLC%5D.rar": {
+    "filename": "ELDEN RING NIGHTREIGN [CUSA50617] [1.10] [+1 DLC].rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "3d5f8098fa1e7c0b0ca1813e3859e646",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20NIGHTREIGN%20%5BCUSA50617%5D%20%5B1.10%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA50617%5D%5BELDEN%20RING%20NIGHTREIGN%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA50617][ELDEN RING NIGHTREIGN][Game][1.00].pkg",
+        "size": 13551140864
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20NIGHTREIGN%20%5BCUSA50617%5D%20%5B1.10%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA50617%5D%5BELDEN%20RING%20NIGHTREIGN%5D%5BPatch%5D%5B1.10%5D.pkg": {
+        "name": "[CUSA50617][ELDEN RING NIGHTREIGN][Patch][1.10].pkg",
+        "size": 6788808704
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20NIGHTREIGN%20%5BCUSA50617%5D%20%5B1.10%5D%20%5B%2B1%20DLC%5D.rar/DLC%2F%5BCUSA50617%5D%5BELDEN%20RING%20NIGHTREIGN%20Pre-order%20bonus%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA50617][ELDEN RING NIGHTREIGN Pre-order bonus][Addon][].pkg",
+        "size": 1048576
+      }
+    },
+    "mtime": "1792227080",
+    "result": "archive",
+    "sha1": "80f804b9106133916bd31456574a07277e6a659f",
+    "size": "20375383437"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20NIGHTREIGN%20%5BCUSA50617%5D%20%5B1.10%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA50617%5D%5BELDEN%20RING%20NIGHTREIGN%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "ELDEN RING NIGHTREIGN [CUSA50617] [1.10] [+1 DLC].rar",
+    "filename": "ELDEN RING NIGHTREIGN [CUSA50617] [1.10] [+1 DLC].rar/[CUSA50617][ELDEN RING NIGHTREIGN][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0700-CUSA50617_00-ERSL000000000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 13551140864
+    },
+    "images": {
+      "cover": "images/0141f1260f53baa204a619d8a1afbeb8dfc446554b9a91a7c253443061770367.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "game",
+    "min_fw": "11.00",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 545259552,
+      "ATTRIBUTE2": 75498496,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "EP0700-CUSA50617_00-ERSL000000000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "INSTALL_DIR_SAVEDATA": "CUSA48853",
+      "PARENTAL_LEVEL": 5,
+      "PUBTOOLINFO": "c_date=20250124,c_time=080903,sdk_ver=11008000,st_type=digital50,img0_l0_size=12924,img0_l1_size=0,img0_sc_ksize=8192,img0_pc_ksize=9856",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 285245440,
+      "TITLE": "ELDEN RING NIGHTREIGN",
+      "TITLE_ID": "CUSA50617",
+      "USER_DEFINED_PARAM_1": 2,
+      "USER_DEFINED_PARAM_2": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "11.00",
+    "size": 13551140864,
+    "status": "cataloged",
+    "system_firmware": "11.00",
+    "title_id": "CUSA50617"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20NIGHTREIGN%20%5BCUSA50617%5D%20%5B1.10%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA50617%5D%5BELDEN%20RING%20NIGHTREIGN%5D%5BPatch%5D%5B1.10%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "ELDEN RING NIGHTREIGN [CUSA50617] [1.10] [+1 DLC].rar/[CUSA50617][ELDEN RING NIGHTREIGN][Patch][1.10].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 6788808704
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/ELDEN%20RING%20NIGHTREIGN%20%5BCUSA50617%5D%20%5B1.10%5D%20%5B%2B1%20DLC%5D.rar/DLC%2F%5BCUSA50617%5D%5BELDEN%20RING%20NIGHTREIGN%20Pre-order%20bonus%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "ELDEN RING NIGHTREIGN [CUSA50617] [1.10] [+1 DLC].rar",
+    "filename": "ELDEN RING NIGHTREIGN [CUSA50617] [1.10] [+1 DLC].rar/DLC/[CUSA50617][ELDEN RING NIGHTREIGN Pre-order bonus][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0700-CUSA50617_00-ERSLBONUSDLC0001",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/64ecd9c1d65e2407c6460feddfef0803fc726ed75926bad743741bd73ea64a46.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0700-CUSA50617_00-ERSLBONUSDLC0001",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250424,c_time=080903,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "ELDEN RING NIGHTREIGN Pre-order bonus",
+      "TITLE_ID": "CUSA50617",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA50617"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Evil%20West%20%5BCUSA25569%5D%20%5B1.06%5D%20%5B%2B1%20DLC%5D.rar": {
+    "filename": "Evil West [CUSA25569] [1.06] [+1 DLC].rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "520c70f42f638d65a740c1c5bc57409e",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Evil%20West%20%5BCUSA25569%5D%20%5B1.06%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA25569%5D%5BEvil%20West%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA25569][Evil West][Game][1.00].pkg",
+        "size": 27467710464
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Evil%20West%20%5BCUSA25569%5D%20%5B1.06%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA25569%5D%5BEvil%20West%5D%5BPatch%5D%5B1.06%5D.pkg": {
+        "name": "[CUSA25569][Evil West][Patch][1.06].pkg",
+        "size": 8192000
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Evil%20West%20%5BCUSA25569%5D%20%5B1.06%5D%20%5B%2B1%20DLC%5D.rar/DLC%2F%5BCUSA25569%5D%5BWild%20Wild%20East%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA25569][Wild Wild East][Addon][].pkg",
+        "size": 1048576
+      }
+    },
+    "mtime": "1792231399",
+    "result": "archive",
+    "sha1": "2d5ee76a9a54634e8511add322907220e13dbe18",
+    "size": "27522425493"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Evil%20West%20%5BCUSA25569%5D%20%5B1.06%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA25569%5D%5BEvil%20West%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "Evil West [CUSA25569] [1.06] [+1 DLC].rar",
+    "filename": "Evil West [CUSA25569] [1.06] [+1 DLC].rar/[CUSA25569][Evil West][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP4133-CUSA25569_00-EVILWESTGAME0000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 27467710464
+    },
+    "images": {
+      "cover": "images/776bc01edf083edb20ef417043d4a64a3f3c4b5e454dcaa9a111eb5673d5ac56.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "game",
+    "min_fw": "9.00",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388610,
+      "ATTRIBUTE2": 8389632,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "EP4133-CUSA25569_00-EVILWESTGAME0000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20230717,c_time=080903,sdk_ver=09008000,st_type=digital50,img0_l0_size=26196,img0_l1_size=0,img0_sc_ksize=14848,img0_pc_ksize=19776",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 151027712,
+      "TITLE": "Evil West",
+      "TITLE_ID": "CUSA25569",
+      "VERSION": "01.06"
+    },
+    "result": "ok",
+    "sdk_firmware": "9.00",
+    "size": 27467710464,
+    "status": "cataloged",
+    "system_firmware": "9.00",
+    "title_id": "CUSA25569"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Evil%20West%20%5BCUSA25569%5D%20%5B1.06%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA25569%5D%5BEvil%20West%5D%5BPatch%5D%5B1.06%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Evil West [CUSA25569] [1.06] [+1 DLC].rar/[CUSA25569][Evil West][Patch][1.06].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 8192000
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Evil%20West%20%5BCUSA25569%5D%20%5B1.06%5D%20%5B%2B1%20DLC%5D.rar/DLC%2F%5BCUSA25569%5D%5BWild%20Wild%20East%5D%5BAddon%5D%5B%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Evil West [CUSA25569] [1.06] [+1 DLC].rar/DLC/[CUSA25569][Wild Wild East][Addon][].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/F.I.S.T%20%5BCUSA28302%5D%20%5B1.21%5D.rar": {
+    "filename": "F.I.S.T [CUSA28302] [1.21].rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "18456edd77d6ad2a4724f24293a6f020",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/F.I.S.T%20%5BCUSA28302%5D%20%5B1.21%5D.rar/%5BCUSA28302%5D%5BF.I.S.T.%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA28302][F.I.S.T.][Game][1.00].pkg",
+        "size": 12611420160
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/F.I.S.T%20%5BCUSA28302%5D%20%5B1.21%5D.rar/%5BCUSA28302%5D%5BF.I.S.T.%5D%5BPatch%5D%5B1.21%5D.pkg": {
+        "name": "[CUSA28302][F.I.S.T.][Patch][1.21].pkg",
+        "size": 13374390272
+      }
+    },
+    "mtime": "1792236922",
+    "result": "archive",
+    "sha1": "f6fb19cd075eac869da07cbf850b0c6a2e0a5b89",
+    "size": "26030934041"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/F.I.S.T%20%5BCUSA28302%5D%20%5B1.21%5D.rar/%5BCUSA28302%5D%5BF.I.S.T.%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "F.I.S.T [CUSA28302] [1.21].rar",
+    "filename": "F.I.S.T [CUSA28302] [1.21].rar/[CUSA28302][F.I.S.T.][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP5999-CUSA28302_00-FISTMAINGAME1000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 12611420160
+    },
+    "images": {
+      "cover": "images/e2029421d928da9361c94bcbf61700d75858c79d8565d52a02c244581016dbc9.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "game",
+    "min_fw": "8.00",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388640,
+      "ATTRIBUTE2": 8389632,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "UP5999-CUSA28302_00-FISTMAINGAME1000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 4,
+      "PUBTOOLINFO": "c_date=20220927,sdk_ver=08008000,st_type=digital50,snd0_loud=-24.47,img0_l0_size=12028,img0_l1_size=0,img0_sc_ksize=15360,img0_pc_ksize=9536",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 59179008,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 134250496,
+      "TITLE": "F.I.S.T.",
+      "TITLE_10": "暗影火炬城",
+      "TITLE_11": "暗影火炬城",
+      "TITLE_ID": "CUSA28302",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "8.00",
+    "size": 12611420160,
+    "status": "cataloged",
+    "system_firmware": "8.00",
+    "title_id": "CUSA28302"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/F.I.S.T%20%5BCUSA28302%5D%20%5B1.21%5D.rar/%5BCUSA28302%5D%5BF.I.S.T.%5D%5BPatch%5D%5B1.21%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "F.I.S.T [CUSA28302] [1.21].rar/[CUSA28302][F.I.S.T.][Patch][1.21].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 13374390272
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Fallout%204%20%5BCUSA02962%5D%20%5B1.37%5D.rar": {
+    "filename": "Fallout 4 [CUSA02962] [1.37].rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "712d95f6820af66501a455c895155717",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Fallout%204%20%5BCUSA02962%5D%20%5B1.37%5D.rar/%5BCUSA02962%5D%5BFallout%204%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA02962][Fallout 4][Game][1.00].pkg",
+        "size": 39247872000
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Fallout%204%20%5BCUSA02962%5D%20%5B1.37%5D.rar/%5BCUSA02962%5D%5BFallout%204%5D%5BPatch%5D%5B1.37%5D.pkg": {
+        "name": "[CUSA02962][Fallout 4][Patch][1.37].pkg",
+        "size": 10496049152
+      }
+    },
+    "mtime": "1792253868",
+    "result": "archive",
+    "sha1": "de313fdf0a27362a799c5b4a3c72425f8c5bf79a",
+    "size": "49830279097"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Fallout%204%20%5BCUSA02962%5D%20%5B1.37%5D.rar/%5BCUSA02962%5D%5BFallout%204%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "Fallout 4 [CUSA02962] [1.37].rar",
+    "filename": "Fallout 4 [CUSA02962] [1.37].rar/[CUSA02962][Fallout 4][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP1003-CUSA02962_00-FALLOUT4FULLGAME",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 39247872000
+    },
+    "images": {
+      "cover": "images/138220cc94788d11e8a0ee8678c8c1486239777fd0bcdae64e669311cd08419c.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "game",
+    "min_fw": "2.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 2,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "EP1003-CUSA02962_00-FALLOUT4FULLGAME",
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20150917,c_time=080903,sdk_ver=02508000,st_type=digital50,snd0_loud=-22.70,img0_l0_size=37430,img0_l1_size=0,img0_sc_ksize=15360,img0_pc_ksize=26496",
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 4,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 38830080,
+      "TITLE": "Fallout 4",
+      "TITLE_ID": "CUSA02962",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "2.50",
+    "size": 39247872000,
+    "status": "cataloged",
+    "system_firmware": "2.50",
+    "title_id": "CUSA02962"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Fallout%204%20%5BCUSA02962%5D%20%5B1.37%5D.rar/%5BCUSA02962%5D%5BFallout%204%5D%5BPatch%5D%5B1.37%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Fallout 4 [CUSA02962] [1.37].rar/[CUSA02962][Fallout 4][Patch][1.37].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 10496049152
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar": {
+    "filename": "Far Cry 4 [CUSA00462] [1.07] [+6 DLC].rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "076d5d61babaaa70e41982476facc823",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA00462][Far Cry® 4][Game][1.00].pkg",
+        "size": 25313673216
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%5D%5BPatch%5D%5B1.07%5D.pkg": {
+        "name": "[CUSA00462][Far Cry® 4][Patch][1.07].pkg",
+        "size": 1655504896
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%20Escape%20from%20Durgesh%20Prison%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA00462][Far Cry® 4 Escape from Durgesh Prison][Addon][]_1_1_1.pkg",
+        "size": 1309474816
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%20Hurk%20Deluxe%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA00462][Far Cry® 4 Hurk Deluxe Pack][Addon][]_1_1_1.pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%20Overrun%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA00462][Far Cry® 4 Overrun][Addon][]_1_1_1.pkg",
+        "size": 680329216
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%20Season%20Pass%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA00462][Far Cry® 4 Season Pass][Addon][]_1_1_1.pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%20Syringe%20Mission%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA00462][Far Cry® 4 Syringe Mission][Addon][]_1_1_1.pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%20Valley%20of%20the%20Yetis%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA00462][Far Cry® 4 Valley of the Yetis][Addon][]_1_1_1.pkg",
+        "size": 1747976192
+      }
+    },
+    "mtime": "1792258503",
+    "result": "archive",
+    "sha1": "ff921f279f062dbab379349764aa6be7e990295b",
+    "size": "30761042971"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%20Escape%20from%20Durgesh%20Prison%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Far Cry 4 [CUSA00462] [1.07] [+6 DLC].rar",
+    "filename": "Far Cry 4 [CUSA00462] [1.07] [+6 DLC].rar/DLC/[CUSA00462][Far Cry® 4 Escape from Durgesh Prison][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0001-CUSA00462_00-SURVIVORSDLC0000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1309474816
+    },
+    "images": {
+      "cover": "images/f3724bf4a7bf57e65739d7c470b1c7de754a2431b17bae486173bdfe1c3e4655.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0001-CUSA00462_00-SURVIVORSDLC0000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20181015,img0_l0_size=1249,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=1408",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Far Cry® 4 Escape from Durgesh Prison",
+      "TITLE_01": "Far Cry® 4 Escape from Durgesh Prison",
+      "TITLE_02": "Far Cry® 4 S'échapper de Durgesh",
+      "TITLE_03": "Far Cry® 4 Fuga de la prisión de Durgesh",
+      "TITLE_04": "Far Cry® 4 Entfliehe dem Durgesh-Gefängnis",
+      "TITLE_05": "Far Cry® 4 Fuga dalla prigione di Durgesh",
+      "TITLE_06": "Far Cry® 4 Ontsnapping uit Durgesh",
+      "TITLE_08": "Far Cry® 4 Побег из тюрьмы Дургеш",
+      "TITLE_09": "Far Cry® 4 두르게쉬 감옥 탈출",
+      "TITLE_12": "Far Cry® 4 Pako Durgeshista",
+      "TITLE_13": "Far Cry® 4 Flykten från Durgesh",
+      "TITLE_14": "Far Cry® 4 Flugten fra Durgesh",
+      "TITLE_15": "Far Cry® 4 Flukten fra Durgesh-fengselet",
+      "TITLE_16": "Far Cry® 4 Ucieczka z więzienia Durgesh",
+      "TITLE_17": "Far Cry® 4 Fuga da Prisão de Durgesh",
+      "TITLE_ID": "CUSA00462",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1309474816,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA00462"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%20Hurk%20Deluxe%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Far Cry 4 [CUSA00462] [1.07] [+6 DLC].rar/DLC/[CUSA00462][Far Cry® 4 Hurk Deluxe Pack][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 1572864
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%20Overrun%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Far Cry 4 [CUSA00462] [1.07] [+6 DLC].rar/DLC/[CUSA00462][Far Cry® 4 Overrun][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 680329216
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar": {
+    "filename": "Far Cry 5 [CUSA05847] [1.19] [+21 DLC].part1.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "990f09f27d63826a52cecce5d1304418",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA05847][Far Cry® 5][Game][1.00].pkg",
+        "size": 36329619456
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%5D%5BPatch%5D%5B1.19%5D.pkg": {
+        "name": "[CUSA05847][Far Cry® 5][Patch][1.19].pkg",
+        "size": 9499181056
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20.44%20Magnum%20Handgun%20with%20Unique%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - .44 Magnum Handgun with Unique Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%201911%20Handgun%20with%20Aerial%20Force%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - 1911 Handgun with Aerial Force Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%201911%20Handgun%20with%20Prepper%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - 1911 Handgun with Prepper Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20AR-C%20Assault%20Rifle%20with%20Unique%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - AR-C Assault Rifle with Unique Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20Aerial%20Force%20Outfit%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - Aerial Force Outfit][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20American%20Muscle%20Outfit%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - American Muscle Outfit][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20Big%20Game%20Hunter%20outfit%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - Big Game Hunter outfit][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20Compound%20Bow%20with%20Big%20Game%20Hunter%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - Compound Bow with Big Game Hunter Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20D2%20Shotgun%20with%20Outlaw%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - D2 Shotgun with Outlaw Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20Helicopter%20with%20Aerial%20Force%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - Helicopter with Aerial Force Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20Hunting%20ATV%20with%20Big%20Game%20Hunter%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - Hunting ATV with Big Game Hunter Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20MBP%20.50%20Sniper%20Rifle%20with%20Unique%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - MBP .50 Sniper Rifle with Unique Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20MP5k%20submachine%20gun%20with%20American%20Muscle%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - MP5k submachine gun with American Muscle Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20Muscle%20Car%20with%20American%20Muscle%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - Muscle Car with American Muscle Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20Outlaw%20Outfit%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - Outlaw Outfit][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20Pickup%20Truck%20with%20Outlaw%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - Pickup Truck with Outlaw Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20Prepper%20Outfit%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - Prepper Outfit][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20Signature%20Van%20with%20Prepper%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 - Signature Van with Prepper Skin][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20DLC%20MARS%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 DLC MARS][Addon][]_1_1_1.pkg",
+        "size": 5355929600
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20DLC%20VIETNAM%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 DLC VIETNAM][Addon][]_1_1_1.pkg",
+        "size": 4618190848
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20DLC%20Zombies%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA05847][Far Cry® 5 DLC Zombies][Addon][]_1_1_1.pkg",
+        "size": 183631872
+      }
+    },
+    "mtime": "1792264585",
+    "result": "archive",
+    "sha1": "8d4ebf68bdb40647393ab7ff54544ff46952438d",
+    "size": "53687091200"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20-%20.44%20Magnum%20Handgun%20with%20Unique%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Far Cry 5 [CUSA05847] [1.19] [+21 DLC].part1.rar",
+    "filename": "Far Cry 5 [CUSA05847] [1.19] [+21 DLC].part1.rar/DLC/[CUSA05847][Far Cry® 5 - .44 Magnum Handgun with Unique Skin][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0001-CUSA05847_00-FC5GAMEPLAY30000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1114112
+    },
+    "images": {
+      "cover": "images/212a9930e2ded217f441365cbf9cb00baa87b23683483c3eefcc5663824dbad2.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0001-CUSA05847_00-FC5GAMEPLAY30000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20180910,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Far Cry® 5 - .44 Magnum Handgun with Unique Skin",
+      "TITLE_ID": "CUSA05847",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1114112,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA05847"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part2.rar": {
+    "filename": "Far Cry 5 [CUSA05847] [1.19] [+21 DLC].part2.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "bc3db0d2f9632a427c778c830f8d03b8",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part2.rar/%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%5D%5BPatch%5D%5B1.19%5D.pkg": {
+        "name": "[CUSA05847][Far Cry® 5][Patch][1.19].pkg",
+        "size": 9499181056
+      }
+    },
+    "mtime": "1792265982",
+    "result": "archive",
+    "sha1": "37f9505bda8fbf5e93080a89f2eca351302b6127",
+    "size": "2398941359"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part2.rar/%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%5D%5BPatch%5D%5B1.19%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Far Cry 5 [CUSA05847] [1.19] [+21 DLC].part2.rar/[CUSA05847][Far Cry® 5][Patch][1.19].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 9499181056
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar": {
+    "filename": "Far Cry 6 [CUSA15778] [1.12] [+10 DLC].part1.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "48e1064618a0c42becc227a1e1f6b018",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/%5BCUSA15778%5D%5BFar%20Cry%C2%AE%206%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA15778][Far Cry® 6][Game][1.00].pkg",
+        "size": 35577462784
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/%5BCUSA15778%5D%5BFar%20Cry%C2%AE%206%5D%5BPatch%5D%5B1.12%5D.pkg": {
+        "name": "[CUSA15778][Far Cry® 6][Patch][1.12].pkg",
+        "size": 74334142464
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/DLC%2F%5BCUSA15778%5D%5BFar%20Cry%206%20-%20Lost%20Between%20Worlds%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA15778][Far Cry 6 - Lost Between Worlds][Addon][]_1_1_1.pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/DLC%2F%5BCUSA15778%5D%5BFar%20Cry%206%20Croc%20Hunter%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA15778][Far Cry 6 Croc Hunter Pack][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/DLC%2F%5BCUSA15778%5D%5BFar%20Cry%206%20DLC%201%20Vaas%20-%20Insanity%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA15778][Far Cry 6 DLC 1 Vaas - Insanity][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/DLC%2F%5BCUSA15778%5D%5BFar%20Cry%206%20DLC%202%20Pagan%20-%20Control%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA15778][Far Cry 6 DLC 2 Pagan - Control][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/DLC%2F%5BCUSA15778%5D%5BFar%20Cry%206%20DLC%203%20Joseph%20-%20Collapse%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA15778][Far Cry 6 DLC 3 Joseph - Collapse][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/DLC%2F%5BCUSA15778%5D%5BFar%20Cry%206%20Libertad%20Pack%20-%20Pre-Order%20Content%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA15778][Far Cry 6 Libertad Pack - Pre-Order Content][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/DLC%2F%5BCUSA15778%5D%5BFar%20Cry%206%20Lost%20Explorer%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA15778][Far Cry 6 Lost Explorer Pack][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/DLC%2F%5BCUSA15778%5D%5BFar%20Cry%206%20STARTER%20PACK%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA15778][Far Cry 6 STARTER PACK][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/DLC%2F%5BCUSA15778%5D%5BFar%20Cry%206%20Season%20Pass%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA15778][Far Cry 6 Season Pass][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/DLC%2F%5BCUSA15778%5D%5BFar%20Cry%206%20Vice%20Pack%20-%20Ultimate%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA15778][Far Cry 6 Vice Pack - Ultimate Pack][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      }
+    },
+    "mtime": "1792293321",
+    "result": "archive",
+    "sha1": "c052ed357aaf39f45357572c568cd95a3d0e029d",
+    "size": "53687091200"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/DLC%2F%5BCUSA15778%5D%5BFar%20Cry%206%20-%20Lost%20Between%20Worlds%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Far Cry 6 [CUSA15778] [1.12] [+10 DLC].part1.rar",
+    "filename": "Far Cry 6 [CUSA15778] [1.12] [+10 DLC].part1.rar/DLC/[CUSA15778][Far Cry 6 - Lost Between Worlds][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0001-CUSA15778_00-FARCRY6DLC400000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/f2fdfe130cdcb0bbdaf40d2cf75d500fa45f016fc0068833fe085d1aac795009.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0001-CUSA15778_00-FARCRY6DLC400000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20221207,c_time=080903,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Far Cry 6 - Lost Between Worlds",
+      "TITLE_ID": "CUSA15778",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA15778"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/DLC%2F%5BCUSA15778%5D%5BFar%20Cry%206%20Croc%20Hunter%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "Far Cry 6 [CUSA15778] [1.12] [+10 DLC].part1.rar",
+    "filename": "Far Cry 6 [CUSA15778] [1.12] [+10 DLC].part1.rar/DLC/[CUSA15778][Far Cry 6 Croc Hunter Pack][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0001-CUSA15778_00-FARCRY6GS1000000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/0bf603eb2bce89664aff3706737b1b5f043493e529680786596bd2d7a910edd1.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP0001-CUSA15778_00-FARCRY6GS1000000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20210602,c_time=080903,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Far Cry 6 Croc Hunter Pack",
+      "TITLE_ID": "CUSA15778",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA15778"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part2.rar": {
+    "filename": "Far Cry 6 [CUSA15778] [1.12] [+10 DLC].part2.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "626b5bdc1013494884aaeb7446f6a483",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part2.rar/%5BCUSA15778%5D%5BFar%20Cry%C2%AE%206%5D%5BPatch%5D%5B1.12%5D.pkg": {
+        "name": "[CUSA15778][Far Cry® 6][Patch][1.12].pkg",
+        "size": 74334142464
+      }
+    },
+    "mtime": "1792341735",
+    "result": "archive",
+    "sha1": "7aef4f3ab9800f201c69e66d9a06a8b44a007804",
+    "size": "53687091200"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part3.rar": {
+    "filename": "Far Cry 6 [CUSA15778] [1.12] [+10 DLC].part3.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "6b8b910c2e2e0aaa88b851d35ce271bf",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part3.rar/%5BCUSA15778%5D%5BFar%20Cry%C2%AE%206%5D%5BPatch%5D%5B1.12%5D.pkg": {
+        "name": "[CUSA15778][Far Cry® 6][Patch][1.12].pkg",
+        "size": 74334142464
+      }
+    },
+    "mtime": "1792343126",
+    "result": "archive",
+    "sha1": "07ad5e68f235cbab0db83c446018a98ceb5a72e8",
+    "size": "2740977396"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part3.rar/%5BCUSA15778%5D%5BFar%20Cry%C2%AE%206%5D%5BPatch%5D%5B1.12%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Far Cry 6 [CUSA15778] [1.12] [+10 DLC].part3.rar/[CUSA15778][Far Cry® 6][Patch][1.12].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 74334142464
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Ghost%20of%20Tsushima%20%5BCUSA13323%5D%20%5B2.24%5D%20%5B%2B1%20DLC%5D.rar": {
+    "filename": "Ghost of Tsushima [CUSA13323] [2.24] [+1 DLC].rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "3bd3f7b3712062c6570f9c18f79742d3",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Ghost%20of%20Tsushima%20%5BCUSA13323%5D%20%5B2.24%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA13323%5D%5BGhost%20of%20Tsushima%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA13323][Ghost of Tsushima][Game][1.00].pkg",
+        "size": 48654057472
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Ghost%20of%20Tsushima%20%5BCUSA13323%5D%20%5B2.24%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA13323%5D%5BGhost%20of%20Tsushima%5D%5BPatch%5D%5B2.24%5D.pkg": {
+        "name": "[CUSA13323][Ghost of Tsushima][Patch][2.24].pkg",
+        "size": 42663936
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Ghost%20of%20Tsushima%20%5BCUSA13323%5D%20%5B2.24%5D%20%5B%2B1%20DLC%5D.rar/DLC%2F%5BCUSA13323%5D%5BGhost%20of%20Tsushima%20-%20Director%27s%20Cut%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA13323][Ghost of Tsushima - Director's Cut][Addon][]_1_1_1.pkg",
+        "size": 524288
+      }
+    },
+    "mtime": "1792356878",
+    "result": "archive",
+    "sha1": "8a0c89e838e95d0b1db26a7c4eabffade27a7919",
+    "size": "50287267005"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20%5BCUSA07411%5D%20%5B1.35%5D.rar": {
+    "filename": "God of War [CUSA07411] [1.35].rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "4c16ce36198cf7a497ba71302259a530",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20%5BCUSA07411%5D%20%5B1.35%5D.rar/%5BCUSA07411%5D%5BGod%20of%20War%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA07411][God of War][Game][1.00].pkg",
+        "size": 38659162112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20%5BCUSA07411%5D%20%5B1.35%5D.rar/%5BCUSA07411%5D%5BGod%20of%20War%5D%5BPatch%5D%5B1.35%5D.pkg": {
+        "name": "[CUSA07411][God of War][Patch][1.35].pkg",
+        "size": 7987724288
+      }
+    },
+    "mtime": "1792471633",
+    "result": "archive",
+    "sha1": "2cd7c0cb80dd1f5a4e9ee1bb9b0d0213b10d3d11",
+    "size": "48172268802"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20%5BCUSA07411%5D%20%5B1.35%5D.rar/%5BCUSA07411%5D%5BGod%20of%20War%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "God of War [CUSA07411] [1.35].rar",
+    "filename": "God of War [CUSA07411] [1.35].rar/[CUSA07411][God of War][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP9000-CUSA07411_00-00000000GODOFWAR",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 38659162112
+    },
+    "images": {
+      "cover": "images/274431b2f50c5c64c88bf6c96bb1cfab1053dcbbded398a55687adc67f09b58f.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "game",
+    "min_fw": "5.00",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 545259552,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "EP9000-CUSA07411_00-00000000GODOFWAR",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20230102,sdk_ver=05008000,st_type=digital50,img0_l0_size=36869,img0_l1_size=0,img0_sc_ksize=13312,img0_pc_ksize=27968",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "EP9000-CUSA07410_00",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 83918848,
+      "TITLE": "God of War",
+      "TITLE_ID": "CUSA07411",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "5.00",
+    "size": 38659162112,
+    "status": "cataloged",
+    "system_firmware": "5.00",
+    "title_id": "CUSA07411"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20%5BCUSA07411%5D%20%5B1.35%5D.rar/%5BCUSA07411%5D%5BGod%20of%20War%5D%5BPatch%5D%5B1.35%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "God of War [CUSA07411] [1.35].rar/[CUSA07411][God of War][Patch][1.35].pkg",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "result": "failed",
+    "size": 7987724288
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part1.rar": {
+    "filename": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part1.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "c2a71e0e6fddd898fc4c19ea9cea902e",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part1.rar/%5BCUSA34388%5D%5BGod%20of%20War%20Ragnar%C3%B6k%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA34388][God of War Ragnarök][Game][1.00].pkg",
+        "size": 90546438144
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA34386%5D%5BDarkdale%20Armor%2C%20Attire%2C%20Handle%2C%20and%20Grip%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA34386][Darkdale Armor, Attire, Handle, and Grip][Addon][].pkg",
+        "size": 524288
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA34386%5D%5BGod%20of%20War%20Ragnar%C3%B6k%20-%20Valhalla%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA34386][God of War Ragnarök - Valhalla][Addon][].pkg",
+        "size": 8809938944
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA34386%5D%5BPreorder%20Armor%20and%20Tunic%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA34386][Preorder Armor and Tunic][Addon][].pkg",
+        "size": 524288
+      }
+    },
+    "mtime": "1792485151",
+    "result": "archive",
+    "sha1": "24932db3f3c63da99e09735e8a3e737e0af0b9d7",
+    "size": "53687091200"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA34386%5D%5BDarkdale%20Armor%2C%20Attire%2C%20Handle%2C%20and%20Grip%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part1.rar",
+    "filename": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part1.rar/DLC/[CUSA34386][Darkdale Armor, Attire, Handle, and Grip][Addon][].pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "EP9000-CUSA34386_00-GOWRAGNAROKDDE00",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "images": {
+      "cover": "images/31859fa2bed6743a377f8a8cc3bceccf270a2d20f35cfad06c9e305883cb7ee4.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP9000-CUSA34386_00-GOWRAGNAROKDDE00",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20221109",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Darkdale Armor, Attire, Handle, and Grip",
+      "TITLE_ID": "CUSA34386",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 524288,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA34386"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA34386%5D%5BGod%20of%20War%20Ragnar%C3%B6k%20-%20Valhalla%5D%5BAddon%5D%5B%5D.pkg": {
+    "archive": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part1.rar",
+    "filename": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part1.rar/DLC/[CUSA34386][God of War Ragnarök - Valhalla][Addon][].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP9000-CUSA34386_00-GOWRDLCCONTENT00",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 8809938944
+    },
+    "images": {
+      "cover": "images/28c06894bf3fdf00ba0c27529a62f6a024c9d0754de657f698acf112983441dd.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP9000-CUSA34386_00-GOWRDLCCONTENT00",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20231120,c_time=080903,img0_l0_size=8402,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=6592",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "God of War Ragnarök: Valhalla",
+      "TITLE_00": "ゴッド・オブ・ウォー ラグナロク：ヴァルハラ",
+      "TITLE_01": "God of War Ragnarök: Valhalla",
+      "TITLE_02": "God of War Ragnarök: Valhalla",
+      "TITLE_03": "God of War Ragnarök: Valhalla",
+      "TITLE_04": "God of War Ragnarök: Valhalla",
+      "TITLE_05": "God of War Ragnarök: Valhalla",
+      "TITLE_06": "God of War Ragnarök: Valhalla",
+      "TITLE_07": "God of War Ragnarök: Valhalla",
+      "TITLE_08": "God of War Рагнарёк: Вальгалла",
+      "TITLE_09": "갓 오브 워 라그나로크: 발할라",
+      "TITLE_10": "God of War Ragnarök: Valhalla",
+      "TITLE_11": "God of War Ragnarök: Valhalla",
+      "TITLE_12": "God of War Ragnarök: Valhalla",
+      "TITLE_13": "God of War Ragnarök: Valhalla",
+      "TITLE_14": "God of War Ragnarök: Valhalla",
+      "TITLE_15": "God of War Ragnarök: Valhalla",
+      "TITLE_16": "God of War Ragnarök: Valhalla",
+      "TITLE_17": "God of War Ragnarök: Valhalla",
+      "TITLE_18": "God of War Ragnarök: Valhalla",
+      "TITLE_19": "God of War Ragnarök: Valhalla",
+      "TITLE_20": "God of War Ragnarök: Valhalla",
+      "TITLE_21": "God of War Ragnarök: Valhalla",
+      "TITLE_22": "God of War Ragnarök: Valhalla",
+      "TITLE_23": "God of War Ragnarök: Valhalla",
+      "TITLE_24": "God of War Ragnarök: Valhalla",
+      "TITLE_25": "God of War Ragnarök: Valhalla",
+      "TITLE_26": "God of War Ragnarök: Valhalla",
+      "TITLE_27": "ก็อดออฟวอร์ แร็กนาร็อก: วัลฮัลลา",
+      "TITLE_28": "God of War Ragnarök: Valhalla",
+      "TITLE_29": "God of War Ragnarök: Valhalla",
+      "TITLE_ID": "CUSA34386",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 8809938944,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA34386"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part2.rar": {
+    "filename": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part2.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "4039c1c0c9007f90d7bff887b7c444cd",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part2.rar/%5BCUSA34388%5D%5BGod%20of%20War%20Ragnar%C3%B6k%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA34388][God of War Ragnarök][Game][1.00].pkg",
+        "size": 90546438144
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part2.rar/%5BCUSA34388%5D%5BGod%20of%20War%20Ragnar%C3%B6k%5D%5BPatch%5D%5B5.05%5D.pkg": {
+        "name": "[CUSA34388][God of War Ragnarök][Patch][5.05].pkg",
+        "size": 23129751552
+      }
+    },
+    "mtime": "1792493970",
+    "result": "archive",
+    "sha1": "a8b9543f95388f41ab6007dacdbb660bf6fbf506",
+    "size": "53687091200"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part3.rar": {
+    "filename": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part3.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "f1e8595156f4cee4c8d72bdebf9d1fd0",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part3.rar/%5BCUSA34388%5D%5BGod%20of%20War%20Ragnar%C3%B6k%5D%5BPatch%5D%5B5.05%5D.pkg": {
+        "name": "[CUSA34388][God of War Ragnarök][Patch][5.05].pkg",
+        "size": 23129751552
+      }
+    },
+    "mtime": "1792497993",
+    "result": "archive",
+    "sha1": "810b74aba8fa4d9d24c550e3872fcd8e011f4821",
+    "size": "19114414876"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part3.rar/%5BCUSA34388%5D%5BGod%20of%20War%20Ragnar%C3%B6k%5D%5BPatch%5D%5B5.05%5D.pkg": {
+    "archive": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part3.rar",
+    "filename": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part3.rar/[CUSA34388][God of War Ragnarök][Patch][5.05].pkg",
+    "header": {
+      "content_flags": 1647312896,
+      "content_id": "EP9000-CUSA34388_00-GOWRAGNAROK00000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 23129751552
+    },
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "kind": "updates",
+    "min_fw": null,
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 23129751552,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA34388"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Grand%20Theft%20Auto%20V%20%5BCUSA00411%5D%20%5B1.52%5D%20%5B%2B1%20DLC%5D.part1.rar": {
+    "filename": "Grand Theft Auto V [CUSA00411] [1.52] [+1 DLC].part1.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "9951ce4ac647e11ee76f3002728f3d63",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Grand%20Theft%20Auto%20V%20%5BCUSA00411%5D%20%5B1.52%5D%20%5B%2B1%20DLC%5D.part1.rar/%5BCUSA00411%5D%5BGrand%20Theft%20Auto%20V%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA00411][Grand Theft Auto V][Game][1.00].pkg",
+        "size": 44755910656
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Grand%20Theft%20Auto%20V%20%5BCUSA00411%5D%20%5B1.52%5D%20%5B%2B1%20DLC%5D.part1.rar/%5BCUSA00411%5D%5BGrand%20Theft%20Auto%20V%5D%5BPatch%5D%5B1.52%5D.pkg": {
+        "name": "[CUSA00411][Grand Theft Auto V][Patch][1.52].pkg",
+        "size": 48496377856
+      }
+    },
+    "mtime": "1792506424",
+    "result": "archive",
+    "sha1": "de7c3861595931f16ddb82732f062a9cd031a218",
+    "size": "53687091200"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Grand%20Theft%20Auto%20V%20%5BCUSA00411%5D%20%5B1.52%5D%20%5B%2B1%20DLC%5D.part2.rar": {
+    "filename": "Grand Theft Auto V [CUSA00411] [1.52] [+1 DLC].part2.rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "2c603e42af5244d08991684837850360",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Grand%20Theft%20Auto%20V%20%5BCUSA00411%5D%20%5B1.52%5D%20%5B%2B1%20DLC%5D.part2.rar/%5BCUSA00411%5D%5BGrand%20Theft%20Auto%20V%5D%5BPatch%5D%5B1.52%5D.pkg": {
+        "name": "[CUSA00411][Grand Theft Auto V][Patch][1.52].pkg",
+        "size": 48496377856
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Grand%20Theft%20Auto%20V%20%5BCUSA00411%5D%20%5B1.52%5D%20%5B%2B1%20DLC%5D.part2.rar/DLC%2F%5BCUSA00411%5D%5BGTA%20V%20-%20Pre-order%20Cash%20Bonus%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA00411][GTA V - Pre-order Cash Bonus][Addon][]_1_1_1.pkg",
+        "size": 1638400
+      }
+    },
+    "mtime": "1792511413",
+    "result": "archive",
+    "sha1": "ee5f2ff138500dc430dab4d0da66c80d39d06aa8",
+    "size": "42611585462"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part02/GreedFall%20%5BCUSA14211%5D%20%5B1.08%5D%20%5B%2B2%20DLC%5D.rar": {
+    "filename": "GreedFall [CUSA14211] [1.08] [+2 DLC].rar",
+    "item": "ps4-fpkg-collection-9.00-part02",
+    "md5": "29f0d063d5c496cc368a21f73ddad386",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/GreedFall%20%5BCUSA14211%5D%20%5B1.08%5D%20%5B%2B2%20DLC%5D.rar/%5BCUSA14211%5D%5BGreedFall%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA14211][GreedFall][Game][1.00].pkg",
+        "size": 10403774464
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/GreedFall%20%5BCUSA14211%5D%20%5B1.08%5D%20%5B%2B2%20DLC%5D.rar/%5BCUSA14211%5D%5BGreedFall%5D%5BPatch%5D%5B1.08%5D.pkg": {
+        "name": "[CUSA14211][GreedFall][Patch][1.08].pkg",
+        "size": 950403072
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/GreedFall%20%5BCUSA14211%5D%20%5B1.08%5D%20%5B%2B2%20DLC%5D.rar/DLC%2F%5BCUSA14211%5D%5BAdventurer%27s%20Gear%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA14211][Adventurer's Gear][Addon][].pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part02/GreedFall%20%5BCUSA14211%5D%20%5B1.08%5D%20%5B%2B2%20DLC%5D.rar/DLC%2F%5BCUSA14211%5D%5BThe%20De%20Vespe%20Conspiracy%5D%5BAddon%5D%5B%5D.pkg": {
+        "name": "DLC/[CUSA14211][The De Vespe Conspiracy][Addon][].pkg",
+        "size": 1160904704
+      }
+    },
+    "mtime": "1792514448",
+    "result": "archive",
+    "sha1": "f150e23b33e72b79fa0e14675a18cfe3d4fa5ffb",
+    "size": "12922001190"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar": {
+    "filename": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part1.rar",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "md5": "e76155efe1682ba84de90e3fc1f71cb0",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/%5BCUSA00203%5D%5BThe%20Evil%20Within%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA00203][The Evil Within][Game][1.00].pkg",
+        "size": 36238655488
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/%5BCUSA00203%5D%5BThe%20Evil%20Within%5D%5BPatch%5D%5B1.06%5D.pkg": {
+        "name": "[CUSA00203][The Evil Within][Patch][1.06].pkg",
+        "size": 4473683968
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/DLC%2F%5BCUSA00203%5D%5BFighting%20Chance%20DLC%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+        "name": "DLC/[CUSA00203][Fighting Chance DLC][Addon][]_1_1.pkg",
+        "size": 1638400
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/DLC%2F%5BCUSA00203%5D%5BSeason%20Pass%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+        "name": "DLC/[CUSA00203][Season Pass][Addon][]_1_1.pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/DLC%2F%5BCUSA00203%5D%5BThe%20Assignment%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+        "name": "DLC/[CUSA00203][The Assignment][Addon][]_1_1.pkg",
+        "size": 6739263488
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/DLC%2F%5BCUSA00203%5D%5BThe%20Consequence%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+        "name": "DLC/[CUSA00203][The Consequence][Addon][]_1_1.pkg",
+        "size": 6958284800
+      }
+    },
+    "mtime": "1794685092",
+    "result": "archive",
+    "sha1": "65e609b017b98d7bec53fd48425e4e14ce019fb8",
+    "size": "53687091200"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/DLC%2F%5BCUSA00203%5D%5BFighting%20Chance%20DLC%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+    "archive": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part1.rar",
+    "filename": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part1.rar/DLC/[CUSA00203][Fighting Chance DLC][Addon][]_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP1003-CUSA00203_00-FIGHTINGCHANCE00",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1638400
+    },
+    "images": {
+      "cover": "images/e9fda6f7ddeb20360226436442df4c0abe8a4bd9aed3b0a0260c6573f9ebfb16.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1003-CUSA00203_00-FIGHTINGCHANCE00",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20140908,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Fighting Chance DLC",
+      "TITLE_ID": "CUSA00203",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1638400,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA00203"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part2.rar": {
+    "filename": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part2.rar",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "md5": "b5284633a9a4e3e88ed26029f7d9d491",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part2.rar/%5BCUSA00203%5D%5BThe%20Evil%20Within%5D%5BPatch%5D%5B1.06%5D.pkg": {
+        "name": "[CUSA00203][The Evil Within][Patch][1.06].pkg",
+        "size": 4473683968
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part2.rar/DLC%2F%5BCUSA00203%5D%5BThe%20Executioner%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+        "name": "DLC/[CUSA00203][The Executioner][Addon][]_1_1.pkg",
+        "size": 4407885824
+      }
+    },
+    "mtime": "1794718025",
+    "result": "archive",
+    "sha1": "cd1375bad86245c21f1dccfbdc758daf8f0b67b1",
+    "size": "7057644446"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part2.rar/%5BCUSA00203%5D%5BThe%20Evil%20Within%5D%5BPatch%5D%5B1.06%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part2.rar/[CUSA00203][The Evil Within][Patch][1.06].pkg",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "result": "failed",
+    "size": 4473683968
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part2.rar/DLC%2F%5BCUSA00203%5D%5BThe%20Executioner%5D%5BAddon%5D%5B%5D_1_1.pkg": {
+    "archive": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part2.rar",
+    "filename": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part2.rar/DLC/[CUSA00203][The Executioner][Addon][]_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP1003-CUSA00203_00-EVILWITHINPDLC03",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 4407885824
+    },
+    "images": {
+      "cover": "images/5410c05b541a176298dc4f3039456c3547e3a809fa34d73d2b5efbeaf116238e.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP1003-CUSA00203_00-EVILWITHINPDLC03",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20150505,img0_l0_size=4204,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=3456",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "The Executioner",
+      "TITLE_ID": "CUSA00203",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 4407885824,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA00203"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%202%20%5BCUSA06166%5D%20%5B1.05%5D%20%5B%2B1%20DLC%5D.rar": {
+    "filename": "The Evil Within 2 [CUSA06166] [1.05] [+1 DLC].rar",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "md5": "57b86e53755ab196711347e9c95802c7",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%202%20%5BCUSA06166%5D%20%5B1.05%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA06166%5D%5BThe%20Evil%20Within%C2%AE%202%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA06166][The Evil Within® 2][Game][1.00].pkg",
+        "size": 29638590464
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%202%20%5BCUSA06166%5D%20%5B1.05%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA06166%5D%5BThe%20Evil%20Within%C2%AE%202%5D%5BPatch%5D%5B1.05%5D.pkg": {
+        "name": "[CUSA06166][The Evil Within® 2][Patch][1.05].pkg",
+        "size": 1128333312
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%202%20%5BCUSA06166%5D%20%5B1.05%5D%20%5B%2B1%20DLC%5D.rar/DLC%2F%5BCUSA06166%5D%5BThe%20Last%20Chance%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA06166][The Last Chance Pack][Addon][]_1_1_1.pkg",
+        "size": 1114112
+      }
+    },
+    "mtime": "1795063458",
+    "result": "archive",
+    "sha1": "aea7c644441c19f02d63a691c2c57dce9a0a553e",
+    "size": "31774771233"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%202%20%5BCUSA06166%5D%20%5B1.05%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA06166%5D%5BThe%20Evil%20Within%C2%AE%202%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "The Evil Within 2 [CUSA06166] [1.05] [+1 DLC].rar",
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "The Evil Within 2 [CUSA06166] [1.05] [+1 DLC].rar/[CUSA06166][The Evil Within® 2][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP1003-CUSA06166_00-PRJGDN0000000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 29638590464
+    },
+    "images": {
+      "cover": "images/f48e63d2d2914061e69b5433c2c15852b053b580b5dfcf7e04236a22f1e2379a.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "game",
+    "min_fw": "4.70",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388640,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "UP1003-CUSA06166_00-PRJGDN0000000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20220516,sdk_ver=04508000,st_type=digital50,snd0_loud=-25.72,asa=030200000000000000ae6a328064f1,asa1=00000200,asa8=a4a72dd69727380842aaf2d5d8,asa9=2e8b850063aef9318d4af17bc6,img0_l0_size=28266,img0_l1_size=0,img0_sc_ksize=11264,img0_pc_ksize=20160",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 74448896,
+      "TITLE": "The Evil Within® 2",
+      "TITLE_ID": "CUSA06166",
+      "USER_DEFINED_PARAM_1": 2,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 29638590464,
+    "status": "cataloged",
+    "system_firmware": "4.70",
+    "title_id": "CUSA06166"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%202%20%5BCUSA06166%5D%20%5B1.05%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA06166%5D%5BThe%20Evil%20Within%C2%AE%202%5D%5BPatch%5D%5B1.05%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "The Evil Within 2 [CUSA06166] [1.05] [+1 DLC].rar/[CUSA06166][The Evil Within® 2][Patch][1.05].pkg",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "result": "failed",
+    "size": 1128333312
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%202%20%5BCUSA06166%5D%20%5B1.05%5D%20%5B%2B1%20DLC%5D.rar/DLC%2F%5BCUSA06166%5D%5BThe%20Last%20Chance%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "The Evil Within 2 [CUSA06166] [1.05] [+1 DLC].rar/DLC/[CUSA06166][The Last Chance Pack][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "result": "failed",
+    "size": 1114112
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20Guardian%20%5BCUSA03627%5D%20%5B1.03%5D.rar": {
+    "filename": "The Last Guardian [CUSA03627] [1.03].rar",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "md5": "686be21e6f80757e04f47a0c05c0a6b3",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20Guardian%20%5BCUSA03627%5D%20%5B1.03%5D.rar/%5BCUSA03627%5D%5BThe%20Last%20Guardian%E2%84%A2%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA03627][The Last Guardian™][Game][1.00].pkg",
+        "size": 12686983168
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20Guardian%20%5BCUSA03627%5D%20%5B1.03%5D.rar/%5BCUSA03627%5D%5BThe%20Last%20Guardian%E2%84%A2%5D%5BPatch%5D%5B1.03%5D.pkg": {
+        "name": "[CUSA03627][The Last Guardian™][Patch][1.03].pkg",
+        "size": 1076887552
+      }
+    },
+    "mtime": "1795069365",
+    "result": "archive",
+    "sha1": "837b97023accab5c000c8aca7a15fe1e15f998ba",
+    "size": "14207980519"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20Guardian%20%5BCUSA03627%5D%20%5B1.03%5D.rar/%5BCUSA03627%5D%5BThe%20Last%20Guardian%E2%84%A2%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "The Last Guardian [CUSA03627] [1.03].rar",
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "The Last Guardian [CUSA03627] [1.03].rar/[CUSA03627][The Last Guardian™][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP9000-CUSA03627_00-LASTGUARDIANUS00",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 12686983168
+    },
+    "images": {
+      "cover": "images/340d879ca1389fd15ed5efd2c33f7a5e990213eba7a8bb9c9ce4ac157931a5cf.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "game",
+    "min_fw": "3.70",
+    "param_sfo": {
+      "APP_TYPE": 4,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388610,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "UP9000-CUSA03627_00-LASTGUARDIANUS00",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 5,
+      "PUBTOOLINFO": "c_date=20181229,sdk_ver=03508000,st_type=digital50,snd0_loud=-22.77,img0_l0_size=12100,img0_l1_size=0,img0_sc_ksize=13312,img0_pc_ksize=10176",
+      "PUBTOOLVER": 42532864,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 57671680,
+      "TITLE": "The Last Guardian™",
+      "TITLE_17": "The Last Guardian™",
+      "TITLE_20": "The Last Guardian™",
+      "TITLE_22": "The Last Guardian™",
+      "TITLE_ID": "CUSA03627",
+      "USER_DEFINED_PARAM_1": 1,
+      "USER_DEFINED_PARAM_2": 1610120803,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "3.50",
+    "size": 12686983168,
+    "status": "cataloged",
+    "system_firmware": "3.70",
+    "title_id": "CUSA03627"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Part%20II%20%5BCUSA07820%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.part1.rar": {
+    "filename": "The Last of Us Part II [CUSA07820] [1.09] [+1 DLC].part1.rar",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "md5": "626162b9deee6661500485b48fa89aee",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Part%20II%20%5BCUSA07820%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.part1.rar/%5BCUSA07820%5D%5BThe%20Last%20of%20Us%E2%84%A2%20Part%20II%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA07820][The Last of Us™ Part II][Game][1.00].pkg",
+        "size": 78185955328
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Part%20II%20%5BCUSA07820%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.part1.rar/DLC%2F%5BCUSA07820%5D%5BThe%20Last%20of%20Us%E2%84%A2%20Part%20II%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA07820][The Last of Us™ Part II][Addon][]_1_1_1.pkg",
+        "size": 1048576
+      }
+    },
+    "mtime": "1795159176",
+    "result": "archive",
+    "sha1": "1238dc6c8b739572061efde930d01f8fef7c89af",
+    "size": "53687091200"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Part%20II%20%5BCUSA07820%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.part1.rar/DLC%2F%5BCUSA07820%5D%5BThe%20Last%20of%20Us%E2%84%A2%20Part%20II%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "The Last of Us Part II [CUSA07820] [1.09] [+1 DLC].part1.rar",
+    "filename": "The Last of Us Part II [CUSA07820] [1.09] [+1 DLC].part1.rar/DLC/[CUSA07820][The Last of Us™ Part II][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP9000-CUSA07820_00-T2PREO0000000000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/3474898fb2993eb0848f17fc5cd45bdd28f7c041ae8ea2e983db42fcf7334bf7.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP9000-CUSA07820_00-T2PREO0000000000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20200826,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "The Last of Us™ Part II",
+      "TITLE_ID": "CUSA07820",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA07820"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Part%20II%20%5BCUSA07820%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.part2.rar": {
+    "filename": "The Last of Us Part II [CUSA07820] [1.09] [+1 DLC].part2.rar",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "md5": "596ae489af9186e7db6bb0f243b0e373",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Part%20II%20%5BCUSA07820%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.part2.rar/%5BCUSA07820%5D%5BThe%20Last%20of%20Us%E2%84%A2%20Part%20II%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA07820][The Last of Us™ Part II][Game][1.00].pkg",
+        "size": 78185955328
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Part%20II%20%5BCUSA07820%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.part2.rar/%5BCUSA07820%5D%5BThe%20Last%20of%20Us%E2%84%A2%20Part%20II%5D%5BPatch%5D%5B1.09%5D.pkg": {
+        "name": "[CUSA07820][The Last of Us™ Part II][Patch][1.09].pkg",
+        "size": 4771348480
+      }
+    },
+    "mtime": "1795164545",
+    "result": "archive",
+    "sha1": "2fa88359a58af473e0b8b6ee15641c5193e37b1f",
+    "size": "31982007817"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Part%20II%20%5BCUSA07820%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.part2.rar/%5BCUSA07820%5D%5BThe%20Last%20of%20Us%E2%84%A2%20Part%20II%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "The Last of Us Part II [CUSA07820] [1.09] [+1 DLC].part2.rar",
+    "filename": "The Last of Us Part II [CUSA07820] [1.09] [+1 DLC].part2.rar/[CUSA07820][The Last of Us™ Part II][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP9000-CUSA07820_00-THELASTOFUSPART2",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 78185955328
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "game",
+    "min_fw": null,
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 78185955328,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA07820"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Part%20II%20%5BCUSA07820%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.part2.rar/%5BCUSA07820%5D%5BThe%20Last%20of%20Us%E2%84%A2%20Part%20II%5D%5BPatch%5D%5B1.09%5D.pkg": {
+    "archive": "The Last of Us Part II [CUSA07820] [1.09] [+1 DLC].part2.rar",
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "The Last of Us Part II [CUSA07820] [1.09] [+1 DLC].part2.rar/[CUSA07820][The Last of Us™ Part II][Patch][1.09].pkg",
+    "header": {
+      "content_flags": 1647312896,
+      "content_id": "UP9000-CUSA07820_00-THELASTOFUSPART2",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 4771348480
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "updates",
+    "min_fw": "7.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.09",
+      "ATTRIBUTE": 545259552,
+      "ATTRIBUTE2": 41944064,
+      "CATEGORY": "gp",
+      "CONTENT_ID": "UP9000-CUSA07820_00-THELASTOFUSPART2",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20211229,sdk_ver=07008000,st_type=digital25,bs_st_type=digital50,bs_img0_l0_size=74564,img0_l0_size=4551,img0_l1_size=0,img0_sc_ksize=4608,img0_pc_ksize=4032",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 2,
+      "SERVICE_ID_ADDCONT_ADD_1": "UP9000-CUSA00552_00",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 122683392,
+      "TITLE": "The Last of Us™ Part II",
+      "TITLE_00": "The Last of Us® Part II",
+      "TITLE_03": "The Last of Us™ Parte II",
+      "TITLE_05": "The Last of Us™ Parte II",
+      "TITLE_07": "The Last of Us™ Parte II",
+      "TITLE_08": "Одни из нас™: Часть II",
+      "TITLE_17": "The Last of Us™ Parte II",
+      "TITLE_20": "The Last of Us™ Parte II",
+      "TITLE_ID": "CUSA07820",
+      "USER_DEFINED_PARAM_1": 7820,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "7.00",
+    "size": 4771348480,
+    "status": "cataloged",
+    "system_firmware": "7.50",
+    "title_id": "CUSA07820"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Remastered%20%5BCUSA00552%5D%20%5B1.11%5D.rar": {
+    "filename": "The Last of Us Remastered [CUSA00552] [1.11].rar",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "md5": "5b2bd223e41cba20b88e83844babf91e",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Remastered%20%5BCUSA00552%5D%20%5B1.11%5D.rar/%5BCUSA00552%5D%5BThe%20Last%20of%20Us%E2%84%A2%20Remastered%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA00552][The Last of Us™ Remastered][Game][1.00].pkg",
+        "size": 43523964928
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Remastered%20%5BCUSA00552%5D%20%5B1.11%5D.rar/%5BCUSA00552%5D%5BThe%20Last%20of%20Us%E2%84%A2%20Remastered%5D%5BPatch%5D%5B1.11%5D.pkg": {
+        "name": "[CUSA00552][The Last of Us™ Remastered][Patch][1.11].pkg",
+        "size": 371261440
+      }
+    },
+    "mtime": "1795213806",
+    "result": "archive",
+    "sha1": "9ba25b2403fec76e9b85f96bb85087df243fe438",
+    "size": "45329647436"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Remastered%20%5BCUSA00552%5D%20%5B1.11%5D.rar/%5BCUSA00552%5D%5BThe%20Last%20of%20Us%E2%84%A2%20Remastered%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "The Last of Us Remastered [CUSA00552] [1.11].rar",
+    "filename": "The Last of Us Remastered [CUSA00552] [1.11].rar/[CUSA00552][The Last of Us™ Remastered][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP9000-CUSA00552_00-THELASTOFUS00000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 43523964928
+    },
+    "images": {
+      "cover": "images/2f5d2138b783d5f0e1b7c9c2279f92799cf87a2ed7133a6c9451de27bb34af0c.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "game",
+    "min_fw": "1.70",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 2,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "UP9000-CUSA00552_00-THELASTOFUS00000",
+      "DOWNLOAD_DATA_SIZE": 512,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20241023,sdk_ver=01700000,st_type=digital50,snd0_loud=-27.82,img0_l0_size=41508,img0_l1_size=0,img0_sc_ksize=11264,img0_pc_ksize=30976",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 2,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 24117248,
+      "TITLE": "The Last of Us™ Remastered",
+      "TITLE_ID": "CUSA00552",
+      "USER_DEFINED_PARAM_1": 552,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "1.70",
+    "size": 43523964928,
+    "status": "cataloged",
+    "system_firmware": "1.70",
+    "title_id": "CUSA00552"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Order%201886%20%5BCUSA00076%5D%20%5B1.02%5D.rar": {
+    "filename": "The Order 1886 [CUSA00076] [1.02].rar",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "md5": "470403241391d489fcdd6c93a81d6d2c",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Order%201886%20%5BCUSA00076%5D%20%5B1.02%5D.rar/%5BCUSA00076%5D%5BThe%20Order%20-%201886%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA00076][The Order - 1886][Game][1.00].pkg",
+        "size": 34696986624
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Order%201886%20%5BCUSA00076%5D%20%5B1.02%5D.rar/%5BCUSA00076%5D%5BThe%20Order%20-%201886%5D%5BPatch%5D%5B1.02%5D.pkg": {
+        "name": "[CUSA00076][The Order - 1886][Patch][1.02].pkg",
+        "size": 90963968
+      }
+    },
+    "mtime": "1795219755",
+    "result": "archive",
+    "sha1": "f2f89f0d530bfb7956687cfd95bfc3806b6162b4",
+    "size": "35925421739"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Order%201886%20%5BCUSA00076%5D%20%5B1.02%5D.rar/%5BCUSA00076%5D%5BThe%20Order%20-%201886%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "The Order 1886 [CUSA00076] [1.02].rar",
+    "filename": "The Order 1886 [CUSA00076] [1.02].rar/[CUSA00076][The Order - 1886][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP9000-CUSA00076_00-TO1886GAME000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 34696986624
+    },
+    "images": {
+      "cover": "images/db4f8aebdda35fef0b581b1998c980afbe8c9f15e6d0faa2c57730b4b8a985e5.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "game",
+    "min_fw": "2.00",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 2,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "EP9000-CUSA00076_00-TO1886GAME000000",
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "INSTALL_DIR_SAVEDATA": "CUSA00035",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20190409,sdk_ver=02000000,st_type=digital50,snd0_loud=-26.44,img0_l0_size=33090,img0_l1_size=0,img0_sc_ksize=10240,img0_pc_ksize=24000",
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 2,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 33554432,
+      "TITLE": "The Order: 1886",
+      "TITLE_01": "The Order: 1886",
+      "TITLE_02": "The Order: 1886",
+      "TITLE_03": "The Order: 1886",
+      "TITLE_04": "The Order: 1886",
+      "TITLE_05": "The Order: 1886",
+      "TITLE_06": "The Order: 1886",
+      "TITLE_07": "The Order: 1886",
+      "TITLE_08": "Орден: 1886",
+      "TITLE_12": "The Order: 1886",
+      "TITLE_13": "The Order: 1886",
+      "TITLE_14": "The Order: 1886",
+      "TITLE_15": "The Order: 1886",
+      "TITLE_16": "The Order: 1886",
+      "TITLE_18": "The Order: 1886",
+      "TITLE_19": "The Order: 1886",
+      "TITLE_ID": "CUSA00076",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "2.00",
+    "size": 34696986624,
+    "status": "cataloged",
+    "system_firmware": "2.00",
+    "title_id": "CUSA00076"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Order%201886%20%5BCUSA00076%5D%20%5B1.02%5D.rar/%5BCUSA00076%5D%5BThe%20Order%20-%201886%5D%5BPatch%5D%5B1.02%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "The Order 1886 [CUSA00076] [1.02].rar/[CUSA00076][The Order - 1886][Patch][1.02].pkg",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "result": "failed",
+    "size": 90963968
   },
   "https://archive.org/download/ps4-fpkg-collection-english-a/A%20Hat%20in%20Time%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.04%5D.pkg": {
     "backport_evidence": [
