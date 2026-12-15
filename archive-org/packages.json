@@ -455505,7 +455505,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Far Cry 4 [CUSA00462] [1.07] [+6 DLC].rar/[CUSA00462][Far Cry® 4][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -455513,7 +455513,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%5D%5BPatch%5D%5B1.07%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Far Cry 4 [CUSA00462] [1.07] [+6 DLC].rar/[CUSA00462][Far Cry® 4][Patch][1.07].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -455627,7 +455627,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%20Season%20Pass%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Far Cry 4 [CUSA00462] [1.07] [+6 DLC].rar/DLC/[CUSA00462][Far Cry® 4 Season Pass][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -455635,7 +455635,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%20Syringe%20Mission%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Far Cry 4 [CUSA00462] [1.07] [+6 DLC].rar/DLC/[CUSA00462][Far Cry® 4 Syringe Mission][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -455643,7 +455643,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%204%20%5BCUSA00462%5D%20%5B1.07%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA00462%5D%5BFar%20Cry%C2%AE%204%20Valley%20of%20the%20Yetis%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Far Cry 4 [CUSA00462] [1.07] [+6 DLC].rar/DLC/[CUSA00462][Far Cry® 4 Valley of the Yetis][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -455754,7 +455754,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Far Cry 5 [CUSA05847] [1.19] [+21 DLC].part1.rar/[CUSA05847][Far Cry® 5][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -455762,7 +455762,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%5D%5BPatch%5D%5B1.19%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Far Cry 5 [CUSA05847] [1.19] [+21 DLC].part1.rar/[CUSA05847][Far Cry® 5][Patch][1.19].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -456435,7 +456435,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20DLC%20VIETNAM%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Far Cry 5 [CUSA05847] [1.19] [+21 DLC].part1.rar/DLC/[CUSA05847][Far Cry® 5 DLC VIETNAM][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -456443,7 +456443,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%205%20%5BCUSA05847%5D%20%5B1.19%5D%20%5B%2B21%20DLC%5D.part1.rar/DLC%2F%5BCUSA05847%5D%5BFar%20Cry%C2%AE%205%20DLC%20Zombies%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Far Cry 5 [CUSA05847] [1.19] [+21 DLC].part1.rar/DLC/[CUSA05847][Far Cry® 5 DLC Zombies][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -456585,7 +456585,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part1.rar/%5BCUSA15778%5D%5BFar%20Cry%C2%AE%206%5D%5BPatch%5D%5B1.12%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Far Cry 6 [CUSA15778] [1.12] [+10 DLC].part1.rar/[CUSA15778][Far Cry® 6][Patch][1.12].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -456958,7 +456958,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part2.rar/%5BCUSA15778%5D%5BFar%20Cry%C2%AE%206%5D%5BPatch%5D%5B1.12%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Far Cry 6 [CUSA15778] [1.12] [+10 DLC].part2.rar/[CUSA15778][Far Cry® 6][Patch][1.12].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -456981,7 +456981,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Far%20Cry%206%20%5BCUSA15778%5D%20%5B1.12%5D%20%5B%2B10%20DLC%5D.part3.rar/%5BCUSA15778%5D%5BFar%20Cry%C2%AE%206%5D%5BPatch%5D%5B1.12%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Far Cry 6 [CUSA15778] [1.12] [+10 DLC].part3.rar/[CUSA15778][Far Cry® 6][Patch][1.12].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457067,7 +457067,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Ghost%20of%20Tsushima%20%5BCUSA13323%5D%20%5B2.24%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA13323%5D%5BGhost%20of%20Tsushima%5D%5BPatch%5D%5B2.24%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Ghost of Tsushima [CUSA13323] [2.24] [+1 DLC].rar/[CUSA13323][Ghost of Tsushima][Patch][2.24].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457180,7 +457180,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20%5BCUSA07411%5D%20%5B1.35%5D.rar/%5BCUSA07411%5D%5BGod%20of%20War%5D%5BPatch%5D%5B1.35%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "God of War [CUSA07411] [1.35].rar/[CUSA07411][God of War][Patch][1.35].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457215,7 +457215,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part1.rar/%5BCUSA34388%5D%5BGod%20of%20War%20Ragnar%C3%B6k%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part1.rar/[CUSA34388][God of War Ragnarök][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457323,7 +457323,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part1.rar/DLC%2F%5BCUSA34386%5D%5BPreorder%20Armor%20and%20Tunic%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part1.rar/DLC/[CUSA34386][Preorder Armor and Tunic][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457350,7 +457350,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/God%20of%20War%20Ragnar%C3%B6k%20%5BCUSA34388%5D%20%5B5.05%5D%20%5B%2B3%20DLC%5D.part2.rar/%5BCUSA34388%5D%5BGod%20of%20War%20Ragnar%C3%B6k%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "God of War Ragnarök [CUSA34388] [5.05] [+3 DLC].part2.rar/[CUSA34388][God of War Ragnarök][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457494,7 +457494,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Grand%20Theft%20Auto%20V%20%5BCUSA00411%5D%20%5B1.52%5D%20%5B%2B1%20DLC%5D.part1.rar/%5BCUSA00411%5D%5BGrand%20Theft%20Auto%20V%5D%5BPatch%5D%5B1.52%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Grand Theft Auto V [CUSA00411] [1.52] [+1 DLC].part1.rar/[CUSA00411][Grand Theft Auto V][Patch][1.52].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457521,7 +457521,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/Grand%20Theft%20Auto%20V%20%5BCUSA00411%5D%20%5B1.52%5D%20%5B%2B1%20DLC%5D.part2.rar/%5BCUSA00411%5D%5BGrand%20Theft%20Auto%20V%5D%5BPatch%5D%5B1.52%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Grand Theft Auto V [CUSA00411] [1.52] [+1 DLC].part2.rar/[CUSA00411][Grand Theft Auto V][Patch][1.52].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457642,7 +457642,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/GreedFall%20%5BCUSA14211%5D%20%5B1.08%5D%20%5B%2B2%20DLC%5D.rar/%5BCUSA14211%5D%5BGreedFall%5D%5BPatch%5D%5B1.08%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "GreedFall [CUSA14211] [1.08] [+2 DLC].rar/[CUSA14211][GreedFall][Patch][1.08].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457685,7 +457685,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part02/GreedFall%20%5BCUSA14211%5D%20%5B1.08%5D%20%5B%2B2%20DLC%5D.rar/DLC%2F%5BCUSA14211%5D%5BThe%20De%20Vespe%20Conspiracy%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "GreedFall [CUSA14211] [1.08] [+2 DLC].rar/DLC/[CUSA14211][The De Vespe Conspiracy][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part02",
     "result": "failed",
@@ -457728,7 +457728,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/%5BCUSA00203%5D%5BThe%20Evil%20Within%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part1.rar/[CUSA00203][The Evil Within][Game][1.00].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -457736,7 +457736,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/%5BCUSA00203%5D%5BThe%20Evil%20Within%5D%5BPatch%5D%5B1.06%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part1.rar/[CUSA00203][The Evil Within][Patch][1.06].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -457849,7 +457849,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part1.rar/DLC%2F%5BCUSA00203%5D%5BThe%20Consequence%5D%5BAddon%5D%5B%5D_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part1.rar/DLC/[CUSA00203][The Consequence][Addon][]_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -457876,7 +457876,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%20%5BCUSA00203%5D%20%5B1.06%5D%20%5B%2B5%20DLC%5D.part2.rar/%5BCUSA00203%5D%5BThe%20Evil%20Within%5D%5BPatch%5D%5B1.06%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "The Evil Within [CUSA00203] [1.06] [+5 DLC].part2.rar/[CUSA00203][The Evil Within][Patch][1.06].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -457999,7 +457999,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%202%20%5BCUSA06166%5D%20%5B1.05%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA06166%5D%5BThe%20Evil%20Within%C2%AE%202%5D%5BPatch%5D%5B1.05%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "The Evil Within 2 [CUSA06166] [1.05] [+1 DLC].rar/[CUSA06166][The Evil Within® 2][Patch][1.05].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458007,7 +458007,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Evil%20Within%202%20%5BCUSA06166%5D%20%5B1.05%5D%20%5B%2B1%20DLC%5D.rar/DLC%2F%5BCUSA06166%5D%5BThe%20Last%20Chance%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "The Evil Within 2 [CUSA06166] [1.05] [+1 DLC].rar/DLC/[CUSA06166][The Last Chance Pack][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458093,7 +458093,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20Guardian%20%5BCUSA03627%5D%20%5B1.03%5D.rar/%5BCUSA03627%5D%5BThe%20Last%20Guardian%E2%84%A2%5D%5BPatch%5D%5B1.03%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "The Last Guardian [CUSA03627] [1.03].rar/[CUSA03627][The Last Guardian™][Patch][1.03].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458343,7 +458343,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Last%20of%20Us%20Remastered%20%5BCUSA00552%5D%20%5B1.11%5D.rar/%5BCUSA00552%5D%5BThe%20Last%20of%20Us%E2%84%A2%20Remastered%5D%5BPatch%5D%5B1.11%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "The Last of Us Remastered [CUSA00552] [1.11].rar/[CUSA00552][The Last of Us™ Remastered][Patch][1.11].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458434,7 +458434,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/The%20Order%201886%20%5BCUSA00076%5D%20%5B1.02%5D.rar/%5BCUSA00076%5D%5BThe%20Order%20-%201886%5D%5BPatch%5D%5B1.02%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "The Order 1886 [CUSA00076] [1.02].rar/[CUSA00076][The Order - 1886][Patch][1.02].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458508,7 +458508,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Tomb%20Raider%20Definitive%20Edition%20%5BCUSA00107%5D%20%5B1.01%5D.rar/%5BCUSA00107%5D%5BTomb%20Raider%20-%20Definitive%20Edition%5D%5BPatch%5D%5B1.01%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Tomb Raider Definitive Edition [CUSA00107] [1.01].rar/[CUSA00107][Tomb Raider - Definitive Edition][Patch][1.01].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458597,7 +458597,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Uncharted%204%20A%20Thiefs%20End%20%5BCUSA00341%5D%20%5B1.33%5D%20%5B%2B7%20DLC%5D.part1.rar/%5BCUSA00341%5D%5BUncharted%204%20-%20A%20Thief%E2%80%99s%20End%E2%84%A2%5D%5BPatch%5D%5B1.33%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Uncharted 4 A Thiefs End [CUSA00341] [1.33] [+7 DLC].part1.rar/[CUSA00341][Uncharted 4 - A Thief’s End™][Patch][1.33].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458676,7 +458676,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Uncharted%204%20A%20Thiefs%20End%20%5BCUSA00341%5D%20%5B1.33%5D%20%5B%2B7%20DLC%5D.part2.rar/%5BCUSA00341%5D%5BUncharted%204%20-%20A%20Thief%E2%80%99s%20End%E2%84%A2%5D%5BPatch%5D%5B1.33%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Uncharted 4 A Thiefs End [CUSA00341] [1.33] [+7 DLC].part2.rar/[CUSA00341][Uncharted 4 - A Thief’s End™][Patch][1.33].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -458947,7 +458947,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Uncharted%20The%20Lost%20Legacy%20%5BCUSA07737%5D%20%5B1.09%5D.rar/%5BCUSA07737%5D%5BUncharted%20-%20The%20Lost%20Legacy%E2%84%A2%5D%5BPatch%5D%5B1.09%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Uncharted The Lost Legacy [CUSA07737] [1.09].rar/[CUSA07737][Uncharted - The Lost Legacy™][Patch][1.09].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -459026,7 +459026,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Uncharted%20The%20Nathan%20Drake%20Collection%20%5BCUSA02320%5D%20%5B1.02%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA02320%5D%5BUncharted%20-%20The%20Nathan%20Drake%20Collection%E2%84%A2%5D%5BPatch%5D%5B1.02%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Uncharted The Nathan Drake Collection [CUSA02320] [1.02] [+1 DLC].rar/[CUSA02320][Uncharted - The Nathan Drake Collection™][Patch][1.02].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -459167,7 +459167,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Unknown%209%20Awakening%20%5BCUSA34016%5D%20%5B1.03%5D%20%5B%2B5%20DLC%5D.rar/%5BCUSA34016%5D%5BUnknown%209%20-%20Awakening%5D%5BPatch%5D%5B1.03%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Unknown 9 Awakening [CUSA34016] [1.03] [+5 DLC].rar/[CUSA34016][Unknown 9 - Awakening][Patch][1.03].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -459422,7 +459422,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/Until%20Dawn%20%5BCUSA02636%5D%20%5B1.03%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA02636%5D%5BUntil%20Dawn%E2%84%A2%5D%5BPatch%5D%5B1.03%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Until Dawn [CUSA02636] [1.03] [+1 DLC].rar/[CUSA02636][Until Dawn™][Patch][1.03].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -459546,8 +459546,8 @@
     "title_id": "CUSA43272"
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/WWE%202K24%20%5BCUSA43272%5D%20%5B1.24%5D.part1.rar/%5BCUSA43272%5D%5BWWE%202K24%5D%5BPatch%5D%5B1.24%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 1,
+    "error": "The read operation timed out",
+    "failures": 2,
     "filename": "WWE 2K24 [CUSA43272] [1.24].part1.rar/[CUSA43272][WWE 2K24][Patch][1.24].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -459569,8 +459569,8 @@
     "size": "29434211159"
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/WWE%202K24%20%5BCUSA43272%5D%20%5B1.24%5D.part2.rar/%5BCUSA43272%5D%5BWWE%202K24%5D%5BPatch%5D%5B1.24%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 1,
+    "error": "The read operation timed out",
+    "failures": 2,
     "filename": "WWE 2K24 [CUSA43272] [1.24].part2.rar/[CUSA43272][WWE 2K24][Patch][1.24].pkg",
     "item": "ps4-fpkg-collection-9.00-part05",
     "result": "failed",
@@ -459648,6 +459648,65 @@
     "result": "archive",
     "sha1": "c163f6b80d35eb95dfc5e96f2415da020ce7c21c",
     "size": "53687091200"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part1.rar/%5BCUSA08661%5D%5BThe%20Hunter%20-%20Call%20of%20the%20Wild%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar",
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar/[CUSA08661][The Hunter - Call of the Wild][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3501-CUSA08661_00-THCOTWBASE000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 56419418112
+    },
+    "images": {
+      "cover": "images/1b1f6c94944d165c8d24c2cc43af98fb1829c99612b8e0e6f60a3d6b9b09e76d.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "game",
+    "min_fw": "9.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388610,
+      "ATTRIBUTE2": 8389632,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWBASE000000",
+      "DEV_FLAG": 1,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 5,
+      "PT_PARAM": 8,
+      "PUBTOOLINFO": "c_date=20240922,sdk_ver=09008000,st_type=digital50,snd0_loud=-23.66,asa=03000000000008000091a004f398e3,asa8=cfb6a23e5e0237354dfc30484d,asa9=3fdf8243298e1534e8c1babd33,img0_l0_size=53806,img0_l1_size=0,img0_sc_ksize=19968,img0_pc_ksize=42368",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 156270592,
+      "TITLE": "The Hunter: Call of the Wild",
+      "TITLE_ID": "CUSA08661",
+      "USER_DEFINED_PARAM_1": 0,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.80"
+    },
+    "result": "ok",
+    "sdk_firmware": "9.00",
+    "size": 56419418112,
+    "status": "cataloged",
+    "system_firmware": "9.50",
+    "title_id": "CUSA08661"
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part1.rar/DLC%2F%5BCUSA08661%5D%5BBloodhound%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar",
@@ -459767,6 +459826,516 @@
       "PUBTOOLINFO": "c_date=20211229",
       "PUBTOOLVER": 59179008,
       "TITLE": "Cuatro Colinas Game Reserve",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part1.rar/DLC%2F%5BCUSA08661%5D%5BDuck%20and%20Cover%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar/DLC/[CUSA08661][Duck and Cover Pack][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWDUCKDLC000",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWDUCKDLC000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Duck and Cover Pack",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part1.rar/DLC%2F%5BCUSA08661%5D%5BHigh-Tech%20Hunting%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar/DLC/[CUSA08661][High-Tech Hunting Pack][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWNGTHUNTDLC",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWNGTHUNTDLC",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "High-Tech Hunting Pack",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part1.rar/DLC%2F%5BCUSA08661%5D%5BMedved%20Taiga%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar/DLC/[CUSA08661][Medved Taiga][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWSIBERIADLC",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWSIBERIADLC",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Medved Taiga",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part1.rar/DLC%2F%5BCUSA08661%5D%5BParque%20Fernando%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar/DLC/[CUSA08661][Parque Fernando][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWPATAGONDLC",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWPATAGONDLC",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Parque Fernando",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part1.rar/DLC%2F%5BCUSA08661%5D%5BRancho%20del%20Arroyo%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar/DLC/[CUSA08661][Rancho del Arroyo][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWRANCHODELA",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWRANCHODELA",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Rancho del Arroyo",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part1.rar/DLC%2F%5BCUSA08661%5D%5BSilver%20Ridge%20Peaks%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar/DLC/[CUSA08661][Silver Ridge Peaks][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWSROCKIEDLC",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWSROCKIEDLC",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Silver Ridge Peaks",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part1.rar/DLC%2F%5BCUSA08661%5D%5BSmoking%20Barrels%20Weapon%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar/DLC/[CUSA08661][Smoking Barrels Weapon Pack][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWWEAPON4DLC",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWWEAPON4DLC",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Smoking Barrels Weapon Pack",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part1.rar/DLC%2F%5BCUSA08661%5D%5BTe%20Awaroa%20National%20Park%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part1.rar/DLC/[CUSA08661][Te Awaroa National Park][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWTEAWAROA00",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWTEAWAROA00",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Te Awaroa National Park",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar": {
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar",
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "md5": "3ba57cdfe10e7d162dbf42551942c36f",
+    "members": {
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar/%5BCUSA08661%5D%5BThe%20Hunter%20-%20Call%20of%20the%20Wild%5D%5BGame%5D%5B1.00%5D.pkg": {
+        "name": "[CUSA08661][The Hunter - Call of the Wild][Game][1.00].pkg",
+        "size": 56419418112
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar/DLC%2F%5BCUSA08661%5D%5BVurhonga%20Savanna%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA08661][Vurhonga Savanna][Addon][]_1_1_1.pkg",
+        "size": 131072
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar/DLC%2F%5BCUSA08661%5D%5BWeapon%20Pack%201%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA08661][Weapon Pack 1][Addon][]_1_1_1.pkg",
+        "size": 131072
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar/DLC%2F%5BCUSA08661%5D%5BWeapon%20Pack%202%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA08661][Weapon Pack 2][Addon][]_1_1_1.pkg",
+        "size": 131072
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar/DLC%2F%5BCUSA08661%5D%5BWeapon%20Pack%203%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA08661][Weapon Pack 3][Addon][]_1_1_1.pkg",
+        "size": 131072
+      },
+      "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar/DLC%2F%5BCUSA08661%5D%5BWild%20Goose%20Chase%20Gear%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+        "name": "DLC/[CUSA08661][Wild Goose Chase Gear][Addon][]_1_1_1.pkg",
+        "size": 131072
+      }
+    },
+    "mtime": "1795230528",
+    "result": "archive",
+    "sha1": "2a64e669e291b7f56dbe596d79585203f949dde0",
+    "size": "4571687010"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar/%5BCUSA08661%5D%5BThe%20Hunter%20-%20Call%20of%20the%20Wild%5D%5BGame%5D%5B1.00%5D.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar",
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar/[CUSA08661][The Hunter - Call of the Wild][Game][1.00].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP3501-CUSA08661_00-THCOTWBASE000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 56419418112
+    },
+    "images": {
+      "cover": "images/1b1f6c94944d165c8d24c2cc43af98fb1829c99612b8e0e6f60a3d6b9b09e76d.jpg"
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "game",
+    "min_fw": "9.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388610,
+      "ATTRIBUTE2": 8389632,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWBASE000000",
+      "DEV_FLAG": 1,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 5,
+      "PT_PARAM": 8,
+      "PUBTOOLINFO": "c_date=20240922,sdk_ver=09008000,st_type=digital50,snd0_loud=-23.66,asa=03000000000008000091a004f398e3,asa8=cfb6a23e5e0237354dfc30484d,asa9=3fdf8243298e1534e8c1babd33,img0_l0_size=53806,img0_l1_size=0,img0_sc_ksize=19968,img0_pc_ksize=42368",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 156270592,
+      "TITLE": "The Hunter: Call of the Wild",
+      "TITLE_ID": "CUSA08661",
+      "USER_DEFINED_PARAM_1": 0,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.80"
+    },
+    "result": "ok",
+    "sdk_firmware": "9.00",
+    "size": 56419418112,
+    "status": "cataloged",
+    "system_firmware": "9.50",
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar/DLC%2F%5BCUSA08661%5D%5BVurhonga%20Savanna%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar/DLC/[CUSA08661][Vurhonga Savanna][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWSAVANNADLC",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWSAVANNADLC",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Vurhonga Savanna",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar/DLC%2F%5BCUSA08661%5D%5BWeapon%20Pack%201%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar/DLC/[CUSA08661][Weapon Pack 1][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWWEAPON1DLC",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWWEAPON1DLC",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Weapon Pack 1",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar/DLC%2F%5BCUSA08661%5D%5BWeapon%20Pack%202%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar/DLC/[CUSA08661][Weapon Pack 2][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWWEAPON2DLC",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWWEAPON2DLC",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Weapon Pack 2",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar/DLC%2F%5BCUSA08661%5D%5BWeapon%20Pack%203%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar/DLC/[CUSA08661][Weapon Pack 3][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWWEAPON3DLC",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWWEAPON3DLC",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Weapon Pack 3",
+      "TITLE_ID": "CUSA08661",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 131072,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA08661"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part05/theHunter%20Call%20of%20the%20Wild%20%5BCUSA08661%5D%20%5B1.00%5D%20%5B%2B17%20DLC%5D.part2.rar/DLC%2F%5BCUSA08661%5D%5BWild%20Goose%20Chase%20Gear%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "archive": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar",
+    "filename": "theHunter Call of the Wild [CUSA08661] [1.00] [+17 DLC].part2.rar/DLC/[CUSA08661][Wild Goose Chase Gear][Addon][]_1_1_1.pkg",
+    "header": {
+      "content_flags": 134217728,
+      "content_id": "UP3501-CUSA08661_00-THCOTWGOOSE00DLC",
+      "content_type": 28,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 0
+    },
+    "item": "ps4-fpkg-collection-9.00-part05",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP3501-CUSA08661_00-THCOTWGOOSE00DLC",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20211229",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Wild Goose Chase Gear",
       "TITLE_ID": "CUSA08661",
       "VERSION": "01.00"
     },
@@ -476031,6 +476600,124 @@
     "status": "cataloged",
     "system_firmware": "4.50",
     "title_id": "CUSA00180"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-english-fpkgi/FPKGi%20Data.pkg": {
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "FPKGi Data.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "ED1234-MANU90003_00-0000000000000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 48365568
+    },
+    "images": {
+      "cover": "images/df417dc48017bfb50287cd81db262457203b19127bfea23a5979ced2e7b15cfe.jpg"
+    },
+    "item": "ps4-fpkg-collection-english-fpkgi",
+    "kind": "game",
+    "md5": "588bc2d35427d23b58e0d06d58c25267",
+    "min_fw": "4.70",
+    "mtime": "1778409125",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 2,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "ED1234-MANU90003_00-0000000000000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20260510,sdk_ver=04508000,st_type=digital50,img0_l0_size=47,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 74448896,
+      "TITLE": "FPKGi Data",
+      "TITLE_ID": "MANU90003",
+      "USER_DEFINED_PARAM_1": 0,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "sha1": "b35533c36c3f9a6afb6a5edf5b0517412b18fab8",
+    "size": 48365568,
+    "status": "cataloged",
+    "system_firmware": "4.70",
+    "title_id": "MANU90003"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-english-fpkgi/FPKGi.pkg": {
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "FPKGi.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "ED1633-PKGI13337_00-0000000000000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 84410368
+    },
+    "images": {
+      "cover": "images/7586deb6af5623f068e34407ce80ad56a1161b52b568e9e45b6ff092c40de4b4.jpg"
+    },
+    "item": "ps4-fpkg-collection-english-fpkgi",
+    "kind": "game",
+    "md5": "57d37cdb75f79c35fcbf60e839f70260",
+    "min_fw": "4.70",
+    "mtime": "1778761954",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388610,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "ED1633-PKGI13337_00-0000000000000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 256,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20251004,sdk_ver=04508000,st_type=digital50,snd0_loud=-17.83,img0_l0_size=81,img0_l1_size=0,img0_sc_ksize=6656,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 74448896,
+      "TITLE": "FPKGi",
+      "TITLE_ID": "PKGI13337",
+      "USER_DEFINED_PARAM_1": 0,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "sha1": "8a03dfd1341bde4b78fd6865b2c05fc398e2fcde",
+    "size": 84410368,
+    "status": "cataloged",
+    "system_firmware": "4.70",
+    "title_id": "PKGI13337"
   },
   "https://archive.org/download/ps4-fpkg-collection-english-g/GONNER2%20-%20%5BUS%5D%20%5BEN%5D%20%5B1.00%5D.pkg": {
     "filename": "GONNER2 - [US] [EN] [1.00].pkg",
@@ -513872,6 +514559,1753 @@
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 6359810048
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip": {
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "item": "ps4-games-part1",
+    "md5": "1bc2e61262dd0b50bd517dbdad6f31d0",
+    "members": {
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%20%5BGAME%5D.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v] [GAME].pkg",
+        "size": 31814189056
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%20%5BUPDATE%5D.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v] [UPDATE].pkg",
+        "size": 67043328
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%281%29.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (1).pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%2810%29.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (10).pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%2811%29.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (11).pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%2812%29.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (12).pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%282%29.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (2).pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%283%29.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (3).pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%284%29.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (4).pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%285%29.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (5).pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%286%29.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (6).pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%287%29.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (7).pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%288%29.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (8).pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%289%29.pkg": {
+        "name": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (9).pkg",
+        "size": 1048576
+      }
+    },
+    "mtime": "1790969549",
+    "result": "archive",
+    "sha1": "b49fb95d03a7781915cf785cbb385f0b3f3492e2",
+    "size": "31889114719"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%20%5BGAME%5D.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v] [GAME].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BLEACHROFS000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 31814189056
+    },
+    "images": {
+      "cover": "images/a2b1820ba9457b9512c1d9aa4ee6db4f5cec0ce623d34235e5561f6f3c692243.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "game",
+    "min_fw": "9.00",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388704,
+      "ATTRIBUTE2": 75498496,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BLEACHROFS000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20251225,sdk_ver=09008000,st_type=digital50,img0_l0_size=30341,img0_l1_size=0,img0_sc_ksize=11264,img0_pc_ksize=27904",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 151027712,
+      "TITLE": "BLEACH Rebirth of Souls",
+      "TITLE_ID": "CUSA25090",
+      "USER_DEFINED_PARAM_1": 0,
+      "USER_DEFINED_PARAM_2": 2,
+      "USER_DEFINED_PARAM_3": 3,
+      "USER_DEFINED_PARAM_4": 4,
+      "VERSION": "01.43"
+    },
+    "result": "ok",
+    "sdk_firmware": "9.00",
+    "size": 31814189056,
+    "status": "cataloged",
+    "system_firmware": "9.00",
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%20%5BUPDATE%5D.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v] [UPDATE].pkg",
+    "header": {
+      "content_flags": 1647312896,
+      "content_id": "JP0700-CUSA25090_00-BLEACHROFS000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 67043328
+    },
+    "images": {
+      "cover": "images/a2b1820ba9457b9512c1d9aa4ee6db4f5cec0ce623d34235e5561f6f3c692243.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "updates",
+    "min_fw": "9.00",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.43",
+      "ATTRIBUTE": 8388704,
+      "ATTRIBUTE2": 75498496,
+      "CATEGORY": "gp",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BLEACHROFS000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20251225,sdk_ver=05050000,st_type=digital25,img0_l0_size=64,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 151027712,
+      "TITLE": "BLEACH Rebirth of Souls",
+      "TITLE_ID": "CUSA25090",
+      "USER_DEFINED_PARAM_1": 0,
+      "USER_DEFINED_PARAM_2": 2,
+      "USER_DEFINED_PARAM_3": 3,
+      "USER_DEFINED_PARAM_4": 4,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "5.05",
+    "size": 67043328,
+    "status": "cataloged",
+    "system_firmware": "9.00",
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%281%29.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (1).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BROS0COSPOBONUS0",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/db0d40f5d8488ad48b859b8866d650cc9caf4e0f2a1b6389274af23c38e07b01.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BROS0COSPOBONUS0",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250101,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Thousand-Year Blood War Toshiro Hitsugaya & Yoruichi Shihoin Costume Set",
+      "TITLE_00": "千年血戦篇衣装セット：日番谷冬獅郎＆四楓院夜一",
+      "TITLE_09": "천년혈전 편 의상 세트: 히츠가야 토시로&시호인 요루이치",
+      "TITLE_10": "千年血戰篇服裝套組：日番谷冬獅郎＆四楓院夜一",
+      "TITLE_11": "千年血战篇服装套组：日番谷冬狮郎＆四枫院夜一",
+      "TITLE_ID": "CUSA25090",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%2810%29.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (10).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BROS0ITMSCSET003",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/fe76de16b6a10bb25e1728a78173afeaf023cf0118a5ad1cbb0febeefc87a861.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BROS0ITMSCSET003",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250101,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Two-Type Soul Crystal Set 3",
+      "TITLE_00": "魄晶石（キャラクター強化用アイテム）2種セット：3",
+      "TITLE_09": "백정석(캐릭터 강화용 아이템) 2종 세트: 3",
+      "TITLE_10": "2種魄晶石套組（強化角色用途道具）：3",
+      "TITLE_11": "2种魄晶石套组（强化角色用途道具）：3",
+      "TITLE_ID": "CUSA25090",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%2811%29.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (11).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BROS0ITMSCSET004",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/0f0cf7854e9fc4d7068f627c680f5af4d36fc730b226d134716576772a4b5245.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BROS0ITMSCSET004",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250101,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "3-Type Character Enhancement Item Set 1",
+      "TITLE_00": "3種キャラクター強化用アイテムセット：1",
+      "TITLE_09": "3종 캐릭터 강화용 아이템 세트: 1",
+      "TITLE_10": "3種強化角色用途道具套組：1",
+      "TITLE_11": "3种强化角色用途道具套组：1",
+      "TITLE_ID": "CUSA25090",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%2812%29.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (12).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BROS0ITMSCSET005",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/0f0cf7854e9fc4d7068f627c680f5af4d36fc730b226d134716576772a4b5245.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BROS0ITMSCSET005",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250101,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "3-Type Character Enhancement Item Set 2",
+      "TITLE_00": "3種キャラクター強化用アイテムセット：2",
+      "TITLE_09": "3종 캐릭터 강화용 아이템 세트: 2",
+      "TITLE_10": "3種強化角色用途道具套組：2",
+      "TITLE_11": "3种强化角色用途道具套组：2",
+      "TITLE_ID": "CUSA25090",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%282%29.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (2).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BROS0COSROSVSET0",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/80f9e11d54e73cc20a6d6a327b56866b83b93d270aff1fbd5ae245554bade41e.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BROS0COSROSVSET0",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250101,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Rebirth of Souls Costume Set",
+      "TITLE_00": "Rebirth of Souls Ver衣装セット",
+      "TITLE_09": "리버스 오브 소울즈 ver. 의상 세트",
+      "TITLE_10": "Rebirth of Souls Ver服裝套組",
+      "TITLE_11": "Rebirth of Souls Ver服装套组",
+      "TITLE_ID": "CUSA25090",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%283%29.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (3).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BROS0COSTYBWSET0",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/cc72eb507a161c966c4fa4605b69fac512a1656bf0d03f01bedeac9238555a52.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BROS0COSTYBWSET0",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250101,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Thousand-Year Blood War Costume Set",
+      "TITLE_00": "千年血戦篇衣装セット",
+      "TITLE_09": "천년혈전 편 의상 세트",
+      "TITLE_10": "千年血戰篇服裝套組",
+      "TITLE_11": "千年血战篇服装套组",
+      "TITLE_ID": "CUSA25090",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%284%29.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (4).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BROS0CHAICHIBE00",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/26d45edc28a97cc1ef7e0349ff75fe0247f100d2203b41b6d5cad2188a44f5a1.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BROS0CHAICHIBE00",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250101,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Ichibe Hyosube",
+      "TITLE_00": "プレイアブルキャラクター「兵主部一兵衛」",
+      "TITLE_09": "플레이어블 캐릭터 「효스베 이치베」",
+      "TITLE_10": "可遊玩角色「兵主部一兵衛」",
+      "TITLE_11": "可游玩角色“兵主部一兵卫”",
+      "TITLE_ID": "CUSA25090",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%285%29.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (5).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BROS0CHAICHIGOBW",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/2e1b230d83027e3d26f16d168cba68f5760fef579018d66da83b3cafb07e437a.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BROS0CHAICHIGOBW",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250101,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Ichigo Kurosaki (Thousand-Year Blood War Arc)",
+      "TITLE_00": "プレイアブルキャラクター「黒崎 一護[千年血戦篇]」",
+      "TITLE_09": "플레이어블 캐릭터 「쿠로사키 이치고[천년혈전 편]」",
+      "TITLE_10": "可遊玩角色「黑崎一護[千年血戰篇]」",
+      "TITLE_11": "可游玩角色“黑崎一护[千年血战篇]”",
+      "TITLE_ID": "CUSA25090",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%286%29.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (6).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BROS0CHARETSU000",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/a97cbba47252eff0efcf8cf8ce481a20abefb4547431317b930e0d71d656cc8d.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BROS0CHARETSU000",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250101,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Retsu Unohana",
+      "TITLE_00": "プレイアブルキャラクター「卯ノ花烈」",
+      "TITLE_09": "플레이어블 캐릭터 「우노하나 레츠」",
+      "TITLE_10": "可遊玩角色「卯之花烈」",
+      "TITLE_11": "可游玩角色“卯之花烈”",
+      "TITLE_ID": "CUSA25090",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%287%29.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (7).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BROS0CHAYHWACH00",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/7a95914d24249d5bf8b71cfe83cc5e939801cb593a6fb0bf9ab5a39e8457554e.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BROS0CHAYHWACH00",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250101,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Yhwach",
+      "TITLE_00": "プレイアブルキャラクター「ユーハバッハ」",
+      "TITLE_09": "플레이어블 캐릭터 「유하바하」",
+      "TITLE_10": "可遊玩角色「優哈巴哈」",
+      "TITLE_11": "可游玩角色“友哈巴赫”",
+      "TITLE_ID": "CUSA25090",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%288%29.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (8).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BROS0ITMSCSET001",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/0060e349af9ab48eae336259350c4703c2606def7aff6fa2add14037c8e86593.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BROS0ITMSCSET001",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250101,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Two-Type Soul Crystal Set 1",
+      "TITLE_00": "魄晶石（キャラクター強化用アイテム）2種セット：1",
+      "TITLE_09": "백정석(캐릭터 강화용 아이템) 2종 세트: 1",
+      "TITLE_10": "2種魄晶石套組（強化角色用途道具）：1",
+      "TITLE_11": "2种魄晶石套组（强化角色用途道具）：1",
+      "TITLE_ID": "CUSA25090",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D%2FBLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5BDLC%5D%20%289%29.pkg": {
+    "archive": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
+    "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v]/BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [DLC] (9).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "JP0700-CUSA25090_00-BROS0ITMSCSET002",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/429c4465551a13e2f81b3beff53a65fc9c036b5ae191afa201ef51b2eafcebf1.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "JP0700-CUSA25090_00-BROS0ITMSCSET002",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20250101,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Two-Type Soul Crystal Set 2",
+      "TITLE_00": "魄晶石（キャラクター強化用アイテム）2種セット：2",
+      "TITLE_09": "백정석(캐릭터 강화용 아이템) 2종 세트: 2",
+      "TITLE_10": "2種魄晶石套組（強化角色用途道具）：2",
+      "TITLE_11": "2种魄晶石套组（强化角色用途道具）：2",
+      "TITLE_ID": "CUSA25090",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA25090"
+  },
+  "https://archive.org/download/ps4-games-part1/Cuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05v%5D.zip": {
+    "filename": "Cuphead Delicious Last Course [CUSA20499] [01.05v].zip",
+    "item": "ps4-games-part1",
+    "md5": "c856a323a7ff0ed8b3fe486bc4ae5796",
+    "members": {
+      "https://archive.org/download/ps4-games-part1/Cuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05v%5D.zip/Cuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05%5D%2FCuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05%5D%20%5BGAME%5D.pkg": {
+        "name": "Cuphead Delicious Last Course [CUSA20499] [01.05]/Cuphead Delicious Last Course [CUSA20499] [01.05] [GAME].pkg",
+        "size": 5418582016
+      },
+      "https://archive.org/download/ps4-games-part1/Cuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05v%5D.zip/Cuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05%5D%2FCuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05%5D%20%5BUPDATE%5D.pkg": {
+        "name": "Cuphead Delicious Last Course [CUSA20499] [01.05]/Cuphead Delicious Last Course [CUSA20499] [01.05] [UPDATE].pkg",
+        "size": 7667712
+      }
+    },
+    "mtime": "1790786995",
+    "result": "archive",
+    "sha1": "5459612a71aa11863a752c3410c2ca7b395baece",
+    "size": "5425687561"
+  },
+  "https://archive.org/download/ps4-games-part1/Cuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05v%5D.zip/Cuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05%5D%2FCuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05%5D%20%5BGAME%5D.pkg": {
+    "archive": "Cuphead Delicious Last Course [CUSA20499] [01.05v].zip",
+    "filename": "Cuphead Delicious Last Course [CUSA20499] [01.05v].zip/Cuphead Delicious Last Course [CUSA20499] [01.05]/Cuphead Delicious Last Course [CUSA20499] [01.05] [GAME].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP8062-CUSA20499_00-CUPHEAD000000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 5418582016
+    },
+    "images": {
+      "cover": "images/5ad5325aee8854c709bf3dcd3465a3b1d6e54ce0132ab7f94862d4a22fcab54d.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "game",
+    "min_fw": "7.00",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388640,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "UP8062-CUSA20499_00-CUPHEAD000000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 4,
+      "PUBTOOLINFO": "c_date=20240711,sdk_ver=07008000,st_type=digital50,img0_l0_size=5168,img0_l1_size=0,img0_sc_ksize=6144,img0_pc_ksize=4160",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 117473280,
+      "TITLE": "Cuphead",
+      "TITLE_ID": "CUSA20499",
+      "VERSION": "01.05"
+    },
+    "result": "ok",
+    "sdk_firmware": "7.00",
+    "size": 5418582016,
+    "status": "cataloged",
+    "system_firmware": "7.00",
+    "title_id": "CUSA20499"
+  },
+  "https://archive.org/download/ps4-games-part1/Cuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05v%5D.zip/Cuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05%5D%2FCuphead%20Delicious%20Last%20Course%20%5BCUSA20499%5D%20%5B01.05%5D%20%5BUPDATE%5D.pkg": {
+    "archive": "Cuphead Delicious Last Course [CUSA20499] [01.05v].zip",
+    "filename": "Cuphead Delicious Last Course [CUSA20499] [01.05v].zip/Cuphead Delicious Last Course [CUSA20499] [01.05]/Cuphead Delicious Last Course [CUSA20499] [01.05] [UPDATE].pkg",
+    "header": {
+      "content_flags": 1647312896,
+      "content_id": "UP8062-CUSA20499_00-CUPHEAD000000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 7667712
+    },
+    "images": {
+      "cover": "images/5ad5325aee8854c709bf3dcd3465a3b1d6e54ce0132ab7f94862d4a22fcab54d.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "updates",
+    "min_fw": "7.00",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.05",
+      "ATTRIBUTE": 8388640,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gp",
+      "CONTENT_ID": "UP8062-CUSA20499_00-CUPHEAD000000000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 4,
+      "PUBTOOLINFO": "c_date=20240711,st_type=digital25,img0_l0_size=8,img0_l1_size=0,img0_sc_ksize=3584,img0_pc_ksize=576",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 117473280,
+      "TITLE": "Cuphead",
+      "TITLE_ID": "CUSA20499",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 7667712,
+    "status": "cataloged",
+    "system_firmware": "7.00",
+    "title_id": "CUSA20499"
+  },
+  "https://archive.org/download/ps4-games-part1/Dark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.03v%5D.zip": {
+    "filename": "Dark Souls Remastered [CUSA08692] [01.03v].zip",
+    "item": "ps4-games-part1",
+    "md5": "0ad4ad14f843bf220935854442c7cb5a",
+    "members": {
+      "https://archive.org/download/ps4-games-part1/Dark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.03v%5D.zip/Dark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.03v%5D%2FDark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.00v%5D%20%5BGAME%5D.pkg": {
+        "name": "Dark Souls Remastered [CUSA08692] [01.03v]/Dark Souls Remastered [CUSA08692] [01.00v] [GAME].pkg",
+        "size": 7274168320
+      },
+      "https://archive.org/download/ps4-games-part1/Dark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.03v%5D.zip/Dark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.03v%5D%2FDark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.03v%5D%20%5BUPDATE%5D.pkg": {
+        "name": "Dark Souls Remastered [CUSA08692] [01.03v]/Dark Souls Remastered [CUSA08692] [01.03v] [UPDATE].pkg",
+        "size": 184156160
+      }
+    },
+    "mtime": "1790791588",
+    "result": "archive",
+    "sha1": "4f165c93260bee15f5970e64077fd52e103d1976",
+    "size": "7457429334"
+  },
+  "https://archive.org/download/ps4-games-part1/Dark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.03v%5D.zip/Dark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.03v%5D%2FDark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.00v%5D%20%5BGAME%5D.pkg": {
+    "archive": "Dark Souls Remastered [CUSA08692] [01.03v].zip",
+    "filename": "Dark Souls Remastered [CUSA08692] [01.03v].zip/Dark Souls Remastered [CUSA08692] [01.03v]/Dark Souls Remastered [CUSA08692] [01.00v] [GAME].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0700-CUSA08692_00-DARKSOULSHD00000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 7274168320
+    },
+    "images": {
+      "cover": "images/7bae6c3ec835e7ddcdacd48389bd6aab0efe39b97a29b3c46dcaa10821939b19.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "game",
+    "min_fw": "5.00",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454146,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "UP0700-CUSA08692_00-DARKSOULSHD00000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20220530,sdk_ver=05008000,st_type=digital50,img0_l0_size=6938,img0_l1_size=0,img0_sc_ksize=12288,img0_pc_ksize=5440",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 83918848,
+      "TITLE": "DARK SOULS™: REMASTERED",
+      "TITLE_01": "DARK SOULS™: REMASTERED",
+      "TITLE_02": "DARK SOULS™: REMASTERED",
+      "TITLE_03": "DARK SOULS™: REMASTERED",
+      "TITLE_20": "DARK SOULS™: REMASTERED",
+      "TITLE_22": "DARK SOULS™: REMASTERED",
+      "TITLE_ID": "CUSA08692",
+      "USER_DEFINED_PARAM_1": 1,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "5.00",
+    "size": 7274168320,
+    "status": "cataloged",
+    "system_firmware": "5.00",
+    "title_id": "CUSA08692"
+  },
+  "https://archive.org/download/ps4-games-part1/Dark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.03v%5D.zip/Dark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.03v%5D%2FDark%20Souls%20Remastered%20%5BCUSA08692%5D%20%5B01.03v%5D%20%5BUPDATE%5D.pkg": {
+    "archive": "Dark Souls Remastered [CUSA08692] [01.03v].zip",
+    "filename": "Dark Souls Remastered [CUSA08692] [01.03v].zip/Dark Souls Remastered [CUSA08692] [01.03v]/Dark Souls Remastered [CUSA08692] [01.03v] [UPDATE].pkg",
+    "header": {
+      "content_flags": 1647312896,
+      "content_id": "UP0700-CUSA08692_00-DARKSOULSHD00000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 184156160
+    },
+    "images": {
+      "cover": "images/7bae6c3ec835e7ddcdacd48389bd6aab0efe39b97a29b3c46dcaa10821939b19.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "updates",
+    "min_fw": "5.00",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.03",
+      "ATTRIBUTE": 8454146,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gp",
+      "CONTENT_ID": "UP0700-CUSA08692_00-DARKSOULSHD00000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20220530,sdk_ver=05008000,st_type=digital25,img0_l0_size=176,img0_l1_size=0,img0_sc_ksize=11776,img0_pc_ksize=704",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 83918848,
+      "TITLE": "DARK SOULS™: REMASTERED",
+      "TITLE_01": "DARK SOULS™: REMASTERED",
+      "TITLE_02": "DARK SOULS™: REMASTERED",
+      "TITLE_03": "DARK SOULS™: REMASTERED",
+      "TITLE_20": "DARK SOULS™: REMASTERED",
+      "TITLE_22": "DARK SOULS™: REMASTERED",
+      "TITLE_ID": "CUSA08692",
+      "USER_DEFINED_PARAM_1": 1,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "5.00",
+    "size": 184156160,
+    "status": "cataloged",
+    "system_firmware": "5.00",
+    "title_id": "CUSA08692"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip": {
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "item": "ps4-games-part1",
+    "md5": "46a4f9648e94de1f7b4932b724d6b7de",
+    "members": {
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.00%5D%20%5BGAME%5D.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.00] [GAME].pkg",
+        "size": 23488888832
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81%5D%20%5BUPDATE%5D.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81] [UPDATE].pkg",
+        "size": 25114574848
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%281%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (1).pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%2810%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (10).pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%2811%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (11).pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%2812%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (12).pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%2813%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (13).pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%282%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (2).pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%283%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (3).pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%284%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (4).pkg",
+        "size": 1048576
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%285%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (5).pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%286%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (6).pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%287%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (7).pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%288%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (8).pkg",
+        "size": 1572864
+      },
+      "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%289%29.pkg": {
+        "name": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (9).pkg",
+        "size": 1572864
+      }
+    },
+    "mtime": "1790825865",
+    "result": "archive",
+    "sha1": "73d4b5f0a9d46f7377fee5bd234df00fa5dbc56a",
+    "size": "48570412373"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.00%5D%20%5BGAME%5D.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.00] [GAME].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMI00000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 23488888832
+    },
+    "images": {
+      "cover": "images/9ab2419a3fd672df653656caea073a15f144a035cb23d90124b7a8965da4a1f6.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "game",
+    "min_fw": "8.00",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8388640,
+      "ATTRIBUTE2": 8389632,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMI00000000",
+      "DEV_FLAG": 4,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 5,
+      "PUBTOOLINFO": "c_date=20200825,c_time=110000,sdk_ver=08008000,st_type=digital50,img0_l0_size=22401,img0_l1_size=0,img0_sc_ksize=59392,img0_pc_ksize=38784",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 54001664,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 134250496,
+      "TITLE": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+      "TITLE_00": "鬼滅の刃 ヒノカミ血風譚",
+      "TITLE_01": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+      "TITLE_02": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+      "TITLE_03": "Guardianes de la Noche: Kimetsu No Yaiba - Las Crónicas de Hinokami",
+      "TITLE_04": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+      "TITLE_05": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+      "TITLE_ID": "CUSA27305",
+      "USER_DEFINED_PARAM_1": 2,
+      "USER_DEFINED_PARAM_2": 0,
+      "USER_DEFINED_PARAM_3": 0,
+      "USER_DEFINED_PARAM_4": 0,
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "8.00",
+    "size": 23488888832,
+    "status": "cataloged",
+    "system_firmware": "8.00",
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81%5D%20%5BUPDATE%5D.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81] [UPDATE].pkg",
+    "header": {
+      "content_flags": 1647312896,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMI00000000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 25114574848
+    },
+    "item": "ps4-games-part1",
+    "kind": "updates",
+    "min_fw": null,
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 25114574848,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%281%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (1).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00001",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/15a413a8eb7b49a81ef1f0f2c4331338ddaf3a3d4efaffe18c853f191a412a1a.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00001",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230102,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Character Unlock Key (Academy Nezuko Kamado, Academy Zenitsu Agatsuma, Academy Inosuke Hashibira)",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%2810%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (10).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00010",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/d36fc7b2c743732f46ac81c278125fef55f5725b2ef7120d1d7eb4b30ef40763.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00010",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230103,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Daki Character Pack",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%2811%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (11).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00011",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/39cab162a425fd081f0c1ae05b2e8a6d1973697ef6a1ab486830ac94a9b1d71b.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00011",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230103,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Gyutaro Character Pack",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%282%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (2).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00002",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/15a413a8eb7b49a81ef1f0f2c4331338ddaf3a3d4efaffe18c853f191a412a1a.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00002",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230102,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Character Unlock Key (Academy Giyu,Academy Shinobu)",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%283%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (3).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00003",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/15a413a8eb7b49a81ef1f0f2c4331338ddaf3a3d4efaffe18c853f191a412a1a.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00003",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230102,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "In-game \"Butterfly Mansion Patient Wear\" Costumes (Tanjiro Kamado, Zenitsu Agatsuma, Inosuke Hashibira)",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%284%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (4).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00004",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/18163f2abfa54e02524f4031a503f725e8f1b643d95290367ad35591c7fca798.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00004",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230102,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Kimetsu Points (8,000 Points)",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%285%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (5).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00005",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/39ffe61df0caa2c68b98252a7be60e2d583086d024a8c908af8f7adc4893324a.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00005",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230103,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Tengen Uzui Character Pack",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%286%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (6).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00006",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/3c9774df71f39ab499c8b64d201a5fbf2cf8db52fff53501acd0eff1481fa4f0.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00006",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230103,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Nezuko Kamado (Advanced Demon Form) Character Pack",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%287%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (7).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00007",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/7dc5baa1fb376c82222da2f5340237ae420a3800d83a21a2a281927ab2edd23f.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00007",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230103,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Tanjiro Kamado (Entertainment District) Character Pack",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%288%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (8).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00008",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/7dc5baa1fb376c82222da2f5340237ae420a3800d83a21a2a281927ab2edd23f.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00008",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230103,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Zenitsu Agatsuma (Entertainment District) Character Pack",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D.zip/Demon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5B01.81v%5D%2FDemon%20Slayer%20Kimetsu%20no%20Yaiba%20The%20Hinokami%20Chronicles%20%5BCUSA27305%5D%20%5BDLC%5D%20%289%29.pkg": {
+    "archive": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip",
+    "filename": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v].zip/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [01.81v]/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles [CUSA27305] [DLC] (9).pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0177-CUSA27305_00-HINOKAMIDLC00009",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1572864
+    },
+    "images": {
+      "cover": "images/7dc5baa1fb376c82222da2f5340237ae420a3800d83a21a2a281927ab2edd23f.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "dlc",
+    "min_fw": null,
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP0177-CUSA27305_00-HINOKAMIDLC00009",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20230103,img0_l0_size=2,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=512",
+      "PUBTOOLVER": 59179008,
+      "TITLE": "Inosuke Hashibira (Entertainment District) Character Pack",
+      "TITLE_ID": "CUSA27305",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 1572864,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA27305"
+  },
+  "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip": {
+    "filename": "Far Cry 6 [CUSA15717] [01.09v].zip",
+    "item": "ps4-games-part1",
+    "md5": "8b442139d831c9ebc9560e1b078912af",
+    "members": {
+      "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5B01.00v%5D%20%5BGAME%5D.pkg": {
+        "name": "Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [01.00v] [GAME].pkg",
+        "size": 35577462784
+      },
+      "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%20%5BUPDATE%5D.pkg": {
+        "name": "Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [01.09v] [UPDATE].pkg",
+        "size": 59957182464
+      },
+      "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%281%29.pkg": {
+        "name": "Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (1).pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%282%29.pkg": {
+        "name": "Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (2).pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%283%29.pkg": {
+        "name": "Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (3).pkg",
+        "size": 1638400
+      },
+      "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%284%29.pkg": {
+        "name": "Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (4).pkg",
+        "size": 1638400
+      },
+      "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%285%29.pkg": {
+        "name": "Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (5).pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%286%29.pkg": {
+        "name": "Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (6).pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%287%29.pkg": {
+        "name": "Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (7).pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%288%29.pkg": {
+        "name": "Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (8).pkg",
+        "size": 1114112
+      },
+      "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%289%29.pkg": {
+        "name": "Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (9).pkg",
+        "size": 1114112
+      }
+    },
+    "mtime": "1791145682",
+    "result": "archive",
+    "sha1": "b8f959fb1997d158db4997ec3610a94ee99668da",
+    "size": "95542978688"
+  },
+  "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5B01.00v%5D%20%5BGAME%5D.pkg": {
+    "archive": "Far Cry 6 [CUSA15717] [01.09v].zip",
+    "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [01.00v] [GAME].pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0001-CUSA15717_00-FARCRY6GAME00000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 35577462784
+    },
+    "images": {
+      "cover": "images/0bf603eb2bce89664aff3706737b1b5f043493e529680786596bd2d7a910edd1.jpg"
+    },
+    "item": "ps4-games-part1",
+    "kind": "game",
+    "min_fw": "8.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 545259552,
+      "ATTRIBUTE2": 8389632,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "UP0001-CUSA15717_00-FARCRY6GAME00000",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "INSTALL_DIR_SAVEDATA": "CUSA15717",
+      "PARENTAL_LEVEL": 9,
+      "PUBTOOLINFO": "c_date=20210807,sdk_ver=08508000,st_type=digital50,asa=030200000000000000ff9d6e862759,asa1=00000200,asa8=78e14f8979110195c09de921b0,asa9=2cf411d2a4c04c0184640a4556,img0_l0_size=33930,img0_l1_size=0,img0_sc_ksize=12288,img0_pc_ksize=24256",
+      "PUBTOOLMINVER": 43581440,
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 139493376,
+      "TITLE": "Far Cry® 6",
+      "TITLE_ID": "CUSA15717",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "8.50",
+    "size": 35577462784,
+    "status": "cataloged",
+    "system_firmware": "8.50",
+    "title_id": "CUSA15717"
+  },
+  "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%20%5BUPDATE%5D.pkg": {
+    "archive": "Far Cry 6 [CUSA15717] [01.09v].zip",
+    "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [01.09v] [UPDATE].pkg",
+    "header": {
+      "content_flags": 1647312896,
+      "content_id": "UP0001-CUSA15717_00-FARCRY6GAME00000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 59957182464
+    },
+    "item": "ps4-games-part1",
+    "kind": "updates",
+    "min_fw": null,
+    "result": "ok",
+    "sdk_firmware": null,
+    "size": 59957182464,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA15717"
+  },
+  "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%281%29.pkg": {
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 1,
+    "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (1).pkg",
+    "item": "ps4-games-part1",
+    "result": "failed",
+    "size": 1114112
+  },
+  "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%282%29.pkg": {
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 1,
+    "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (2).pkg",
+    "item": "ps4-games-part1",
+    "result": "failed",
+    "size": 1114112
+  },
+  "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%283%29.pkg": {
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 1,
+    "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (3).pkg",
+    "item": "ps4-games-part1",
+    "result": "failed",
+    "size": 1638400
+  },
+  "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%284%29.pkg": {
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 1,
+    "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (4).pkg",
+    "item": "ps4-games-part1",
+    "result": "failed",
+    "size": 1638400
+  },
+  "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%285%29.pkg": {
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 1,
+    "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (5).pkg",
+    "item": "ps4-games-part1",
+    "result": "failed",
+    "size": 1114112
+  },
+  "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%286%29.pkg": {
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 1,
+    "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (6).pkg",
+    "item": "ps4-games-part1",
+    "result": "failed",
+    "size": 1114112
+  },
+  "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%287%29.pkg": {
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 1,
+    "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (7).pkg",
+    "item": "ps4-games-part1",
+    "result": "failed",
+    "size": 1114112
+  },
+  "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%288%29.pkg": {
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 1,
+    "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (8).pkg",
+    "item": "ps4-games-part1",
+    "result": "failed",
+    "size": 1114112
+  },
+  "https://archive.org/download/ps4-games-part1/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D.zip/Far%20Cry%206%20%5BCUSA15717%5D%20%5B01.09v%5D%2FFar%20Cry%206%20%5BCUSA15717%5D%20%5BDLC%5D%20%289%29.pkg": {
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 1,
+    "filename": "Far Cry 6 [CUSA15717] [01.09v].zip/Far Cry 6 [CUSA15717] [01.09v]/Far Cry 6 [CUSA15717] [DLC] (9).pkg",
+    "item": "ps4-games-part1",
+    "result": "failed",
+    "size": 1114112
+  },
+  "https://archive.org/download/ps4-godofwar-pshits-ukr-cover-scans/raw-scans_riff.zip": {
+    "filename": "raw-scans_riff.zip",
+    "item": "ps4-godofwar-pshits-ukr-cover-scans",
+    "md5": "645b741ed872780171fec1ed22b74160",
+    "members": {},
+    "mtime": "1753651392",
+    "result": "archive",
+    "sha1": "98d88eb4c8591d6cdc80eea7e45a300ff997a232",
+    "size": "1039850510"
+  },
+  "https://archive.org/download/ps4-homebrew-pkg-collection/Cores_Installer_r3.pkg": {
+    "filename": "Cores_Installer_r3.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP0001-SSNE20000_00-0000000000000001",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 545914880
+    },
+    "images": {
+      "cover": "images/148632c5b1eb0580f82d0753313fd33d1a46b6cb2368914f9ef3f1a3c530f1d2.jpg"
+    },
+    "item": "ps4-homebrew-pkg-collection",
+    "kind": "game",
+    "md5": "6340526d2f577a1d8465b0a099d264eb",
+    "min_fw": "4.00",
+    "mtime": "1783647874",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 18,
+      "ATTRIBUTE2": 2,
+      "CATEGORY": "gde",
+      "CONTENT_ID": "UP0001-SSNE20000_00-0000000000000001",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20180925,st_type=bd25,img0_l0_size=521,img0_l1_size=0,img0_sc_ksize=5632,img0_pc_ksize=960",
+      "PUBTOOLVER": 54001664,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 67108864,
+      "TITLE": "RetroArch Cores Installer",
+      "TITLE_ID": "SSNE20000",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "42fe772f20f037d3616e602e157eb774508ab371",
+    "size": 545914880,
+    "status": "cataloged",
+    "system_firmware": "4.00",
+    "title_id": "SSNE20000"
+  },
+  "https://archive.org/download/ps4-homebrew-pkg-collection/IV0001-PGBA00001_00-PGBA000017010000.pkg": {
+    "filename": "IV0001-PGBA00001_00-PGBA000017010000.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "IV0001-PGBA00001_00-PGBA000017010000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 35979264
+    },
+    "images": {
+      "cover": "images/2e868a4d3e2cd587cd6c4bb866c7eefc2b3fb43a59b86c193a53e133a5db6383.jpg"
+    },
+    "item": "ps4-homebrew-pkg-collection",
+    "kind": "game",
+    "md5": "f1e8c9c4ef1cc06ae66fb877fffb89a7",
+    "min_fw": null,
+    "mtime": "1783647905",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "7.1",
+      "ATTRIBUTE": 0,
+      "CATEGORY": "gde",
+      "CONTENT_ID": "IV0001-PGBA00001_00-PGBA000017010000",
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20251230,img0_l0_size=35,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=832",
+      "PUBTOOLVER": 42532864,
+      "SYSTEM_VER": 1020,
+      "TITLE": "pGBA - Portable GameBoy Advance",
+      "TITLE_ID": "PGBA00001",
+      "VERSION": "7.1"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "88e24feb8b0659eb7039d2b10579e08629bb7260",
+    "size": 35979264,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "PGBA00001"
   },
   "https://archive.org/download/ps4-jailbreak-backups-us-eu-cusa/AMONG%20THE%20SLEEP%20US-CUSA05251%20.pkg": {
     "backport_evidence": [
