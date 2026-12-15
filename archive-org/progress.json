@@ -3,7 +3,6 @@
     "after": "ps4-fpkg-collection-9.00-part004",
     "retry": [
       "ps4-fpkg-collection-9.00-part02",
-      "ps4-fpkg-collection-9.00-part0003",
       "ps4-fpkg-collection-9.00-part004",
       "libretro-thumbnails_archive",
       "minecraft-stuff_202603",
