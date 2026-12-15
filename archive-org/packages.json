@@ -84193,6 +84193,46 @@
     "system_firmware": "5.50",
     "title_id": "CUSA13903"
   },
+  "https://archive.org/download/The_Wolf_Among_Us_Germany/Disc.rar": {
+    "filename": "Disc.rar",
+    "item": "The_Wolf_Among_Us_Germany",
+    "md5": "ddf1099d4009590feb3bb900c7523714",
+    "members": {},
+    "mtime": "1745119389",
+    "result": "archive",
+    "sha1": "7f13bc8afe0814375c52cd5da8cf713001342a71",
+    "size": "5081931185"
+  },
+  "https://archive.org/download/Thief_2014_Europe/Disc%201.rar": {
+    "filename": "Disc 1.rar",
+    "item": "Thief_2014_Europe",
+    "md5": "88043c3b932a7c43a5ebb773227a3ecc",
+    "members": {},
+    "mtime": "1635702608",
+    "result": "archive",
+    "sha1": "efd6ba64d9efa4e433790030ed5bdccff0bfc048",
+    "size": "8317829658"
+  },
+  "https://archive.org/download/Thief_2014_Europe/Disc%202.rar": {
+    "filename": "Disc 2.rar",
+    "item": "Thief_2014_Europe",
+    "md5": "43104c2dfb53238aa9299a4b25f8643b",
+    "members": {},
+    "mtime": "1635691027",
+    "result": "archive",
+    "sha1": "c70136f578a52e914883f86b67db6bde7b938ce8",
+    "size": "8285291038"
+  },
+  "https://archive.org/download/Thief_2014_Europe/Disc%203.rar": {
+    "filename": "Disc 3.rar",
+    "item": "Thief_2014_Europe",
+    "md5": "a7cb4a532fe20a62797812a6a322b793",
+    "members": {},
+    "mtime": "1635709669",
+    "result": "archive",
+    "sha1": "30f9f174b0135eb4c80822e9016a2eef3330d3a0",
+    "size": "7136641564"
+  },
   "https://archive.org/download/ace-combat-5-the-unsung-war-ps4-cusa13351/Ace.Combat.5.The.Unsung.War.PS4-CUSA13351.pkg": {
     "filename": "Ace.Combat.5.The.Unsung.War.PS4-CUSA13351.pkg",
     "header": {
@@ -745519,6 +745559,26 @@
     "system_firmware": "4.00",
     "title_id": "SLES53527"
   },
+  "https://archive.org/download/the-witcher-3-wild-hunt-soundtrack/The%20Witcher%203%20-%20Wild%20Hunt%20Soundtrack.zip": {
+    "filename": "The Witcher 3 - Wild Hunt Soundtrack.zip",
+    "item": "the-witcher-3-wild-hunt-soundtrack",
+    "md5": "bf671f7bf5663e7dbcce35ff862b089a",
+    "members": {},
+    "mtime": "1640336004",
+    "result": "archive",
+    "sha1": "0417a49a122b8c61b323649d3760c2fdef5e0966",
+    "size": "468510452"
+  },
+  "https://archive.org/download/the-wonderful-101-prima-strategy-guide_202603/The%20Wonderful%20101%20Prima%20Strategy%20Guide_jp2.zip": {
+    "filename": "The Wonderful 101 Prima Strategy Guide_jp2.zip",
+    "item": "the-wonderful-101-prima-strategy-guide_202603",
+    "md5": "7e2a1007330eb2c2dbe8baccc8907812",
+    "members": {},
+    "mtime": "1774301892",
+    "result": "archive",
+    "sha1": "dff82e529a487d4743aec03747c3acb6cd76f462",
+    "size": "117620260"
+  },
   "https://archive.org/download/the.-king.of.-fighters.-collection.-the.-orochi.-saga.-ps-4-unli-mi-ted/The.King.of.Fighters.Collection.The.Orochi.Saga.PS4-UNLiMiTED.pkg": {
     "filename": "The.King.of.Fighters.Collection.The.Orochi.Saga.PS4-UNLiMiTED.pkg",
     "header": {
@@ -745676,6 +745736,2397 @@
     "status": "cataloged",
     "system_firmware": "2.50",
     "title_id": "CUSA00161"
+  },
+  "https://archive.org/download/thecrewps4/CUSA00161_00-THECREWSCEE00001-A0100-V0100.pkg": {
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "CUSA00161_00-THECREWSCEE00001-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP0001-CUSA00161_00-THECREWSCEE00001",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 14620033024
+    },
+    "images": {
+      "cover": "images/2cbb371640164b77457e6d56c659d6593715a2453836aee2ffc102673aafa3f4.jpg"
+    },
+    "item": "thecrewps4",
+    "kind": "game",
+    "md5": "218feddeb6a1fe7667e98c691290dc1b",
+    "min_fw": "2.50",
+    "mtime": "1792621310",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 2,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "EP0001-CUSA00161_00-THECREWSCEE00001",
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 5,
+      "PUBTOOLINFO": "c_date=20220425,sdk_ver=01750000,st_type=digital50,snd0_loud=-23.48,img0_l0_size=13943,img0_l1_size=0,img0_sc_ksize=57344,img0_pc_ksize=11648",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 38797312,
+      "TITLE": "The Crew™",
+      "TITLE_ID": "CUSA00161",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "1.75",
+    "sha1": "cfa8a5ef61643db93d5c5f9e0919d9cf2f50ec7e",
+    "size": 14620033024,
+    "status": "cataloged",
+    "system_firmware": "2.50",
+    "title_id": "CUSA00161"
+  },
+  "https://archive.org/download/thecrewps4/CUSA00161_00-THECREWSCEE00001-A0121-V0100.pkg": {
+    "backport_evidence": [
+      "sdk_below_system_ver"
+    ],
+    "filename": "CUSA00161_00-THECREWSCEE00001-A0121-V0100.pkg",
+    "header": {
+      "content_flags": 1645215744,
+      "content_id": "EP0001-CUSA00161_00-THECREWSCEE00001",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 7410745344
+    },
+    "images": {
+      "cover": "images/2cbb371640164b77457e6d56c659d6593715a2453836aee2ffc102673aafa3f4.jpg"
+    },
+    "item": "thecrewps4",
+    "kind": "updates",
+    "md5": "fd25fb47713e827d0375fe25650b1ea3",
+    "min_fw": "2.50",
+    "mtime": "1792628523",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.21",
+      "ATTRIBUTE": 2,
+      "CATEGORY": "gp",
+      "CONTENT_ID": "EP0001-CUSA00161_00-THECREWSCEE00001",
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 5,
+      "PUBTOOLINFO": "c_date=20220425,sdk_ver=01750000,st_type=digital25,snd0_loud=-23.48,img0_l0_size=7068,img0_l1_size=0,img0_sc_ksize=58368,img0_pc_ksize=6656",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "EP0001-CUSA01210_00",
+      "SERVICE_ID_ADDCONT_ADD_2": "EP0001-CUSA06593_00",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 38797312,
+      "TITLE": "The Crew™",
+      "TITLE_ID": "CUSA00161",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "1.75",
+    "sha1": "ce6fda25951e44d49b2712ef1a00a7272e1d4eb3",
+    "size": 7410745344,
+    "status": "cataloged",
+    "system_firmware": "2.50",
+    "title_id": "CUSA00161"
+  },
+  "https://archive.org/download/theme_202406/Theme%20Qz%20-%20Elden%20Ring%20Shadow%20of%20The%20Erdtree.zip": {
+    "filename": "Theme Qz - Elden Ring Shadow of The Erdtree.zip",
+    "item": "theme_202406",
+    "md5": "0b4dcc9fdceac9ca2737bab0d00b1d92",
+    "members": {
+      "https://archive.org/download/theme_202406/Theme%20Qz%20-%20Elden%20Ring%20Shadow%20of%20The%20Erdtree.zip/CT7745-CUST07745_00-ELDENRINGDLCBYQZ-A0100-V0100.pkg": {
+        "name": "CT7745-CUST07745_00-ELDENRINGDLCBYQZ-A0100-V0100.pkg",
+        "size": 86245376
+      }
+    },
+    "mtime": "1719090827",
+    "result": "archive",
+    "sha1": "2f835589703b55d8fc51390cc9876c33ff9a2d20",
+    "size": "91113907"
+  },
+  "https://archive.org/download/theme_202406/Theme%20Qz%20-%20Elden%20Ring%20Shadow%20of%20The%20Erdtree.zip/CT7745-CUST07745_00-ELDENRINGDLCBYQZ-A0100-V0100.pkg": {
+    "archive": "Theme Qz - Elden Ring Shadow of The Erdtree.zip",
+    "filename": "Theme Qz - Elden Ring Shadow of The Erdtree.zip/CT7745-CUST07745_00-ELDENRINGDLCBYQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7745-CUST07745_00-ELDENRINGDLCBYQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 86245376
+    },
+    "images": {
+      "cover": "images/0baa5eaf077ced6359199b3d9c48f147c29c1532f90d7e11f2e8b43897c8e431.jpg"
+    },
+    "item": "theme_202406",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7745-CUST07745_00-ELDENRINGDLCBYQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20240424,sdk_ver=04508000,st_type=digital50,img0_l0_size=83,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "ELDENRINGDLCBYQZ",
+      "TITLE_ID": "CUST07745",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 86245376,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07745"
+  },
+  "https://archive.org/download/theme_202406/Theme%20Qz%20-%20Monster%20Hunter%20Rise.zip": {
+    "filename": "Theme Qz - Monster Hunter Rise.zip",
+    "item": "theme_202406",
+    "md5": "5b84d033fd7a0a868bfecbc9dad738d6",
+    "members": {
+      "https://archive.org/download/theme_202406/Theme%20Qz%20-%20Monster%20Hunter%20Rise.zip/CT7746-CUST07746_00-MONSHUNTERRISEQZ-A0100-V0100.pkg": {
+        "name": "CT7746-CUST07746_00-MONSHUNTERRISEQZ-A0100-V0100.pkg",
+        "size": 87359488
+      }
+    },
+    "mtime": "1719091110",
+    "result": "archive",
+    "sha1": "6ec9482318ba913d9891322addbb30851f78ded2",
+    "size": "91498198"
+  },
+  "https://archive.org/download/theme_202406/Theme%20Qz%20-%20Monster%20Hunter%20Rise.zip/CT7746-CUST07746_00-MONSHUNTERRISEQZ-A0100-V0100.pkg": {
+    "archive": "Theme Qz - Monster Hunter Rise.zip",
+    "filename": "Theme Qz - Monster Hunter Rise.zip/CT7746-CUST07746_00-MONSHUNTERRISEQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7746-CUST07746_00-MONSHUNTERRISEQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 87359488
+    },
+    "images": {
+      "cover": "images/0d91e4155e5d995652df28fb6fee28a93f2844ed9f147e4284d3e2d14a1a0099.jpg"
+    },
+    "item": "theme_202406",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7746-CUST07746_00-MONSHUNTERRISEQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20240618,sdk_ver=04508000,st_type=digital50,img0_l0_size=84,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "MONSHUNTERRISEQZ",
+      "TITLE_ID": "CUST07746",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 87359488,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07746"
+  },
+  "https://archive.org/download/themeps4/AC%20Mirage.zip": {
+    "filename": "AC Mirage.zip",
+    "item": "themeps4",
+    "md5": "877fdafc9f5002ae669790f272d6bc1c",
+    "members": {
+      "https://archive.org/download/themeps4/AC%20Mirage.zip/CT7738-CUST07738_00-ACREEDMIRAGETHQZ-A0100-V0100.pkg": {
+        "name": "CT7738-CUST07738_00-ACREEDMIRAGETHQZ-A0100-V0100.pkg",
+        "size": 88473600
+      }
+    },
+    "mtime": "1700744841",
+    "result": "archive",
+    "sha1": "0a2c7eff6fa2eaec8f1a50cc326dd64c1d3f6615",
+    "size": "93223234"
+  },
+  "https://archive.org/download/themeps4/AC%20Mirage.zip/CT7738-CUST07738_00-ACREEDMIRAGETHQZ-A0100-V0100.pkg": {
+    "archive": "AC Mirage.zip",
+    "filename": "AC Mirage.zip/CT7738-CUST07738_00-ACREEDMIRAGETHQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7738-CUST07738_00-ACREEDMIRAGETHQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 88473600
+    },
+    "images": {
+      "cover": "images/171d3c2af0e6d1eca038fcf1dac3ad7496d668feb50e33aeb1edab4703837fda.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7738-CUST07738_00-ACREEDMIRAGETHQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20231007,sdk_ver=04508000,st_type=digital50,img0_l0_size=85,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "ACREEDMIRAGETHQZ",
+      "TITLE_ID": "CUST07738",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 88473600,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07738"
+  },
+  "https://archive.org/download/themeps4/COD%20MWIII.zip": {
+    "filename": "COD MWIII.zip",
+    "item": "themeps4",
+    "md5": "d7e8a31dcc39514b5121a1604330c85c",
+    "members": {
+      "https://archive.org/download/themeps4/COD%20MWIII.zip/CT7741-CUST07741_00-CALLOFDUTYMW3XQZ-A0100-V0100.pkg": {
+        "name": "CT7741-CUST07741_00-CALLOFDUTYMW3XQZ-A0100-V0100.pkg",
+        "size": 88473600
+      }
+    },
+    "mtime": "1700745107",
+    "result": "archive",
+    "sha1": "bd7d90fca5f25835ae16b64c321a8b6844cad2b2",
+    "size": "92521181"
+  },
+  "https://archive.org/download/themeps4/COD%20MWIII.zip/CT7741-CUST07741_00-CALLOFDUTYMW3XQZ-A0100-V0100.pkg": {
+    "archive": "COD MWIII.zip",
+    "filename": "COD MWIII.zip/CT7741-CUST07741_00-CALLOFDUTYMW3XQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7741-CUST07741_00-CALLOFDUTYMW3XQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 88473600
+    },
+    "images": {
+      "cover": "images/fba524b5ad12feaa09e4d5d93bf55d7893f851961721e5ddde9eb115c7f95689.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7741-CUST07741_00-CALLOFDUTYMW3XQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20231105,sdk_ver=04508000,st_type=digital50,img0_l0_size=85,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "CALLOFDUTYMW3XQZ",
+      "TITLE_ID": "CUST07741",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 88473600,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07741"
+  },
+  "https://archive.org/download/themeps4/Dark%20Souls%20III.zip": {
+    "filename": "Dark Souls III.zip",
+    "item": "themeps4",
+    "md5": "bd0214eb8780884045927b1a9fad6259",
+    "members": {
+      "https://archive.org/download/themeps4/Dark%20Souls%20III.zip/CT7726-CUST07726_00-DARKSOULIIITHEQZ-A0100-V0100.pkg": {
+        "name": "CT7726-CUST07726_00-DARKSOULIIITHEQZ-A0100-V0100.pkg",
+        "size": 76939264
+      }
+    },
+    "mtime": "1700745351",
+    "result": "archive",
+    "sha1": "81480601c3a60a5ee500b48463eac87118d7dc1a",
+    "size": "76971713"
+  },
+  "https://archive.org/download/themeps4/Dark%20Souls%20III.zip/CT7726-CUST07726_00-DARKSOULIIITHEQZ-A0100-V0100.pkg": {
+    "archive": "Dark Souls III.zip",
+    "filename": "Dark Souls III.zip/CT7726-CUST07726_00-DARKSOULIIITHEQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7726-CUST07726_00-DARKSOULIIITHEQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 76939264
+    },
+    "images": {
+      "cover": "images/f3073cfebbd2397960be9a3287261bb8d3b1a8c1880ab385b58acd236af7195e.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7726-CUST07726_00-DARKSOULIIITHEQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20230521,sdk_ver=04508000,st_type=digital50,img0_l0_size=74,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "DARKSOULIIITHEQZ",
+      "TITLE_ID": "CUST07726",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 76939264,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07726"
+  },
+  "https://archive.org/download/themeps4/EldenRing.zip": {
+    "filename": "EldenRing.zip",
+    "item": "themeps4",
+    "md5": "d851abd2dddc4e126269180d376a64c2",
+    "members": {
+      "https://archive.org/download/themeps4/EldenRing.zip/CT7717-CUST07717_00-ELDENRINGTHEMEQZ-A0100-V0100.pkg": {
+        "name": "CT7717-CUST07717_00-ELDENRINGTHEMEQZ-A0100-V0100.pkg",
+        "size": 86638592
+      }
+    },
+    "mtime": "1700745552",
+    "result": "archive",
+    "sha1": "0a7b92b1a0de2777ef4ae1fc95d7cf50d100a2fd",
+    "size": "89294203"
+  },
+  "https://archive.org/download/themeps4/EldenRing.zip/CT7717-CUST07717_00-ELDENRINGTHEMEQZ-A0100-V0100.pkg": {
+    "archive": "EldenRing.zip",
+    "filename": "EldenRing.zip/CT7717-CUST07717_00-ELDENRINGTHEMEQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7717-CUST07717_00-ELDENRINGTHEMEQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 86638592
+    },
+    "images": {
+      "cover": "images/4d824eac47f1bce68ac5a899fe49e25503247e24007f2ef20078ea8b75e1bb33.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7717-CUST07717_00-ELDENRINGTHEMEQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20221224,sdk_ver=04508000,st_type=digital50,img0_l0_size=83,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "ELDENRINGTHEMEQZ",
+      "TITLE_ID": "CUST07717",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 86638592,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07717"
+  },
+  "https://archive.org/download/themeps4/GOW%20Ragnarok.zip": {
+    "filename": "GOW Ragnarok.zip",
+    "item": "themeps4",
+    "md5": "31f309bd0211437ac06cf5a902859e26",
+    "members": {
+      "https://archive.org/download/themeps4/GOW%20Ragnarok.zip/CT7716-CUST07716_00-GOWRAGNAROKKBYQZ-A0100-V0100.pkg": {
+        "name": "CT7716-CUST07716_00-GOWRAGNAROKKBYQZ-A0100-V0100.pkg",
+        "size": 82116608
+      }
+    },
+    "mtime": "1700745735",
+    "result": "archive",
+    "sha1": "3f051b51908dfaffcefc76a1ed3afb39d9231031",
+    "size": "82646751"
+  },
+  "https://archive.org/download/themeps4/GOW%20Ragnarok.zip/CT7716-CUST07716_00-GOWRAGNAROKKBYQZ-A0100-V0100.pkg": {
+    "archive": "GOW Ragnarok.zip",
+    "filename": "GOW Ragnarok.zip/CT7716-CUST07716_00-GOWRAGNAROKKBYQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7716-CUST07716_00-GOWRAGNAROKKBYQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 82116608
+    },
+    "images": {
+      "cover": "images/e84cc44d22188bb8775589160b9543aad87ab76399d7ce626b4095780fb041d2.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7716-CUST07716_00-GOWRAGNAROKKBYQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20221207,sdk_ver=04508000,st_type=digital50,img0_l0_size=79,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "GOWRAGNAROKKBYQZ",
+      "TITLE_ID": "CUST07716",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 82116608,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07716"
+  },
+  "https://archive.org/download/themeps4/HFW.zip": {
+    "filename": "HFW.zip",
+    "item": "themeps4",
+    "md5": "80ab2e7f5687abf867a89497fa234a5c",
+    "members": {
+      "https://archive.org/download/themeps4/HFW.zip/CT7736-CUST07736_00-HORIZONFWESTBYQZ-A0100-V0100.pkg": {
+        "name": "CT7736-CUST07736_00-HORIZONFWESTBYQZ-A0100-V0100.pkg",
+        "size": 93913088
+      }
+    },
+    "mtime": "1700746077",
+    "result": "archive",
+    "sha1": "ef048f9b5daf9c0faa0a507a6dd8c1e1c43730ea",
+    "size": "99330389"
+  },
+  "https://archive.org/download/themeps4/HFW.zip/CT7736-CUST07736_00-HORIZONFWESTBYQZ-A0100-V0100.pkg": {
+    "archive": "HFW.zip",
+    "filename": "HFW.zip/CT7736-CUST07736_00-HORIZONFWESTBYQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7736-CUST07736_00-HORIZONFWESTBYQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 93913088
+    },
+    "images": {
+      "cover": "images/bd244005e1e1d8c79bfdba111e623f6a33e16ba29a6caedc4378ccb606d35642.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7736-CUST07736_00-HORIZONFWESTBYQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20230924,sdk_ver=04508000,st_type=digital50,img0_l0_size=90,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "HORIZONFWESTBYQZ",
+      "TITLE_ID": "CUST07736",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 93913088,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07736"
+  },
+  "https://archive.org/download/themeps4/Hogwarts%20Legacyz.zip": {
+    "filename": "Hogwarts Legacyz.zip",
+    "item": "themeps4",
+    "md5": "27b8a861923eb477702b10d01b5e1eef",
+    "members": {
+      "https://archive.org/download/themeps4/Hogwarts%20Legacyz.zip/CT7725-CUST07725_00-HOGWARTSLEGACYQZ-A0100-V0100.pkg": {
+        "name": "CT7725-CUST07725_00-HOGWARTSLEGACYQZ-A0100-V0100.pkg",
+        "size": 82903040
+      }
+    },
+    "mtime": "1700746334",
+    "result": "archive",
+    "sha1": "f1365f1922d20aa8fb15d56b448419c6f35fc31a",
+    "size": "83011286"
+  },
+  "https://archive.org/download/themeps4/Hogwarts%20Legacyz.zip/CT7725-CUST07725_00-HOGWARTSLEGACYQZ-A0100-V0100.pkg": {
+    "archive": "Hogwarts Legacyz.zip",
+    "filename": "Hogwarts Legacyz.zip/CT7725-CUST07725_00-HOGWARTSLEGACYQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7725-CUST07725_00-HOGWARTSLEGACYQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 82903040
+    },
+    "images": {
+      "cover": "images/168d221a80ac06c3d209e813c91448d903334b81f98255a92d4cc65a88b020bd.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7725-CUST07725_00-HOGWARTSLEGACYQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20230506,sdk_ver=04508000,st_type=digital50,img0_l0_size=80,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "HOGWARTSLEGACYQZ",
+      "TITLE_ID": "CUST07725",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 82903040,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07725"
+  },
+  "https://archive.org/download/themeps4/Lies%20Of%20P%20%28demo%29.zip": {
+    "filename": "Lies Of P (demo).zip",
+    "item": "themeps4",
+    "md5": "b8ff24991264227310b1fd50f015d98d",
+    "members": {
+      "https://archive.org/download/themeps4/Lies%20Of%20P%20%28demo%29.zip/CT7730-CUST07730_00-LIESOFPDEMTHEMQZ-A0100-V0100.pkg": {
+        "name": "CT7730-CUST07730_00-LIESOFPDEMTHEMQZ-A0100-V0100.pkg",
+        "size": 78643200
+      }
+    },
+    "mtime": "1700746600",
+    "result": "archive",
+    "sha1": "dba8ecc892200df531c58b14ba7eea2546b4448a",
+    "size": "81522284"
+  },
+  "https://archive.org/download/themeps4/Lies%20Of%20P%20%28demo%29.zip/CT7730-CUST07730_00-LIESOFPDEMTHEMQZ-A0100-V0100.pkg": {
+    "archive": "Lies Of P (demo).zip",
+    "filename": "Lies Of P (demo).zip/CT7730-CUST07730_00-LIESOFPDEMTHEMQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7730-CUST07730_00-LIESOFPDEMTHEMQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 78643200
+    },
+    "images": {
+      "cover": "images/570a295e12a0a1e9f54e61c1ddcc6e61d7487f2c27a8df778dc1a5acf8b1bfcd.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7730-CUST07730_00-LIESOFPDEMTHEMQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20230617,sdk_ver=04508000,st_type=digital50,img0_l0_size=75,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "LIESOFPDEMTHEMQZ",
+      "TITLE_ID": "CUST07730",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 78643200,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07730"
+  },
+  "https://archive.org/download/themeps4/MK1%20%28demo%29.zip": {
+    "filename": "MK1 (demo).zip",
+    "item": "themeps4",
+    "md5": "83dfa9dcbf581fddc0575e261437d529",
+    "members": {
+      "https://archive.org/download/themeps4/MK1%20%28demo%29.zip/CT7734-CUST07734_00-MORTALKOMBAT1DQZ-A0100-V0100.pkg": {
+        "name": "CT7734-CUST07734_00-MORTALKOMBAT1DQZ-A0100-V0100.pkg",
+        "size": 82378752
+      }
+    },
+    "mtime": "1700746896",
+    "result": "archive",
+    "sha1": "2f230227aea96279497b62496b82c6ef35f8919e",
+    "size": "84743564"
+  },
+  "https://archive.org/download/themeps4/MK1%20%28demo%29.zip/CT7734-CUST07734_00-MORTALKOMBAT1DQZ-A0100-V0100.pkg": {
+    "archive": "MK1 (demo).zip",
+    "filename": "MK1 (demo).zip/CT7734-CUST07734_00-MORTALKOMBAT1DQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7734-CUST07734_00-MORTALKOMBAT1DQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 82378752
+    },
+    "images": {
+      "cover": "images/70bb8abd95e67213399c19958c52db4decdca548cc58a961694a80990d23a28c.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7734-CUST07734_00-MORTALKOMBAT1DQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20230818,sdk_ver=04508000,st_type=digital50,img0_l0_size=79,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "MORTALKOMBAT1DQZ",
+      "TITLE_ID": "CUST07734",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 82378752,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07734"
+  },
+  "https://archive.org/download/themeps4/Ps5.zip": {
+    "filename": "Ps5.zip",
+    "item": "themeps4",
+    "md5": "f3cd946edc6a481d0267af98f192b1bc",
+    "members": {
+      "https://archive.org/download/themeps4/Ps5.zip/CT7729-CUST07729_00-CUSTOMTHEMEPS5QZ-A0100-V0100.pkg": {
+        "name": "CT7729-CUST07729_00-CUSTOMTHEMEPS5QZ-A0100-V0100.pkg",
+        "size": 73662464
+      }
+    },
+    "mtime": "1700747323",
+    "result": "archive",
+    "sha1": "f8a82d8eaa468e13f306e107d76eca9365e685e3",
+    "size": "76467376"
+  },
+  "https://archive.org/download/themeps4/Ps5.zip/CT7729-CUST07729_00-CUSTOMTHEMEPS5QZ-A0100-V0100.pkg": {
+    "archive": "Ps5.zip",
+    "filename": "Ps5.zip/CT7729-CUST07729_00-CUSTOMTHEMEPS5QZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7729-CUST07729_00-CUSTOMTHEMEPS5QZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 73662464
+    },
+    "images": {
+      "cover": "images/b67b88e88781cbab109f4ed15bb8908a81d9354e9b87db1cbfe9213b753f70df.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7729-CUST07729_00-CUSTOMTHEMEPS5QZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20230528,sdk_ver=04508000,st_type=digital50,img0_l0_size=71,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "CUSTOMTHEMEPS5QZ",
+      "TITLE_ID": "CUST07729",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 73662464,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07729"
+  },
+  "https://archive.org/download/themeps4/RE4%20end%20Game.zip": {
+    "filename": "RE4 end Game.zip",
+    "item": "themeps4",
+    "md5": "8c1de87e519f02cd913c6961539d73ed",
+    "members": {
+      "https://archive.org/download/themeps4/RE4%20end%20Game.zip/CT7735-CUST07735_00-RE4REMAKETHEMEQZ-A0100-V0100.pkg": {
+        "name": "CT7735-CUST07735_00-RE4REMAKETHEMEQZ-A0100-V0100.pkg",
+        "size": 83230720
+      }
+    },
+    "mtime": "1700747600",
+    "result": "archive",
+    "sha1": "46c6bc8543b8098ab6dbfd14aee6254be2185a48",
+    "size": "86076716"
+  },
+  "https://archive.org/download/themeps4/RE4%20end%20Game.zip/CT7735-CUST07735_00-RE4REMAKETHEMEQZ-A0100-V0100.pkg": {
+    "archive": "RE4 end Game.zip",
+    "filename": "RE4 end Game.zip/CT7735-CUST07735_00-RE4REMAKETHEMEQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7735-CUST07735_00-RE4REMAKETHEMEQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 83230720
+    },
+    "images": {
+      "cover": "images/10fef8dea298d14ea84e2e2688730cf63270b889e2af5bf23b4fe72f1844438b.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7735-CUST07735_00-RE4REMAKETHEMEQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20230908,sdk_ver=04508000,st_type=digital50,img0_l0_size=80,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "RE4REMAKETHEMEQZ",
+      "TITLE_ID": "CUST07735",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 83230720,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07735"
+  },
+  "https://archive.org/download/themeps4/SMB.zip": {
+    "filename": "SMB.zip",
+    "item": "themeps4",
+    "md5": "81fd17d7c76a7a92ee6d4b3202674b67",
+    "members": {
+      "https://archive.org/download/themeps4/SMB.zip/CT2227-CUST07727_00-SUPERMARIOBROSQZ-A0100-V0100.pkg": {
+        "name": "CT2227-CUST07727_00-SUPERMARIOBROSQZ-A0100-V0100.pkg",
+        "size": 86310912
+      }
+    },
+    "mtime": "1700747841",
+    "result": "archive",
+    "sha1": "1cb395deba682f2bed1acb33023fb3841008bde3",
+    "size": "86704353"
+  },
+  "https://archive.org/download/themeps4/SMB.zip/CT2227-CUST07727_00-SUPERMARIOBROSQZ-A0100-V0100.pkg": {
+    "archive": "SMB.zip",
+    "filename": "SMB.zip/CT2227-CUST07727_00-SUPERMARIOBROSQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT2227-CUST07727_00-SUPERMARIOBROSQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 86310912
+    },
+    "images": {
+      "cover": "images/7bd379003d476498e1b628e2d7fa0829bbd7540aa5cd761ce85654481c65a983.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT2227-CUST07727_00-SUPERMARIOBROSQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20230522,sdk_ver=04508000,st_type=digital50,img0_l0_size=83,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "SUPERMARIOBROSQZ",
+      "TITLE_ID": "CUST07727",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 86310912,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07727"
+  },
+  "https://archive.org/download/themeps4/Street%20Fighter%206.zip": {
+    "filename": "Street Fighter 6.zip",
+    "item": "themeps4",
+    "md5": "7d908fc635c1342b535112b2ba965034",
+    "members": {
+      "https://archive.org/download/themeps4/Street%20Fighter%206.zip/CT7723-CUST07723_00-STREETFIGHTER6QZ-A0100-V0100.pkg": {
+        "name": "CT7723-CUST07723_00-STREETFIGHTER6QZ-A0100-V0100.pkg",
+        "size": 82509824
+      }
+    },
+    "mtime": "1700748299",
+    "result": "archive",
+    "sha1": "fb95fca23b7c8c5da8294c02d2debc2c3e63bde1",
+    "size": "83484253"
+  },
+  "https://archive.org/download/themeps4/Street%20Fighter%206.zip/CT7723-CUST07723_00-STREETFIGHTER6QZ-A0100-V0100.pkg": {
+    "archive": "Street Fighter 6.zip",
+    "filename": "Street Fighter 6.zip/CT7723-CUST07723_00-STREETFIGHTER6QZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7723-CUST07723_00-STREETFIGHTER6QZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 82509824
+    },
+    "images": {
+      "cover": "images/2cf9cd590856d8a979aa978d381b9b1fbd479b7cc7013bb2e51d0b8f67f79b45.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7723-CUST07723_00-STREETFIGHTER6QZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20230423,sdk_ver=04508000,st_type=digital50,img0_l0_size=79,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "STREETFIGHTER6QZ",
+      "TITLE_ID": "CUST07723",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 82509824,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07723"
+  },
+  "https://archive.org/download/themeps4/Tekken%208%20%28demo%29.zip": {
+    "filename": "Tekken 8 (demo).zip",
+    "item": "themeps4",
+    "md5": "68f41e906cbec483e12cdc42431897a3",
+    "members": {
+      "https://archive.org/download/themeps4/Tekken%208%20%28demo%29.zip/CT7740-CUST07740_00-TEKKEN8BETATHEQZ-A0100-V0100.pkg": {
+        "name": "CT7740-CUST07740_00-TEKKEN8BETATHEQZ-A0100-V0100.pkg",
+        "size": 86114304
+      }
+    },
+    "mtime": "1700748734",
+    "result": "archive",
+    "sha1": "757aff66d2ce1c2efbdf240b54491a3f2e34f9cf",
+    "size": "90094246"
+  },
+  "https://archive.org/download/themeps4/Tekken%208%20%28demo%29.zip/CT7740-CUST07740_00-TEKKEN8BETATHEQZ-A0100-V0100.pkg": {
+    "archive": "Tekken 8 (demo).zip",
+    "filename": "Tekken 8 (demo).zip/CT7740-CUST07740_00-TEKKEN8BETATHEQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7740-CUST07740_00-TEKKEN8BETATHEQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 86114304
+    },
+    "images": {
+      "cover": "images/462fb4c5f767d1b818049f3fdb766478747bb428ba50545dc6cc1179aff7dc2b.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7740-CUST07740_00-TEKKEN8BETATHEQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20231102,sdk_ver=04508000,st_type=digital50,img0_l0_size=83,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "TEKKEN8BETATHEQZ",
+      "TITLE_ID": "CUST07740",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 86114304,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07740"
+  },
+  "https://archive.org/download/themeps4/The%20Last%20Guardian.zip": {
+    "filename": "The Last Guardian.zip",
+    "item": "themeps4",
+    "md5": "a32737d6fa44b15c5a9ae80f7c249c08",
+    "members": {
+      "https://archive.org/download/themeps4/The%20Last%20Guardian.zip/CT7732-CUST07732_00-THELASTGUARDIAQZ-A0100-V0100.pkg": {
+        "name": "CT7732-CUST07732_00-THELASTGUARDIAQZ-A0100-V0100.pkg",
+        "size": 84541440
+      }
+    },
+    "mtime": "1700744611",
+    "result": "archive",
+    "sha1": "00572b9d72d78683f871aa9635da95a62e10d60e",
+    "size": "87185861"
+  },
+  "https://archive.org/download/themeps4/The%20Last%20Guardian.zip/CT7732-CUST07732_00-THELASTGUARDIAQZ-A0100-V0100.pkg": {
+    "archive": "The Last Guardian.zip",
+    "filename": "The Last Guardian.zip/CT7732-CUST07732_00-THELASTGUARDIAQZ-A0100-V0100.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "CT7732-CUST07732_00-THELASTGUARDIAQZ",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 84541440
+    },
+    "images": {
+      "cover": "images/b4347ec04804f1397e4c5a1754f56e2cf7f6a52348ae6de086010582e063d7a5.jpg"
+    },
+    "item": "themeps4",
+    "kind": "game",
+    "min_fw": "4.50",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 8454176,
+      "ATTRIBUTE2": 1024,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "CT7732-CUST07732_00-THELASTGUARDIAQZ",
+      "DEV_FLAG": 0,
+      "DOWNLOAD_DATA_SIZE": 1024,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 1,
+      "PUBTOOLINFO": "c_date=20230716,sdk_ver=04508000,st_type=digital50,img0_l0_size=81,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=576",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 72384512,
+      "TITLE": "THELASTGUARDIAQZ",
+      "TITLE_ID": "CUST07732",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "4.50",
+    "size": 84541440,
+    "status": "cataloged",
+    "system_firmware": "4.50",
+    "title_id": "CUST07732"
+  },
+  "https://archive.org/download/thingiverse-1000839/PS4_Analog_Stick_Cap_1000839.zip": {
+    "filename": "PS4_Analog_Stick_Cap_1000839.zip",
+    "item": "thingiverse-1000839",
+    "md5": "91436de939b7cbb8a10b5e9cf7fb0be5",
+    "members": {},
+    "mtime": "1618571539",
+    "result": "archive",
+    "sha1": "a0f2837d21a709953d71fc791385222facfddb15",
+    "size": "539280"
+  },
+  "https://archive.org/download/thingiverse-1010560/Playstation_4_MAD-Lock_1010560.zip": {
+    "filename": "Playstation_4_MAD-Lock_1010560.zip",
+    "item": "thingiverse-1010560",
+    "md5": "1c2e402d8296812dfe22dc851e86bc59",
+    "members": {},
+    "mtime": "1618576779",
+    "result": "archive",
+    "sha1": "b9a255498a6bf7762e5f8ccded272daaf0de30dd",
+    "size": "6787898"
+  },
+  "https://archive.org/download/thingiverse-1015600/Fallout_4_Logo_1015600.zip": {
+    "filename": "Fallout_4_Logo_1015600.zip",
+    "item": "thingiverse-1015600",
+    "md5": "d68091ee5415eca3df675c69b1b13d31",
+    "members": {},
+    "mtime": "1616323669",
+    "result": "archive",
+    "sha1": "1cd53dcc0f4c41c836b1bce06506f4eb30147b3a",
+    "size": "1735430"
+  },
+  "https://archive.org/download/thingiverse-1016712/1016712.zip": {
+    "filename": "1016712.zip",
+    "item": "thingiverse-1016712",
+    "md5": "e60b0bbec755bcf4e88bf1ce57ce5b4a",
+    "members": {},
+    "mtime": "1623320434",
+    "result": "archive",
+    "sha1": "d5320024b567c3d3df435370842edbf04783c4c9",
+    "size": "1070238"
+  },
+  "https://archive.org/download/thingiverse-1019626/Updated__Sony_PS4_mounting_bracket_1019626.zip": {
+    "filename": "Updated__Sony_PS4_mounting_bracket_1019626.zip",
+    "item": "thingiverse-1019626",
+    "md5": "e850b4a60fa896d394a437be205f2218",
+    "members": {},
+    "mtime": "1616324234",
+    "result": "archive",
+    "sha1": "8993593e7b670797237fd2792aad8a8c4519e1f2",
+    "size": "752747"
+  },
+  "https://archive.org/download/thingiverse-1035103/playstation_4_-_PS4_-_docking_holder_charger_for_2x_dualshock_4_controllers_SIMPLIFIED_1035103.zip": {
+    "filename": "playstation_4_-_PS4_-_docking_holder_charger_for_2x_dualshock_4_controllers_SIMPLIFIED_1035103.zip",
+    "item": "thingiverse-1035103",
+    "md5": "454d6082c3ae34b02b65a85930c88fdb",
+    "members": {},
+    "mtime": "1618588709",
+    "result": "archive",
+    "sha1": "cb4412b25d6d7a2ef035022537245be540470755",
+    "size": "4138227"
+  },
+  "https://archive.org/download/thingiverse-1053117/FrSky_Taranis_Thumb_Stick_Pads_1053117.zip": {
+    "filename": "FrSky_Taranis_Thumb_Stick_Pads_1053117.zip",
+    "item": "thingiverse-1053117",
+    "md5": "7207bde11269e1d21d141a1e1307045d",
+    "members": {},
+    "mtime": "1618597998",
+    "result": "archive",
+    "sha1": "6f06bb40292e3ea709687d414ae324aeb086834a",
+    "size": "779901"
+  },
+  "https://archive.org/download/thingiverse-1060693/multi_system_gamepad_charger_ps3_ps4_xbox_360_1060693.zip": {
+    "filename": "multi_system_gamepad_charger_ps3_ps4_xbox_360_1060693.zip",
+    "item": "thingiverse-1060693",
+    "md5": "726578af54f8c9c4c47c0269988c240b",
+    "members": {},
+    "mtime": "1618601139",
+    "result": "archive",
+    "sha1": "6f9949bdb6091718f9b3f84accd410c009f5c483",
+    "size": "1908477"
+  },
+  "https://archive.org/download/thingiverse-1081691/PS_Keychain_1081691.zip": {
+    "filename": "PS_Keychain_1081691.zip",
+    "item": "thingiverse-1081691",
+    "md5": "a5135a9bc642590903c7f22e55548ce2",
+    "members": {},
+    "mtime": "1623332008",
+    "result": "archive",
+    "sha1": "462c4d61114a0444dbcfde87233021d17ef06769",
+    "size": "9283"
+  },
+  "https://archive.org/download/thingiverse-1081878/Headset_winder_1081878.zip": {
+    "filename": "Headset_winder_1081878.zip",
+    "item": "thingiverse-1081878",
+    "md5": "c3e14a76471560613b475428e6cb7976",
+    "members": {},
+    "mtime": "1616332692",
+    "result": "archive",
+    "sha1": "160d196799691a6d304774518501d907915d5f04",
+    "size": "186"
+  },
+  "https://archive.org/download/thingiverse-1090020/Vertical_PS4_Stand_LOGO_1090020.zip": {
+    "filename": "Vertical_PS4_Stand_LOGO_1090020.zip",
+    "item": "thingiverse-1090020",
+    "md5": "4fa559cb02699dade2638753bdc5f8ba",
+    "members": {},
+    "mtime": "1623014940",
+    "result": "archive",
+    "sha1": "63e7d6467fc69a699036118705a28684e0bc3f1a",
+    "size": "11473"
+  },
+  "https://archive.org/download/thingiverse-1091823/Game_Case_retainer_w__Playstation_logo_1091823.zip": {
+    "filename": "Game_Case_retainer_w__Playstation_logo_1091823.zip",
+    "item": "thingiverse-1091823",
+    "md5": "21ee3da8351ecdd03b76eab99c0fd7f7",
+    "members": {},
+    "mtime": "1618976914",
+    "result": "archive",
+    "sha1": "56c9525219a7e58cc776fe5805cbd8d9661467ae",
+    "size": "40211"
+  },
+  "https://archive.org/download/thingiverse-1094151/PS4_controler_Nexus_7_Mount_1094151.zip": {
+    "filename": "PS4_controler_Nexus_7_Mount_1094151.zip",
+    "item": "thingiverse-1094151",
+    "md5": "99afeb69939746c5e65502f12684abd8",
+    "members": {},
+    "mtime": "1618977953",
+    "result": "archive",
+    "sha1": "446028a78aa0aa75cfd86a9199b25d536123c081",
+    "size": "4512"
+  },
+  "https://archive.org/download/thingiverse-1094458/PS4_Nexus_7_Remote_Play_Mount_1094458.zip": {
+    "filename": "PS4_Nexus_7_Remote_Play_Mount_1094458.zip",
+    "item": "thingiverse-1094458",
+    "md5": "22dc9f0db9a4440c4ac5286f55d95677",
+    "members": {},
+    "mtime": "1618978096",
+    "result": "archive",
+    "sha1": "a6da9def5ec354e5a36cba00c79c8fbe078572d2",
+    "size": "13709"
+  },
+  "https://archive.org/download/thingiverse-1105097/PS4_Controller_Holder_1105097.zip": {
+    "filename": "PS4_Controller_Holder_1105097.zip",
+    "item": "thingiverse-1105097",
+    "md5": "1540640f617fde64421ca220e9605020",
+    "members": {},
+    "mtime": "1623332486",
+    "result": "archive",
+    "sha1": "d51233dcf45b1fed14556de480057fdb3226da3f",
+    "size": "600732"
+  },
+  "https://archive.org/download/thingiverse-1106662/Game_Wall_Mound_1106662.zip": {
+    "filename": "Game_Wall_Mound_1106662.zip",
+    "item": "thingiverse-1106662",
+    "md5": "4400a6d6991015f0967df18e53e0e139",
+    "members": {},
+    "mtime": "1616335781",
+    "result": "archive",
+    "sha1": "a49641e8ccc6aa25ce8d81c19eec1e37ec3b0655",
+    "size": "7424"
+  },
+  "https://archive.org/download/thingiverse-1114608/Play_Station_4_Controller_charger_1114608.zip": {
+    "filename": "Play_Station_4_Controller_charger_1114608.zip",
+    "item": "thingiverse-1114608",
+    "md5": "79ae80ada2c3d3892fd7d386052aac10",
+    "members": {},
+    "mtime": "1618986642",
+    "result": "archive",
+    "sha1": "538635acd1132ef0a9793f933e113ffef75bc8b0",
+    "size": "357221"
+  },
+  "https://archive.org/download/thingiverse-1124534/ps4_dualshock_lock_1124534.zip": {
+    "filename": "ps4_dualshock_lock_1124534.zip",
+    "item": "thingiverse-1124534",
+    "md5": "729c918d039ab5a474e128c503dbb486",
+    "members": {},
+    "mtime": "1623015142",
+    "result": "archive",
+    "sha1": "5c480fb516f9f3eceb83757fc2667aae74d6cdef",
+    "size": "203683"
+  },
+  "https://archive.org/download/thingiverse-1126992/PS4_Controller_holder_with_logo_1126992.zip": {
+    "filename": "PS4_Controller_holder_with_logo_1126992.zip",
+    "item": "thingiverse-1126992",
+    "md5": "24a9c4d43ff040c8d5f303e36bba9342",
+    "members": {},
+    "mtime": "1618998400",
+    "result": "archive",
+    "sha1": "4724f1d2faeff82ec5a73e234294d91178e439dd",
+    "size": "143035"
+  },
+  "https://archive.org/download/thingiverse-1131856/PS4_Xbox_One__Blu-Ray_stackable_tray_1131856.zip": {
+    "filename": "PS4_Xbox_One__Blu-Ray_stackable_tray_1131856.zip",
+    "item": "thingiverse-1131856",
+    "md5": "1e51dcc2d7debe44f5d72a080193f069",
+    "members": {},
+    "mtime": "1616340969",
+    "result": "archive",
+    "sha1": "e2db3835a4d31cc959e2b087ac3b421f0021c7d0",
+    "size": "804619"
+  },
+  "https://archive.org/download/thingiverse-1152956/F4TMOD_PS4_hard_drive_case_1152956.zip": {
+    "filename": "F4TMOD_PS4_hard_drive_case_1152956.zip",
+    "item": "thingiverse-1152956",
+    "md5": "7783cb5dd9a4826d75179c28e69ffdc9",
+    "members": {},
+    "mtime": "1619009110",
+    "result": "archive",
+    "sha1": "d90263cca1ae9ffc0bcd2ff3c65192101cfaf1cf",
+    "size": "81670201"
+  },
+  "https://archive.org/download/thingiverse-1152969/PS4_left_cover_1152969.zip": {
+    "filename": "PS4_left_cover_1152969.zip",
+    "item": "thingiverse-1152969",
+    "md5": "870c059c13b553e9f93722fb962311d5",
+    "members": {},
+    "mtime": "1616343547",
+    "result": "archive",
+    "sha1": "af73dd24317938063b576e6c497acdaae62d87c7",
+    "size": "368448"
+  },
+  "https://archive.org/download/thingiverse-1173408/controller_Support_two_xbox_and_one_ps4_1173408.zip": {
+    "filename": "controller_Support_two_xbox_and_one_ps4_1173408.zip",
+    "item": "thingiverse-1173408",
+    "md5": "c8ba728d0460ebb12be394c1be7a9210",
+    "members": {},
+    "mtime": "1619018032",
+    "result": "archive",
+    "sha1": "09090775be3db77ae082a1e7e6aad03ad7e27a91",
+    "size": "1323136"
+  },
+  "https://archive.org/download/thingiverse-1175985/PS4_vertical_stand_logo_and_buttons_bottom_1175985.zip": {
+    "filename": "PS4_vertical_stand_logo_and_buttons_bottom_1175985.zip",
+    "item": "thingiverse-1175985",
+    "md5": "fcfa3613a206f4455856f422cacbf792",
+    "members": {},
+    "mtime": "1619019121",
+    "result": "archive",
+    "sha1": "11be78b9932c0243f39c6576b212dadfecb2388d",
+    "size": "1635189"
+  },
+  "https://archive.org/download/thingiverse-1176663/Xbox_One___Wii_U___PS4_Controller_Wall_Mounts_1176663.zip": {
+    "filename": "Xbox_One___Wii_U___PS4_Controller_Wall_Mounts_1176663.zip",
+    "item": "thingiverse-1176663",
+    "md5": "26b6d5feb7794782e536fadcd27aeb7e",
+    "members": {},
+    "mtime": "1619019449",
+    "result": "archive",
+    "sha1": "f66bc8973e56d11e2b829a713fe6842de8bfbdee",
+    "size": "592834"
+  },
+  "https://archive.org/download/thingiverse-1183230/Nuka_Cola_keychain_1183230.zip": {
+    "filename": "Nuka_Cola_keychain_1183230.zip",
+    "item": "thingiverse-1183230",
+    "md5": "a1505a91304ae58d80106465fadc9cb8",
+    "members": {},
+    "mtime": "1619022170",
+    "result": "archive",
+    "sha1": "30c69fab88f16a87a7dc70df97f585f0bebb4b29",
+    "size": "439899"
+  },
+  "https://archive.org/download/thingiverse-1211707/My_Scan_37_1211707.zip": {
+    "filename": "My_Scan_37_1211707.zip",
+    "item": "thingiverse-1211707",
+    "md5": "a9c8135836d4efee508e021bb05d75b7",
+    "members": {},
+    "mtime": "1619035144",
+    "result": "archive",
+    "sha1": "1cd33e02a861de4a530c5519211563e930ea0c59",
+    "size": "2063756"
+  },
+  "https://archive.org/download/thingiverse-1213805/galaxy_s6_dualshock_4_holder__1213805.zip": {
+    "filename": "galaxy_s6_dualshock_4_holder__1213805.zip",
+    "item": "thingiverse-1213805",
+    "md5": "9f7da0fad1dbb41edffbd3c8b6c2365a",
+    "members": {},
+    "mtime": "1619036282",
+    "result": "archive",
+    "sha1": "c778b4994c71d539263cc3163822b10504e5bb03",
+    "size": "70492"
+  },
+  "https://archive.org/download/thingiverse-1235346/Fallout_4_Mini_Nuke_Storage_Box_1235346.zip": {
+    "filename": "Fallout_4_Mini_Nuke_Storage_Box_1235346.zip",
+    "item": "thingiverse-1235346",
+    "md5": "da9aa070c722c41c53dda0360177d718",
+    "members": {},
+    "mtime": "1619046825",
+    "result": "archive",
+    "sha1": "191f4d3f3702b4822b037bcdfa2334e4ee2435c9",
+    "size": "15978690"
+  },
+  "https://archive.org/download/thingiverse-1236061/Customisable_Headphone_Holder_for_a_Two-Pole_Stand_1236061.zip": {
+    "filename": "Customisable_Headphone_Holder_for_a_Two-Pole_Stand_1236061.zip",
+    "item": "thingiverse-1236061",
+    "md5": "b4d348fc13ca92590fb078ab033603f1",
+    "members": {},
+    "mtime": "1619047308",
+    "result": "archive",
+    "sha1": "165e2507c1adf6e6494be9fb9684b6d330430254",
+    "size": "564949"
+  },
+  "https://archive.org/download/thingiverse-1241139/AG_Thumbstick_extender_for_PS4_1241139.zip": {
+    "filename": "AG_Thumbstick_extender_for_PS4_1241139.zip",
+    "item": "thingiverse-1241139",
+    "md5": "dbac000581d2f1c9c86a892fb2320e7e",
+    "members": {},
+    "mtime": "1622951455",
+    "result": "archive",
+    "sha1": "b6b508cd19829fe41c9b465b6dd7b9e60c64fa08",
+    "size": "3267564"
+  },
+  "https://archive.org/download/thingiverse-1241911/PS4_Controller_Mount_Samsung_S6_Edge_1241911.zip": {
+    "filename": "PS4_Controller_Mount_Samsung_S6_Edge_1241911.zip",
+    "item": "thingiverse-1241911",
+    "md5": "c76990c2607082f5e159db806b6caddd",
+    "members": {},
+    "mtime": "1619051148",
+    "result": "archive",
+    "sha1": "8a50b0c370731fc4de16ca66455f93ac7e85f6dc",
+    "size": "3168287"
+  },
+  "https://archive.org/download/thingiverse-1242893/PS4_Controller_Stand_revA_1242893.zip": {
+    "filename": "PS4_Controller_Stand_revA_1242893.zip",
+    "item": "thingiverse-1242893",
+    "md5": "37e05d91ae5039142313ca099c8f1414",
+    "members": {},
+    "mtime": "1619051768",
+    "result": "archive",
+    "sha1": "29c645986e3f68e794ce4731316288c2866a45ff",
+    "size": "193874"
+  },
+  "https://archive.org/download/thingiverse-1248679/PS4_-_Blu_Ray_wall_rack_hanger_1248679.zip": {
+    "filename": "PS4_-_Blu_Ray_wall_rack_hanger_1248679.zip",
+    "item": "thingiverse-1248679",
+    "md5": "d5ff9b41b6a15679caee3a0b8f8a14a6",
+    "members": {},
+    "mtime": "1619054103",
+    "result": "archive",
+    "sha1": "367791e45c56efb6c5636c0bba89c7e9ed47eebc",
+    "size": "273827"
+  },
+  "https://archive.org/download/thingiverse-1249199/DualShock_4_Multiple_Stand_1249199.zip": {
+    "filename": "DualShock_4_Multiple_Stand_1249199.zip",
+    "item": "thingiverse-1249199",
+    "md5": "8ce8b8dd21731f119a1ddbdee37653e3",
+    "members": {},
+    "mtime": "1616356993",
+    "result": "archive",
+    "sha1": "ac928bc0b9956d1fa695a83b33c0c090e05016b2",
+    "size": "2571402"
+  },
+  "https://archive.org/download/thingiverse-1250745/Box_for_Leatherman_Squirt_PS4_and_Walther_SLS_100_Flashlight_1250745.zip": {
+    "filename": "Box_for_Leatherman_Squirt_PS4_and_Walther_SLS_100_Flashlight_1250745.zip",
+    "item": "thingiverse-1250745",
+    "md5": "82987ba4b6448ad4b298439a5134b259",
+    "members": {},
+    "mtime": "1616357203",
+    "result": "archive",
+    "sha1": "55e72d7a9221c3efc59508eb69771ca1d0d71336",
+    "size": "189505"
+  },
+  "https://archive.org/download/thingiverse-1251072/holder_for_xiaomi_redmi_note_2_prime_1251072.zip": {
+    "filename": "holder_for_xiaomi_redmi_note_2_prime_1251072.zip",
+    "item": "thingiverse-1251072",
+    "md5": "c0b9d6898234909a1bf93a0b0a0768b2",
+    "members": {},
+    "mtime": "1619055221",
+    "result": "archive",
+    "sha1": "62aa3cf69c7eb1034f2fc1dafa7aa2acc7dd23ce",
+    "size": "292537"
+  },
+  "https://archive.org/download/thingiverse-1251137/Remixed_PS4_Controller_Stand_1251137.zip": {
+    "filename": "Remixed_PS4_Controller_Stand_1251137.zip",
+    "item": "thingiverse-1251137",
+    "md5": "5e26f78224b99b3eb005e3c7d1f244d5",
+    "members": {},
+    "mtime": "1619055244",
+    "result": "archive",
+    "sha1": "c10b74212cbf6d4d569a5e303629955758e8fe12",
+    "size": "117104"
+  },
+  "https://archive.org/download/thingiverse-1255510/dualshock_3_4_hang_support_for_shelf_2_position_1255510.zip": {
+    "filename": "dualshock_3_4_hang_support_for_shelf_2_position_1255510.zip",
+    "item": "thingiverse-1255510",
+    "md5": "aa49c31701b556ddddd9e3d8aa14432e",
+    "members": {},
+    "mtime": "1619057109",
+    "result": "archive",
+    "sha1": "3a31c83bcb541063baaff91a65a57c1a136f90b8",
+    "size": "394480"
+  },
+  "https://archive.org/download/thingiverse-1271753/PS4_Wall_Mount_1271753.zip": {
+    "filename": "PS4_Wall_Mount_1271753.zip",
+    "item": "thingiverse-1271753",
+    "md5": "3ed18ebbd96e35552e451b2fdfc575a2",
+    "members": {},
+    "mtime": "1619064068",
+    "result": "archive",
+    "sha1": "2d4a084f7fef72f2bf4abe2614787a6616ad7c5c",
+    "size": "406830"
+  },
+  "https://archive.org/download/thingiverse-1273945/PS4_Controller_Wall_Mount_1273945.zip": {
+    "filename": "PS4_Controller_Wall_Mount_1273945.zip",
+    "item": "thingiverse-1273945",
+    "md5": "2eca5dea3621f1f82f897095ec3b3179",
+    "members": {},
+    "mtime": "1619095451",
+    "result": "archive",
+    "sha1": "35af8264dcbe6092d523d9d63d23a7e446da3917",
+    "size": "1001156"
+  },
+  "https://archive.org/download/thingiverse-1277960/Solidoodle_2_PS3_eye_camera_mount_1277960.zip": {
+    "filename": "Solidoodle_2_PS3_eye_camera_mount_1277960.zip",
+    "item": "thingiverse-1277960",
+    "md5": "81e4e2551bff56db69578fab4dc207ad",
+    "members": {},
+    "mtime": "1619097722",
+    "result": "archive",
+    "sha1": "9e7a63fb274999cfcbc7b546b1e9e26d6bbb810d",
+    "size": "262077"
+  },
+  "https://archive.org/download/thingiverse-1293627/AG_Thumbstick_extender_for_XBOX_ONE_1293627.zip": {
+    "filename": "AG_Thumbstick_extender_for_XBOX_ONE_1293627.zip",
+    "item": "thingiverse-1293627",
+    "md5": "39a57f7bd5a3d41f5cc8f95d8c474e28",
+    "members": {},
+    "mtime": "1622953197",
+    "result": "archive",
+    "sha1": "f745ce3d2a4354b717643235b0547294855c524a",
+    "size": "1188498"
+  },
+  "https://archive.org/download/thingiverse-1299329/Playstation_4_foot_stands_1299329.zip": {
+    "filename": "Playstation_4_foot_stands_1299329.zip",
+    "item": "thingiverse-1299329",
+    "md5": "a5ecc2b0c662ed5a341dbf312e3d2fc5",
+    "members": {},
+    "mtime": "1619107229",
+    "result": "archive",
+    "sha1": "5e1e6fad78758d5d4d0103607b4bc391a81bd294",
+    "size": "48249"
+  },
+  "https://archive.org/download/thingiverse-1302411/Simple_PS4_controller_stand_1302411.zip": {
+    "filename": "Simple_PS4_controller_stand_1302411.zip",
+    "item": "thingiverse-1302411",
+    "md5": "e4e8eca2fbbdd6e142167856b75fd562",
+    "members": {},
+    "mtime": "1615296955",
+    "result": "archive",
+    "sha1": "6fd4deeab539d7e761d24234567a707bbf182feb",
+    "size": "132167"
+  },
+  "https://archive.org/download/thingiverse-1306145/Minimalistic_Wall_Mount_Game_Disc_Holder_Xbox_360_PS3_Xbox_One_PS4_1306145.zip": {
+    "filename": "Minimalistic_Wall_Mount_Game_Disc_Holder_Xbox_360_PS3_Xbox_One_PS4_1306145.zip",
+    "item": "thingiverse-1306145",
+    "md5": "8e804a2164fdd7dd59cd247989ee449c",
+    "members": {},
+    "mtime": "1619110473",
+    "result": "archive",
+    "sha1": "e1bfc03d16aae12bb1d88c8ca0464c524317296c",
+    "size": "555453"
+  },
+  "https://archive.org/download/thingiverse-1308847/PS4_vertical_stand_logo_and_buttons_top_1308847.zip": {
+    "filename": "PS4_vertical_stand_logo_and_buttons_top_1308847.zip",
+    "item": "thingiverse-1308847",
+    "md5": "9841ff326fc7b1344fbd83ee947cf380",
+    "members": {},
+    "mtime": "1615297885",
+    "result": "archive",
+    "sha1": "162637a4981c47c847004df8bd20ace883c49ecd",
+    "size": "474869"
+  },
+  "https://archive.org/download/thingiverse-1316545/Xbox_Or_PS4_controller_holder_1316545.zip": {
+    "filename": "Xbox_Or_PS4_controller_holder_1316545.zip",
+    "item": "thingiverse-1316545",
+    "md5": "b95c08cb9b4d8c7aaf25e0ae8f11abe4",
+    "members": {},
+    "mtime": "1619115437",
+    "result": "archive",
+    "sha1": "42405583ea43df29c9089964f25073de3b04a271",
+    "size": "47064"
+  },
+  "https://archive.org/download/thingiverse-1323135/ps4_controller_wall_mount__1323135.zip": {
+    "filename": "ps4_controller_wall_mount__1323135.zip",
+    "item": "thingiverse-1323135",
+    "md5": "6e65f2451ef0ff5f0a0ba00f05044e83",
+    "members": {},
+    "mtime": "1619118941",
+    "result": "archive",
+    "sha1": "c53fbdcd6ff866a96d03debe8cf7f9e76d22c632",
+    "size": "866171"
+  },
+  "https://archive.org/download/thingiverse-1333892/ps3_controller_wall_mount_1333892.zip": {
+    "filename": "ps3_controller_wall_mount_1333892.zip",
+    "item": "thingiverse-1333892",
+    "md5": "00d6e9d96d6edf94674ff9c89aa91a7c",
+    "members": {},
+    "mtime": "1615301271",
+    "result": "archive",
+    "sha1": "ec7d876ff44169066372f5bd21d2e305e02e6458",
+    "size": "637484"
+  },
+  "https://archive.org/download/thingiverse-1340493/PS4_controller_stick_extensions_1340493.zip": {
+    "filename": "PS4_controller_stick_extensions_1340493.zip",
+    "item": "thingiverse-1340493",
+    "md5": "969c876a280120c0ed5c63add5c91f19",
+    "members": {},
+    "mtime": "1619126744",
+    "result": "archive",
+    "sha1": "1f89a3106972b8a0d35c8d71f58c50ff2b4df1eb",
+    "size": "2810374"
+  },
+  "https://archive.org/download/thingiverse-1360410/PS4_legs_1360410.zip": {
+    "filename": "PS4_legs_1360410.zip",
+    "item": "thingiverse-1360410",
+    "md5": "2afdc2489e1089b9a3f5dfa5cbb34d7d",
+    "members": {},
+    "mtime": "1619136746",
+    "result": "archive",
+    "sha1": "68b444088563f1c314ecfdf54017fb56fe048a66",
+    "size": "145804"
+  },
+  "https://archive.org/download/thingiverse-137782/PS4_prototype_137782.zip": {
+    "filename": "PS4_prototype_137782.zip",
+    "item": "thingiverse-137782",
+    "md5": "2b8395298f008b2fbf6bc56d4bce8322",
+    "members": {},
+    "mtime": "1617627622",
+    "result": "archive",
+    "sha1": "c30cc2f29dd2b27ed2e4b92039a5317a26ef3c35",
+    "size": "16698"
+  },
+  "https://archive.org/download/thingiverse-1381854/Games_stand_1381854.zip": {
+    "filename": "Games_stand_1381854.zip",
+    "item": "thingiverse-1381854",
+    "md5": "a1c76fbab2db1e06562c3b4b210c5aae",
+    "members": {},
+    "mtime": "1619154618",
+    "result": "archive",
+    "sha1": "238942035bd0533fc62c446ca9f5b6699a9a9db3",
+    "size": "568830"
+  },
+  "https://archive.org/download/thingiverse-1397614/Ship_from_No_Man_s_Sky_-_No_supports_1397614.zip": {
+    "filename": "Ship_from_No_Man_s_Sky_-_No_supports_1397614.zip",
+    "item": "thingiverse-1397614",
+    "md5": "db08496cee5ff0fed25166e0bd28e323",
+    "members": {},
+    "mtime": "1619162354",
+    "result": "archive",
+    "sha1": "8d15d1eaf28144846fda2a162910cea2f4002195",
+    "size": "1902347"
+  },
+  "https://archive.org/download/thingiverse-1402577/PS4_Camera_bracket_-_REMIX_1402577.zip": {
+    "filename": "PS4_Camera_bracket_-_REMIX_1402577.zip",
+    "item": "thingiverse-1402577",
+    "md5": "5183ccc8327ec760da86214ef5a03a51",
+    "members": {},
+    "mtime": "1619164518",
+    "result": "archive",
+    "sha1": "98d11206dc7e1cb55f2082eceb405c4d3977d998",
+    "size": "106055"
+  },
+  "https://archive.org/download/thingiverse-1408642/Games_stand_2_1408642.zip": {
+    "filename": "Games_stand_2_1408642.zip",
+    "item": "thingiverse-1408642",
+    "md5": "37d042ef1205c64ad3a6a2bb7315b548",
+    "members": {},
+    "mtime": "1619167022",
+    "result": "archive",
+    "sha1": "3e995e88c25ff2cf3e382fd668205d2fba968438",
+    "size": "499364"
+  },
+  "https://archive.org/download/thingiverse-1409745/Xbox_One_and_PS4_Kontrol_Freeks_4_Sizes_1409745.zip": {
+    "filename": "Xbox_One_and_PS4_Kontrol_Freeks_4_Sizes_1409745.zip",
+    "item": "thingiverse-1409745",
+    "md5": "b7d52da34ef1fd6984c5a1cb0577b36e",
+    "members": {},
+    "mtime": "1619167504",
+    "result": "archive",
+    "sha1": "76051ab66405f2601d6389ffc16d2f735308e9a9",
+    "size": "477087"
+  },
+  "https://archive.org/download/thingiverse-1414376/iPhone_6_s___6_s_Plus_Grip_with_Dualshock_4_1414376.zip": {
+    "filename": "iPhone_6_s___6_s_Plus_Grip_with_Dualshock_4_1414376.zip",
+    "item": "thingiverse-1414376",
+    "md5": "af546140953b7d9774e99aaab9a4120a",
+    "members": {},
+    "mtime": "1619170106",
+    "result": "archive",
+    "sha1": "20f23d55b3fdad33c88652eae38610da34414a41",
+    "size": "693817"
+  },
+  "https://archive.org/download/thingiverse-1416578/Playstation_4_vertical_stand_DestinyFallout_games_logos_1416578.zip": {
+    "filename": "Playstation_4_vertical_stand_DestinyFallout_games_logos_1416578.zip",
+    "item": "thingiverse-1416578",
+    "md5": "92cbb6caef5c92a84f065faa82b0eea7",
+    "members": {},
+    "mtime": "1619171197",
+    "result": "archive",
+    "sha1": "a27acaa0036ec34e2747e2b5b2c2305203b9a640",
+    "size": "859489"
+  },
+  "https://archive.org/download/thingiverse-1418860/ps4_dualshock_4_controller_wall_mount_holder_1418860.zip": {
+    "filename": "ps4_dualshock_4_controller_wall_mount_holder_1418860.zip",
+    "item": "thingiverse-1418860",
+    "md5": "1f3df2658b12d2e239d2d4b396876570",
+    "members": {},
+    "mtime": "1619172180",
+    "result": "archive",
+    "sha1": "88ff26e892558a8012e34b2d963f958ad64f71de",
+    "size": "343700"
+  },
+  "https://archive.org/download/thingiverse-1434792/PS4_controller_stand_V1_1434792.zip": {
+    "filename": "PS4_controller_stand_V1_1434792.zip",
+    "item": "thingiverse-1434792",
+    "md5": "1c5b18054a1db2eaceef908fd6e84769",
+    "members": {},
+    "mtime": "1619179608",
+    "result": "archive",
+    "sha1": "710654a2115debbc9c548eaa51efa5ddca2106a8",
+    "size": "621778"
+  },
+  "https://archive.org/download/thingiverse-1445566/PS4_Thumb_extender_1445566.zip": {
+    "filename": "PS4_Thumb_extender_1445566.zip",
+    "item": "thingiverse-1445566",
+    "md5": "1f4d2a98bc46b3603c1b7c469d771923",
+    "members": {},
+    "mtime": "1619184902",
+    "result": "archive",
+    "sha1": "b1876a69a73cc8576e07960cf706a7138344de6b",
+    "size": "145439"
+  },
+  "https://archive.org/download/thingiverse-1447914/PS4_controller_stand_V2_1447914.zip": {
+    "filename": "PS4_controller_stand_V2_1447914.zip",
+    "item": "thingiverse-1447914",
+    "md5": "71e6e9c467d5f33c4b8fea3d1b162de9",
+    "members": {},
+    "mtime": "1615319823",
+    "result": "archive",
+    "sha1": "4a1e379cda87eca84c3116735598669ae90e13a6",
+    "size": "321009"
+  },
+  "https://archive.org/download/thingiverse-1449341/PS4_and_headset_holder_by_G2k_1449341.zip": {
+    "filename": "PS4_and_headset_holder_by_G2k_1449341.zip",
+    "item": "thingiverse-1449341",
+    "md5": "6796b562ed794e37fe81f7091eb131bb",
+    "members": {},
+    "mtime": "1619186800",
+    "result": "archive",
+    "sha1": "449833c177a4b3afe41b6077027d271f7b18627f",
+    "size": "103609"
+  },
+  "https://archive.org/download/thingiverse-1449648/Ps4_Dualshock_4_Controller_10mm_table_hanger__1449648.zip": {
+    "filename": "Ps4_Dualshock_4_Controller_10mm_table_hanger__1449648.zip",
+    "item": "thingiverse-1449648",
+    "md5": "14ea0c0db9f48a3bf47bffee2ef0ad30",
+    "members": {},
+    "mtime": "1619186957",
+    "result": "archive",
+    "sha1": "eea48777a851f43e7d72b48a995c59012a3663c6",
+    "size": "141690"
+  },
+  "https://archive.org/download/thingiverse-1450811/Headphones_holder_1450811.zip": {
+    "filename": "Headphones_holder_1450811.zip",
+    "item": "thingiverse-1450811",
+    "md5": "9788ea7f185b0b604eeed3c3eb89fb07",
+    "members": {},
+    "mtime": "1619187412",
+    "result": "archive",
+    "sha1": "3677ed7ef35ec0499b690b7869334e3dfdc2c127",
+    "size": "231610"
+  },
+  "https://archive.org/download/thingiverse-1451878/Sony_PS4_Playstation_4_Stand_w__Full_Length_Legs_1451878.zip": {
+    "filename": "Sony_PS4_Playstation_4_Stand_w__Full_Length_Legs_1451878.zip",
+    "item": "thingiverse-1451878",
+    "md5": "39340e440608a56b7a151a5258698df2",
+    "members": {},
+    "mtime": "1619187892",
+    "result": "archive",
+    "sha1": "92bd23f334d4d762ba3e550ddd89f665ec109312",
+    "size": "925460"
+  },
+  "https://archive.org/download/thingiverse-1452775/Playstation_4_head_Phone_holder__1452775.zip": {
+    "filename": "Playstation_4_head_Phone_holder__1452775.zip",
+    "item": "thingiverse-1452775",
+    "md5": "787e82bf44088fc512875c7bd69af4ac",
+    "members": {},
+    "mtime": "1622955785",
+    "result": "archive",
+    "sha1": "26f5b0137f8b146d422a3e1a6e9fdc09621d0409",
+    "size": "74987"
+  },
+  "https://archive.org/download/thingiverse-1455646/Mando_PS4_1455646.zip": {
+    "filename": "Mando_PS4_1455646.zip",
+    "item": "thingiverse-1455646",
+    "md5": "627f8df4ed48471ff9053cdeb75a5740",
+    "members": {},
+    "mtime": "1615320836",
+    "result": "archive",
+    "sha1": "baa9fab5ce28306fcaea7bbe865259f035390ecc",
+    "size": "133825"
+  },
+  "https://archive.org/download/thingiverse-1468802/Playstation_2_mini_arcade_1468802.zip": {
+    "filename": "Playstation_2_mini_arcade_1468802.zip",
+    "item": "thingiverse-1468802",
+    "md5": "b21e87ca44cb1fb843863a5bb8e1682c",
+    "members": {},
+    "mtime": "1615322680",
+    "result": "archive",
+    "sha1": "72b343555820a24e2dd218f78915a453721c65d6",
+    "size": "1095722"
+  },
+  "https://archive.org/download/thingiverse-1479589/Samsung_S5_Grip_with_Dualshock_4_1479589.zip": {
+    "filename": "Samsung_S5_Grip_with_Dualshock_4_1479589.zip",
+    "item": "thingiverse-1479589",
+    "md5": "f6ef80cb046afa37f88424b14e159ce1",
+    "members": {},
+    "mtime": "1619200894",
+    "result": "archive",
+    "sha1": "5500c28bc3050d4b45d26d8b4ff74c84b89fd91f",
+    "size": "294482"
+  },
+  "https://archive.org/download/thingiverse-1490118/PS4_With_Dualshock_4_1490118.zip": {
+    "filename": "PS4_With_Dualshock_4_1490118.zip",
+    "item": "thingiverse-1490118",
+    "md5": "b6492310c68f866ef56c5a723d283ff8",
+    "members": {},
+    "mtime": "1619205949",
+    "result": "archive",
+    "sha1": "1426070e9f18fab357957c84d22fc2c123081228",
+    "size": "301578"
+  },
+  "https://archive.org/download/thingiverse-1490138/PS4_dualshock_4_1490138.zip": {
+    "filename": "PS4_dualshock_4_1490138.zip",
+    "item": "thingiverse-1490138",
+    "md5": "7d9dbec71d04b825af13fc8763e950fa",
+    "members": {},
+    "mtime": "1619205959",
+    "result": "archive",
+    "sha1": "70ca9658b407d6d2e34a4e0ed9e2891500ede9fd",
+    "size": "565022"
+  },
+  "https://archive.org/download/thingiverse-1490157/PS4_console_1490157.zip": {
+    "filename": "PS4_console_1490157.zip",
+    "item": "thingiverse-1490157",
+    "md5": "bfd136ffc7c5f7d8576f14952538fc68",
+    "members": {},
+    "mtime": "1615325631",
+    "result": "archive",
+    "sha1": "52db1e8548fe1b6713441d4a3448568c242dec99",
+    "size": "353579"
+  },
+  "https://archive.org/download/thingiverse-1490171/Farcry_Primal_1490171.zip": {
+    "filename": "Farcry_Primal_1490171.zip",
+    "item": "thingiverse-1490171",
+    "md5": "279feea8a29dbdded136bf1d2dc081f4",
+    "members": {},
+    "mtime": "1619205971",
+    "result": "archive",
+    "sha1": "f50e1ac78a5ad15d9fae316de702be1b806f6c88",
+    "size": "2083867"
+  },
+  "https://archive.org/download/thingiverse-1490182/Farcry_Primal_disk_cover_1490182.zip": {
+    "filename": "Farcry_Primal_disk_cover_1490182.zip",
+    "item": "thingiverse-1490182",
+    "md5": "3e9f9710ca3311d9e357dcdb6828002e",
+    "members": {},
+    "mtime": "1619205986",
+    "result": "archive",
+    "sha1": "2cab6fbbce58ad1a20d9848da14d532556150cf8",
+    "size": "1236708"
+  },
+  "https://archive.org/download/thingiverse-1490274/Call_of_duty_Black_Op_III_disk_1490274.zip": {
+    "filename": "Call_of_duty_Black_Op_III_disk_1490274.zip",
+    "item": "thingiverse-1490274",
+    "md5": "2ffee336910c041c84132e726c476476",
+    "members": {},
+    "mtime": "1619206038",
+    "result": "archive",
+    "sha1": "b6fbc3a4b117c71459604ac4b014026964ed8992",
+    "size": "2380330"
+  },
+  "https://archive.org/download/thingiverse-1492464/CALL_OF_DUTY_KEYCHAIN___1492464.zip": {
+    "filename": "CALL_OF_DUTY_KEYCHAIN___1492464.zip",
+    "item": "thingiverse-1492464",
+    "md5": "144a8293819725da37a758e5e8264460",
+    "members": {},
+    "mtime": "1619206976",
+    "result": "archive",
+    "sha1": "5d44137e96ae7aa17b596be4962b04699cc076b2",
+    "size": "515430"
+  },
+  "https://archive.org/download/thingiverse-1495745/Doodashelves_1495745.zip": {
+    "filename": "Doodashelves_1495745.zip",
+    "item": "thingiverse-1495745",
+    "md5": "19d273f59f60f91f1cfeec8e91cf3d2c",
+    "members": {},
+    "mtime": "1615326430",
+    "result": "archive",
+    "sha1": "a8b0bea641d52f32147f3ba6f04827b7b5fb55ed",
+    "size": "153387"
+  },
+  "https://archive.org/download/thingiverse-1496674/Mini_SNES_-_Raspberry_Pi_2_3_Case_1496674.zip": {
+    "filename": "Mini_SNES_-_Raspberry_Pi_2_3_Case_1496674.zip",
+    "item": "thingiverse-1496674",
+    "md5": "5dd403e1238f7253f76749e0e044144c",
+    "members": {},
+    "mtime": "1619209173",
+    "result": "archive",
+    "sha1": "d61b29ce5d6280681efa8102bcc4cefe1fd4fdf1",
+    "size": "7091832"
+  },
+  "https://archive.org/download/thingiverse-1496883/PS4_EarPhone_adapter_1496883.zip": {
+    "filename": "PS4_EarPhone_adapter_1496883.zip",
+    "item": "thingiverse-1496883",
+    "md5": "9901501f305695c80383de97d260f8e6",
+    "members": {},
+    "mtime": "1619209268",
+    "result": "archive",
+    "sha1": "92b85b291c8bb49ae231f3fe3ee0fbc2df464e40",
+    "size": "684229"
+  },
+  "https://archive.org/download/thingiverse-1503831/Dark_Souls_Sunlight_Medal_1503831.zip": {
+    "filename": "Dark_Souls_Sunlight_Medal_1503831.zip",
+    "item": "thingiverse-1503831",
+    "md5": "50a709484b062af355671809260a7a86",
+    "members": {},
+    "mtime": "1619212518",
+    "result": "archive",
+    "sha1": "c256708faba0f4892cdb0b25dcf76534e7836f30",
+    "size": "1397703"
+  },
+  "https://archive.org/download/thingiverse-1517384/Token_of_Flight_1517384.zip": {
+    "filename": "Token_of_Flight_1517384.zip",
+    "item": "thingiverse-1517384",
+    "md5": "20c9e0610701796c255b8c6e38d7e3c1",
+    "members": {},
+    "mtime": "1619219283",
+    "result": "archive",
+    "sha1": "cd09736804f13316d9229acbeac4c93ebe9b1465",
+    "size": "247876"
+  },
+  "https://archive.org/download/thingiverse-1520220/ps4_camera_tv_stand_1520220.zip": {
+    "filename": "ps4_camera_tv_stand_1520220.zip",
+    "item": "thingiverse-1520220",
+    "md5": "0adfcff3c5ac78401cb7093e073bd8d1",
+    "members": {},
+    "mtime": "1619220483",
+    "result": "archive",
+    "sha1": "dc050fd447e495d318619215a848e58be4ec2ff2",
+    "size": "53960"
+  },
+  "https://archive.org/download/thingiverse-1524187/playstation_4_controller_stand_1524187.zip": {
+    "filename": "playstation_4_controller_stand_1524187.zip",
+    "item": "thingiverse-1524187",
+    "md5": "e2d435f4c22326c5e4af0d1a14545b28",
+    "members": {},
+    "mtime": "1619222577",
+    "result": "archive",
+    "sha1": "e555eb3d12b8b376884e6c34c8ebda374e45b018",
+    "size": "1304282"
+  },
+  "https://archive.org/download/thingiverse-1529613/Play_Station_4_vertical_stand_PS4_1529613.zip": {
+    "filename": "Play_Station_4_vertical_stand_PS4_1529613.zip",
+    "item": "thingiverse-1529613",
+    "md5": "478222388df2a60da464f5803ea6ce16",
+    "members": {},
+    "mtime": "1619225180",
+    "result": "archive",
+    "sha1": "319c4ded93f1c430412e6f2f649575284c9a2141",
+    "size": "1190142"
+  },
+  "https://archive.org/download/thingiverse-1529618/playstation_4_controller__wall_holder_1529618.zip": {
+    "filename": "playstation_4_controller__wall_holder_1529618.zip",
+    "item": "thingiverse-1529618",
+    "md5": "c5fdaecf51da52bf1c83692da737692b",
+    "members": {},
+    "mtime": "1619225180",
+    "result": "archive",
+    "sha1": "3a8fe690e13247d2d7d3c26fa6e91f6343a0b859",
+    "size": "774420"
+  },
+  "https://archive.org/download/thingiverse-1535947/Journey_mask_1535947.zip": {
+    "filename": "Journey_mask_1535947.zip",
+    "item": "thingiverse-1535947",
+    "md5": "2c311b501722ad027646d62ab3f66877",
+    "members": {},
+    "mtime": "1619228489",
+    "result": "archive",
+    "sha1": "7f2787d6f9f21b670cac8410e372a78dec2d8aa0",
+    "size": "118887"
+  },
+  "https://archive.org/download/thingiverse-1538285/CALL_OF_DUTY_BLK_OPS_keychain_1538285.zip": {
+    "filename": "CALL_OF_DUTY_BLK_OPS_keychain_1538285.zip",
+    "item": "thingiverse-1538285",
+    "md5": "d1952e478fd3bcd7932b06ccc204d80d",
+    "members": {},
+    "mtime": "1619229459",
+    "result": "archive",
+    "sha1": "b243869a9246d89b6ac1d3d5a4ebfe37ae84d222",
+    "size": "177904"
+  },
+  "https://archive.org/download/thingiverse-1540886/Xbox_One_Controller_Charger___Stand_1540886.zip": {
+    "filename": "Xbox_One_Controller_Charger___Stand_1540886.zip",
+    "item": "thingiverse-1540886",
+    "md5": "7b839c0931c0c97da4323d566be975ca",
+    "members": {},
+    "mtime": "1619230645",
+    "result": "archive",
+    "sha1": "5657fb2b10475411dbe76dfa639831f2706f5f47",
+    "size": "925020"
+  },
+  "https://archive.org/download/thingiverse-1551841/CtrlDuino_1551841.zip": {
+    "filename": "CtrlDuino_1551841.zip",
+    "item": "thingiverse-1551841",
+    "md5": "b89381ee0cd9902100d141ce71940224",
+    "members": {},
+    "mtime": "1619235848",
+    "result": "archive",
+    "sha1": "18737e11016dfedd5f591f2d01f251d65e86b8a2",
+    "size": "2751515"
+  },
+  "https://archive.org/download/thingiverse-1557503/ps4_game_stand_1557503.zip": {
+    "filename": "ps4_game_stand_1557503.zip",
+    "item": "thingiverse-1557503",
+    "md5": "d798169166ca49f8091af81c8917a64a",
+    "members": {},
+    "mtime": "1619238104",
+    "result": "archive",
+    "sha1": "4f41c77beca14073b4fb1eff052ae7c4a22f17a2",
+    "size": "767424"
+  },
+  "https://archive.org/download/thingiverse-1557970/Wall_mount_for_PlayStation_and_Xbox_games_1557970.zip": {
+    "filename": "Wall_mount_for_PlayStation_and_Xbox_games_1557970.zip",
+    "item": "thingiverse-1557970",
+    "md5": "4e0098e567924eb25a6bfe0ae7f755ff",
+    "members": {},
+    "mtime": "1619238326",
+    "result": "archive",
+    "sha1": "4490061b886346404b50cfc15934fcb993fd275e",
+    "size": "257671"
+  },
+  "https://archive.org/download/thingiverse-1569883/Playstation_4_controller_stand_1569883.zip": {
+    "filename": "Playstation_4_controller_stand_1569883.zip",
+    "item": "thingiverse-1569883",
+    "md5": "cd0e8cbc50bce7aa5f1d134da6cab893",
+    "members": {},
+    "mtime": "1619242541",
+    "result": "archive",
+    "sha1": "989440553e65ec9b517ac3516cf18f9001018d5b",
+    "size": "453069"
+  },
+  "https://archive.org/download/thingiverse-1579081/Playstation_4_Snap-on_Disc_Holder_1579081.zip": {
+    "filename": "Playstation_4_Snap-on_Disc_Holder_1579081.zip",
+    "item": "thingiverse-1579081",
+    "md5": "4ba253bd71553f31028ec834eb7fecc9",
+    "members": {},
+    "mtime": "1619246465",
+    "result": "archive",
+    "sha1": "7e38e59bd6de56c42cdff2bf9e704eb991b55181",
+    "size": "203770"
+  },
+  "https://archive.org/download/thingiverse-1584831/A_model_of_a_Playstation_4_1584831.zip": {
+    "filename": "A_model_of_a_Playstation_4_1584831.zip",
+    "item": "thingiverse-1584831",
+    "md5": "1f3303a961c10eb52c9e6458cadcf753",
+    "members": {},
+    "mtime": "1615340133",
+    "result": "archive",
+    "sha1": "4181c7fcd8022e5f5c0c7f068b79965cdba3b38b",
+    "size": "38307"
+  },
+  "https://archive.org/download/thingiverse-1584834/Keychain_A_model_of_a_Playstation_4_1584834.zip": {
+    "filename": "Keychain_A_model_of_a_Playstation_4_1584834.zip",
+    "item": "thingiverse-1584834",
+    "md5": "5fee431cf349ae8a7e621947d3848065",
+    "members": {},
+    "mtime": "1619249227",
+    "result": "archive",
+    "sha1": "cb187e543930d6c1056067f6b84e99594126eca0",
+    "size": "48605"
+  },
+  "https://archive.org/download/thingiverse-1585989/PlayStation_4_controller_stand_1585989.zip": {
+    "filename": "PlayStation_4_controller_stand_1585989.zip",
+    "item": "thingiverse-1585989",
+    "md5": "266d623d6998260c509157057ea10bc8",
+    "members": {},
+    "mtime": "1615340271",
+    "result": "archive",
+    "sha1": "953673d5975bb8eda66dcd5b0591eae050aed855",
+    "size": "453023"
+  },
+  "https://archive.org/download/thingiverse-1593397/PLAYSTATION_Key_Ring_1593397.zip": {
+    "filename": "PLAYSTATION_Key_Ring_1593397.zip",
+    "item": "thingiverse-1593397",
+    "md5": "5bb651f49d1cfd2992b586bcaedd3068",
+    "members": {},
+    "mtime": "1619252534",
+    "result": "archive",
+    "sha1": "45e58fb8fb4291dc3b307a80e9bde3c678388f07",
+    "size": "3577607"
+  },
+  "https://archive.org/download/thingiverse-1607527/PS4_Trigger_button_extender_1607527.zip": {
+    "filename": "PS4_Trigger_button_extender_1607527.zip",
+    "item": "thingiverse-1607527",
+    "md5": "e12c441a3b136d557dc6860dcbfc5e43",
+    "members": {},
+    "mtime": "1619282448",
+    "result": "archive",
+    "sha1": "48d569db31e8fb69d163aca8d981330a784cb305",
+    "size": "921963"
+  },
+  "https://archive.org/download/thingiverse-1621105/PS4_USB_Caps_1621105.zip": {
+    "filename": "PS4_USB_Caps_1621105.zip",
+    "item": "thingiverse-1621105",
+    "md5": "15790eea073199591db2b76c9b9d76ac",
+    "members": {},
+    "mtime": "1619289280",
+    "result": "archive",
+    "sha1": "d4d74ab6a0b52d7ec8aa5f6c0ba0d18ffaa0d506",
+    "size": "45631"
+  },
+  "https://archive.org/download/thingiverse-1621114/FallOut_PS4_USB_Caps_1621114.zip": {
+    "filename": "FallOut_PS4_USB_Caps_1621114.zip",
+    "item": "thingiverse-1621114",
+    "md5": "bcc66f86cb98b047812dd786b81a2579",
+    "members": {},
+    "mtime": "1615352390",
+    "result": "archive",
+    "sha1": "ab65f14b7780e617e1503491af71bf19bacfe96d",
+    "size": "129977"
+  },
+  "https://archive.org/download/thingiverse-1622137/Destiny_Keychain_-_PS4_1622137.zip": {
+    "filename": "Destiny_Keychain_-_PS4_1622137.zip",
+    "item": "thingiverse-1622137",
+    "md5": "f1447e7a85244edfdfff8c509992724e",
+    "members": {},
+    "mtime": "1619289927",
+    "result": "archive",
+    "sha1": "0e8f1481031fcdeee66dd640ea296d0c127e0758",
+    "size": "486467"
+  },
+  "https://archive.org/download/thingiverse-1624052/PS4_DualShock_4_-_Smart_Clip_Samsung_Galaxy_S4_Mini__1624052.zip": {
+    "filename": "PS4_DualShock_4_-_Smart_Clip_Samsung_Galaxy_S4_Mini__1624052.zip",
+    "item": "thingiverse-1624052",
+    "md5": "bf98c21c9f5c51647b1c7182f6db1824",
+    "members": {},
+    "mtime": "1619291040",
+    "result": "archive",
+    "sha1": "bdbc72a251a7053a45cafe5fbfed25f058dc7984",
+    "size": "1199850"
+  },
+  "https://archive.org/download/thingiverse-1627532/PS4_foldable_stand_1627532.zip": {
+    "filename": "PS4_foldable_stand_1627532.zip",
+    "item": "thingiverse-1627532",
+    "md5": "070de70f545ed7b62f4a05252213942f",
+    "members": {},
+    "mtime": "1619292718",
+    "result": "archive",
+    "sha1": "20de8f3dd4cd732c8ed6e889dc056e2ee631e73c",
+    "size": "5271249"
+  },
+  "https://archive.org/download/thingiverse-1627667/Xbox_One___Wii_U___Universal_Controller_Holder_1627667.zip": {
+    "filename": "Xbox_One___Wii_U___Universal_Controller_Holder_1627667.zip",
+    "item": "thingiverse-1627667",
+    "md5": "7673bb8029de94e4736bab0749070b77",
+    "members": {},
+    "mtime": "1619292767",
+    "result": "archive",
+    "sha1": "f512b5d67083c82c568b2fb7966a7e39dd309d56",
+    "size": "530234"
+  },
+  "https://archive.org/download/thingiverse-1630874/PS4_Controller_Wall_Mount_1630874.zip": {
+    "filename": "PS4_Controller_Wall_Mount_1630874.zip",
+    "item": "thingiverse-1630874",
+    "md5": "9a84a33599f05329190388fb0f5ebff5",
+    "members": {},
+    "mtime": "1615354098",
+    "result": "archive",
+    "sha1": "0847cbaba32290888cb426ff09076a31cc5604d9",
+    "size": "475449"
+  },
+  "https://archive.org/download/thingiverse-1630933/NinjaFlex_PS4_Joystick_Extentions_1630933.zip": {
+    "filename": "NinjaFlex_PS4_Joystick_Extentions_1630933.zip",
+    "item": "thingiverse-1630933",
+    "md5": "821847b4aa425797c80bbf31465857b3",
+    "members": {},
+    "mtime": "1619443887",
+    "result": "archive",
+    "sha1": "fe8767142cd657c4884fb8a3a665607053b628ba",
+    "size": "582629"
+  },
+  "https://archive.org/download/thingiverse-1645068/Rapidly_Manufactured_Robot_League_2016_-_Team_USA_1645068.zip": {
+    "filename": "Rapidly_Manufactured_Robot_League_2016_-_Team_USA_1645068.zip",
+    "item": "thingiverse-1645068",
+    "md5": "1a467383aa63f6831b09da1e0bd2d55c",
+    "members": {},
+    "mtime": "1619451010",
+    "result": "archive",
+    "sha1": "8469708e1b32328269881d5eda042afb26299438",
+    "size": "734307"
+  },
+  "https://archive.org/download/thingiverse-1647602/PlayStation_4_gamepad_stand_with_charger_1647602.zip": {
+    "filename": "PlayStation_4_gamepad_stand_with_charger_1647602.zip",
+    "item": "thingiverse-1647602",
+    "md5": "16a841782e8b87408ee8ac5e66af3036",
+    "members": {},
+    "mtime": "1615357045",
+    "result": "archive",
+    "sha1": "128c88f42767d076de6fbeedca0cdfdba6aedb8c",
+    "size": "472919"
+  },
+  "https://archive.org/download/thingiverse-1655086/PS4_Wall_Mount_Brackets_1655086.zip": {
+    "filename": "PS4_Wall_Mount_Brackets_1655086.zip",
+    "item": "thingiverse-1655086",
+    "md5": "1087fcada263473f6c0b9062ad26f498",
+    "members": {},
+    "mtime": "1624277296",
+    "result": "archive",
+    "sha1": "51e1d1e74660ae78637c98f3b97bb5ed3d77fc05",
+    "size": "210473"
+  },
+  "https://archive.org/download/thingiverse-1664564/PS4_controller_lazy_thumb_1664564.zip": {
+    "filename": "PS4_controller_lazy_thumb_1664564.zip",
+    "item": "thingiverse-1664564",
+    "md5": "817e44e6a68f31c5f4058b2197067234",
+    "members": {},
+    "mtime": "1619461718",
+    "result": "archive",
+    "sha1": "20eafbf7717d910deb10bcf1b634a174a5eca8b0",
+    "size": "1005153"
+  },
+  "https://archive.org/download/thingiverse-1670843/Batman_Sticker_PS4_controller_Led_laser_cut_1670843.zip": {
+    "filename": "Batman_Sticker_PS4_controller_Led_laser_cut_1670843.zip",
+    "item": "thingiverse-1670843",
+    "md5": "5e4a52a3304bc8a55542a47c3e9e828e",
+    "members": {},
+    "mtime": "1619465451",
+    "result": "archive",
+    "sha1": "6c5b968af5ef34d5455763e79ea9dca75b5b8310",
+    "size": "384003"
+  },
+  "https://archive.org/download/thingiverse-1686532/Box_for_Leatherman_Squirt_PS4_1686532.zip": {
+    "filename": "Box_for_Leatherman_Squirt_PS4_1686532.zip",
+    "item": "thingiverse-1686532",
+    "md5": "67a2d1b981888c26340b321b9bdc29cc",
+    "members": {},
+    "mtime": "1619473153",
+    "result": "archive",
+    "sha1": "06cb7faf05913968a5b85fe013d5282f0cfb93a5",
+    "size": "93467"
+  },
+  "https://archive.org/download/thingiverse-1690204/PlayStation_Controller_Hook_-_Shelf_Mounted_1690204.zip": {
+    "filename": "PlayStation_Controller_Hook_-_Shelf_Mounted_1690204.zip",
+    "item": "thingiverse-1690204",
+    "md5": "0123cc1d3a1529504aa7a55e0c98d6de",
+    "members": {},
+    "mtime": "1619475261",
+    "result": "archive",
+    "sha1": "17b21118d178676e8ca723bfbf5d32a047fcf0a6",
+    "size": "1006378"
+  },
+  "https://archive.org/download/thingiverse-1697165/Universal_Ps4_Phone_Mount_1697165.zip": {
+    "filename": "Universal_Ps4_Phone_Mount_1697165.zip",
+    "item": "thingiverse-1697165",
+    "md5": "69e751c5c791b028b90236bb820d7433",
+    "members": {},
+    "mtime": "1619479073",
+    "result": "archive",
+    "sha1": "6a3a6d228169dcb7a3de3d1b4585548b22cc28d0",
+    "size": "3338434"
+  },
+  "https://archive.org/download/thingiverse-1700817/PS4_Foot_4_Better_Cooling_or_another_Box_or_what_else_1700817.zip": {
+    "filename": "PS4_Foot_4_Better_Cooling_or_another_Box_or_what_else_1700817.zip",
+    "item": "thingiverse-1700817",
+    "md5": "3c50f24f95242c95a27e5ccdb588fc1e",
+    "members": {},
+    "mtime": "1619481283",
+    "result": "archive",
+    "sha1": "6748e6dcbf1e0d8f830bec2a7f97a41cc9a14e9e",
+    "size": "730716"
   },
   "https://archive.org/download/tmnt-shredder-ps-4-mod-pack/AprilModsUP1482-CUSA30991_00-TMNTSRDOTEMUSIEA-A0102-V0100.pkg": {
     "filename": "AprilModsUP1482-CUSA30991_00-TMNTSRDOTEMUSIEA-A0102-V0100.pkg",
