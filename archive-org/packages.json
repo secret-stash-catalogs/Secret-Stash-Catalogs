@@ -369520,7 +369520,7 @@
   },
   "https://archive.org/download/ps-4-theme-pack/PS4%20Theme%20Pack.zip/PS4%20Theme%20Pack%2FApocalyptic%20Mechanic%20Robot%20Sci-Fi%20War%20in%20City%20Traffic%20-%20Dynamic%2FApocalyptic%20Mechanic%20Robot%20Sci-Fi%20War%20in%20City%20Traffic%20-%20Dynamic_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "PS4 Theme Pack.zip/PS4 Theme Pack/Apocalyptic Mechanic Robot Sci-Fi War in City Traffic - Dynamic/Apocalyptic Mechanic Robot Sci-Fi War in City Traffic - Dynamic_1.pkg",
     "item": "ps-4-theme-pack",
     "result": "failed",
@@ -369528,7 +369528,7 @@
   },
   "https://archive.org/download/ps-4-theme-pack/PS4%20Theme%20Pack.zip/PS4%20Theme%20Pack%2FApocalyptic%20Mechanic%20Robot%20Sci-Fi%20War%20in%20City%20Traffic%20-%20Dynamic%2FApocalyptic%20Mechanic%20Robot%20Sci-Fi%20War%20in%20City%20Traffic%20-%20Dynamic_2.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "PS4 Theme Pack.zip/PS4 Theme Pack/Apocalyptic Mechanic Robot Sci-Fi War in City Traffic - Dynamic/Apocalyptic Mechanic Robot Sci-Fi War in City Traffic - Dynamic_2.pkg",
     "item": "ps-4-theme-pack",
     "result": "failed",
@@ -448937,7 +448937,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/%5BCUSA18008%5D%5BResident%20Evil%20Village%5D%5BPatch%5D%5B1.14%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil Village [CUSA18008] [1.13] [+5 DLC].rar/[CUSA18008][Resident Evil Village][Patch][1.14].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -448945,7 +448945,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/%5BCUSA18008%5D%5BStreet%20Wolf%20Outfit%5D%5BGame%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil Village [CUSA18008] [1.13] [+5 DLC].rar/[CUSA18008][Street Wolf Outfit][Game][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -449023,7 +449023,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/DLC%2F%5BCUSA18008%5D%5BSurvival%20Resource%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil Village [CUSA18008] [1.13] [+5 DLC].rar/DLC/[CUSA18008][Survival Resource Pack][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -449031,15 +449031,15 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/DLC%2F%5BCUSA18008%5D%5BTrauma%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Resident Evil Village [CUSA18008] [1.13] [+5 DLC].rar/DLC/[CUSA18008][Trauma Pack][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
     "size": 105447424
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Resident%20Evil%20Village%20%5BCUSA18008%5D%20%5B1.13%5D%20%5B%2B5%20DLC%5D.rar/DLC%2F%5BCUSA18008%5D%5BWinters%27%20Expansion%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 1,
+    "error": "The read operation timed out",
+    "failures": 2,
     "filename": "Resident Evil Village [CUSA18008] [1.13] [+5 DLC].rar/DLC/[CUSA18008][Winters' Expansion][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -449119,7 +449119,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Rise%20of%20the%20Tomb%20Raider%20%5BCUSA05794%5D%20%5B1.06%5D.rar/%5BCUSA05794%5D%5BRise%20of%20the%20Tomb%20Raider%5D%5BPatch%5D%5B1.06%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Rise of the Tomb Raider [CUSA05794] [1.06].rar/[CUSA05794][Rise of the Tomb Raider][Patch][1.06].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -449414,8 +449414,8 @@
     "title_id": "CUSA02509"
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Saint%20Seiya%20Soldiers%20Soul%20%5BCUSA02509%5D%20%5B1.02%5D.rar/%5BCUSA02509%5D%5BSaint%20Seiya%20-%20Soldiers%27%20Soul%5D%5BPatch%5D%5B1.02%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Saint Seiya Soldiers Soul [CUSA02509] [1.02].rar/[CUSA02509][Saint Seiya - Soldiers' Soul][Patch][1.02].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -449495,7 +449495,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sekiro%20Shadows%20Die%20Twice%20%5BCUSA13801%5D%20%5B1.06%5D.rar/%5BCUSA13801%5D%5BSekiro%E2%84%A2%20-%20Shadows%20Die%20Twice%5D%5BPatch%5D%5B1.06%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sekiro Shadows Die Twice [CUSA13801] [1.06].rar/[CUSA13801][Sekiro™ - Shadows Die Twice][Patch][1.06].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -449769,8 +449769,8 @@
     "title_id": "CUSA08034"
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Shadow%20of%20the%20Colossus%20%5BCUSA08034%5D%20%5B1.00%5D%20%5B%2B6%20DLC%5D.rar/DLC%2F%5BCUSA08034%5D%5BSpotted%20Steed%5D%5BAddon%5D%5B%5D_1_1.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Shadow of the Colossus [CUSA08034] [1.00] [+6 DLC].rar/DLC/[CUSA08034][Spotted Steed][Addon][]_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -449851,8 +449851,8 @@
     "title_id": "CUSA10872"
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Shadow%20of%20the%20Tomb%20Raider%20%5BCUSA10872%5D%20%5B2.01%5D%20%5B%2B1%20DLC%5D.rar/%5BCUSA10872%5D%5BShadow%20of%20the%20Tomb%20Raider%5D%5BPatch%5D%5B2.01%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Shadow of the Tomb Raider [CUSA10872] [2.01] [+1 DLC].rar/[CUSA10872][Shadow of the Tomb Raider][Patch][2.01].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450081,7 +450081,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part1.rar/%5BCUSA44067%5D%5BSniper%20Elite%20-%20Resistance%5D%5BPatch%5D%5B1.09%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part1.rar/[CUSA44067][Sniper Elite - Resistance][Patch][1.09].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450202,7 +450202,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part2.rar/%5BCUSA44067%5D%5BSniper%20Elite%20-%20Resistance%5D%5BPatch%5D%5B1.09%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part2.rar/[CUSA44067][Sniper Elite - Resistance][Patch][1.09].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450315,7 +450315,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part2.rar/DLC%2F%5BCUSA44067%5D%5BSniper%20Elite%20Resistance%20-%20Striking%20Range%20Mission%2C%20Weapons%20and%20Skins%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part2.rar/DLC/[CUSA44067][Sniper Elite Resistance - Striking Range Mission, Weapons and Skins Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450323,15 +450323,15 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part2.rar/DLC%2F%5BCUSA44067%5D%5BSniper%20Elite%20Resistance%20-%20Target%20F%C3%BChrer%20-%20LIGHTS%2C%20CAMERA%2C%20ACHTUNG%21%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part2.rar/DLC/[CUSA44067][Sniper Elite Resistance - Target Führer - LIGHTS, CAMERA, ACHTUNG!][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
     "size": 1679753216
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part2.rar/DLC%2F%5BCUSA44067%5D%5BSniper%20Elite%20Resistance%20-%20Vercors%20Vendetta%20Mission%20and%20Weapons%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 1,
+    "error": "The read operation timed out",
+    "failures": 2,
     "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part2.rar/DLC/[CUSA44067][Sniper Elite Resistance - Vercors Vendetta Mission and Weapons Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450339,7 +450339,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Elite%20Resistance%20%5BCUSA44067%5D%20%5B1.09%5D%20%5B%2B9%20DLC%5D.part2.rar/DLC%2F%5BCUSA44067%5D%5BSniper%20Elite%20Resistance%20-%20Wrath%20of%20the%20Resistance%20Weapon%20and%20Skins%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 1,
+    "failures": 2,
     "filename": "Sniper Elite Resistance [CUSA44067] [1.09] [+9 DLC].part2.rar/DLC/[CUSA44067][Sniper Elite Resistance - Wrath of the Resistance Weapon and Skins Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450443,8 +450443,8 @@
     "title_id": "CUSA04868"
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part1.rar/%5BCUSA04868%5D%5BSniper%20Ghost%20Warrior%203%5D%5BPatch%5D%5B1.09%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 1,
+    "error": "The read operation timed out",
+    "failures": 2,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part1.rar/[CUSA04868][Sniper Ghost Warrior 3][Patch][1.09].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450627,7 +450627,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part1.rar/DLC%2F%5BCUSA04868%5D%5BSniper%20Ghost%20Warrior%203%20The%20Sabotage%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part1.rar/DLC/[CUSA04868][Sniper Ghost Warrior 3 The Sabotage][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450685,8 +450685,8 @@
     "size": "10592394174"
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/%5BCUSA04868%5D%5BSniper%20Ghost%20Warrior%203%5D%5BPatch%5D%5B1.09%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 1,
+    "error": "The read operation timed out",
+    "failures": 2,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/[CUSA04868][Sniper Ghost Warrior 3][Patch][1.09].pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450799,7 +450799,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Africa%20Tech%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Africa Tech][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450807,15 +450807,15 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Copperhead%20Snake%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Copperhead Snake][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
     "size": 1048576
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Death%20Pool%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
-    "error": "The read operation timed out",
-    "failures": 1,
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 2,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Death Pool][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
@@ -450823,8 +450823,24 @@
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Grass%20Wave%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 1,
+    "failures": 2,
     "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Grass Wave][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Hexagon%20Ice%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 1,
+    "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Hexagon Ice][Addon][]_1_1_1.pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 1048576
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%203%20%5BCUSA04868%5D%20%5B1.09%5D%20%5B%2B15%20DLC%5D.part2.rar/DLC%2F%5BCUSA04868%5D%5BWeapon%20skin%20Unicamo%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
+    "error": "HTTP Error 503: Service Unavailable",
+    "failures": 1,
+    "filename": "Sniper Ghost Warrior 3 [CUSA04868] [1.09] [+15 DLC].part2.rar/DLC/[CUSA04868][Weapon skin Unicamo][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection-9.00-part004",
     "result": "failed",
     "size": 1048576
@@ -450963,6 +450979,14 @@
     "system_firmware": "8.00",
     "title_id": "CUSA20373"
   },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sniper%20Ghost%20Warrior%20Contracts%202%20%5BCUSA20373%5D%20%5B1.05%5D.rar/%5BCUSA20373%5D%5BSniper%20Ghost%20Warrior%20Contracts%202%5D%5BPatch%5D%5B1.05%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Sniper Ghost Warrior Contracts 2 [CUSA20373] [1.05].rar/[CUSA20373][Sniper Ghost Warrior Contracts 2][Patch][1.05].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 6762725376
+  },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sonic%20Racing%20CrossWorlds%20%5BCUSA35016%5D%20%5B1.12%5D.rar": {
     "filename": "Sonic Racing CrossWorlds [CUSA35016] [1.12].rar",
     "item": "ps4-fpkg-collection-9.00-part004",
@@ -451039,6 +451063,14 @@
     "status": "cataloged",
     "system_firmware": "12.00",
     "title_id": "CUSA35016"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/Sonic%20Racing%20CrossWorlds%20%5BCUSA35016%5D%20%5B1.12%5D.rar/%5BCUSA35016%5D%5BSonic%20Racing%20-%20CrossWorlds%5D%5BPatch%5D%5B1.12%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "Sonic Racing CrossWorlds [CUSA35016] [1.12].rar/[CUSA35016][Sonic Racing - CrossWorlds][Patch][1.12].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 13265731584
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/The%20Callisto%20Protocol%20%5BCUSA27372%5D%20%5B1.26%5D%20%5B%2B8%20DLC%5D.part1.rar": {
     "filename": "The Callisto Protocol [CUSA27372] [1.26] [+8 DLC].part1.rar",
@@ -451167,6 +451199,14 @@
     "status": "cataloged",
     "system_firmware": "9.00",
     "title_id": "CUSA27372"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/The%20Callisto%20Protocol%20%5BCUSA27372%5D%20%5B1.26%5D%20%5B%2B8%20DLC%5D.part1.rar/%5BCUSA27372%5D%5BThe%20Callisto%20Protocol%E2%84%A2%5D%5BPatch%5D%5B1.26%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "The Callisto Protocol [CUSA27372] [1.26] [+8 DLC].part1.rar/[CUSA27372][The Callisto Protocol™][Patch][1.26].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 33067958272
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/The%20Callisto%20Protocol%20%5BCUSA27372%5D%20%5B1.26%5D%20%5B%2B8%20DLC%5D.part1.rar/DLC%2F%5BCUSA27372%5D%5BContraband%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "archive": "The Callisto Protocol [CUSA27372] [1.26] [+8 DLC].part1.rar",
@@ -451431,6 +451471,14 @@
     "result": "archive",
     "sha1": "3ec447b9eb3d011d7a22f2b8cfb1580fb483fe90",
     "size": "10514568510"
+  },
+  "https://archive.org/download/ps4-fpkg-collection-9.00-part004/The%20Callisto%20Protocol%20%5BCUSA27372%5D%20%5B1.26%5D%20%5B%2B8%20DLC%5D.part2.rar/%5BCUSA27372%5D%5BThe%20Callisto%20Protocol%E2%84%A2%5D%5BPatch%5D%5B1.26%5D.pkg": {
+    "error": "The read operation timed out",
+    "failures": 1,
+    "filename": "The Callisto Protocol [CUSA27372] [1.26] [+8 DLC].part2.rar/[CUSA27372][The Callisto Protocol™][Patch][1.26].pkg",
+    "item": "ps4-fpkg-collection-9.00-part004",
+    "result": "failed",
+    "size": 33067958272
   },
   "https://archive.org/download/ps4-fpkg-collection-9.00-part004/The%20Callisto%20Protocol%20%5BCUSA27372%5D%20%5B1.26%5D%20%5B%2B8%20DLC%5D.part2.rar/DLC%2F%5BCUSA27372%5D%5BUJC%20Chapel%20Skin%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "archive": "The Callisto Protocol [CUSA27372] [1.26] [+8 DLC].part2.rar",
@@ -501374,7 +501422,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/A%20Plague%20Tale%20Innocence%20%5BCUSA10812%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D.rar/A%20Plague%20Tale%20Innocence%20%5BCUSA10812%5D%20%5B1.09%5D%20%5B%2B1%20DLC%5D%2F%5BCUSA10812%5D%5BA%20Plague%20Tale%20-%20Innocence%5D%5BPatch%5D%5B1.09%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "A Plague Tale Innocence [CUSA10812] [1.09] [+1 DLC].rar/A Plague Tale Innocence [CUSA10812] [1.09] [+1 DLC]/[CUSA10812][A Plague Tale - Innocence][Patch][1.09].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -501491,7 +501539,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Alan%20Wake%20Remastered%20%5BCUSA24652%5D%20%5B1.03%5D.part1.rar/Alan%20Wake%20Remastered%20%5BCUSA24652%5D%20%5B1.03%5D%2F%5BCUSA24652%5D%5BAlan%20Wake%20Remastered%5D%5BPatch%5D%5B1.03%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Alan Wake Remastered [CUSA24652] [1.03].part1.rar/Alan Wake Remastered [CUSA24652] [1.03]/[CUSA24652][Alan Wake Remastered][Patch][1.03].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -501514,7 +501562,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Alan%20Wake%20Remastered%20%5BCUSA24652%5D%20%5B1.03%5D.part2.rar/Alan%20Wake%20Remastered%20%5BCUSA24652%5D%20%5B1.03%5D%2F%5BCUSA24652%5D%5BAlan%20Wake%20Remastered%5D%5BPatch%5D%5B1.03%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Alan Wake Remastered [CUSA24652] [1.03].part2.rar/Alan Wake Remastered [CUSA24652] [1.03]/[CUSA24652][Alan Wake Remastered][Patch][1.03].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -501629,7 +501677,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Assassins%20Creed%20Origins%20%5BCUSA05625%5D%20%5B1.44%5D%20%5B%2B11%20DLC%5D.rar/%5BCUSA05625%5D%5BAssassin%27s%20Creed%C2%AE%20Origins%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Assassins Creed Origins [CUSA05625] [1.44] [+11 DLC].rar/[CUSA05625][Assassin's Creed® Origins][Game][1.00].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -501637,7 +501685,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Assassins%20Creed%20Origins%20%5BCUSA05625%5D%20%5B1.44%5D%20%5B%2B11%20DLC%5D.rar/%5BCUSA05625%5D%5BAssassin%27s%20Creed%C2%AE%20Origins%5D%5BPatch%5D%5B1.44%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Assassins Creed Origins [CUSA05625] [1.44] [+11 DLC].rar/[CUSA05625][Assassin's Creed® Origins][Patch][1.44].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -502095,7 +502143,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Assassins%20Creed%20Origins%20%5BCUSA05625%5D%20%5B1.44%5D%20%5B%2B11%20DLC%5D.rar/DLC%2F%5BCUSA05625%5D%5BAssassin%27s%20Creed%C2%AE%20Origins%20The%20Hidden%20Ones%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Assassins Creed Origins [CUSA05625] [1.44] [+11 DLC].rar/DLC/[CUSA05625][Assassin's Creed® Origins The Hidden Ones][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -502103,7 +502151,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Assassins%20Creed%20Origins%20%5BCUSA05625%5D%20%5B1.44%5D%20%5B%2B11%20DLC%5D.rar/DLC%2F%5BCUSA05625%5D%5BAssassin%E2%80%99s%20Creed%C2%AE%20Origins%20Spanish%20Audio%20Pack%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Assassins Creed Origins [CUSA05625] [1.44] [+11 DLC].rar/DLC/[CUSA05625][Assassin’s Creed® Origins Spanish Audio Pack][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -502771,7 +502819,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Assassins%20Creed%20Valhalla%20%5BCUSA18522%5D%20%5B7.20%5D%20%5B%2B15%20DLC%5D.part1.rar/DLC%2F%5BCUSA18522%5D%5BAssassin%27s%20Creed%20Valhalla%20-%20Season%20Pass%20Mission%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Assassins Creed Valhalla [CUSA18522] [7.20] [+15 DLC].part1.rar/DLC/[CUSA18522][Assassin's Creed Valhalla - Season Pass Mission][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -503450,7 +503498,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Assassins%20Creed%20Valhalla%20%5BCUSA18522%5D%20%5B7.20%5D%20%5B%2B15%20DLC%5D.part3.rar/DLC%2F%5BCUSA18522%5D%5BThe%20Way%20of%20the%20Berserker%20Quest%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Assassins Creed Valhalla [CUSA18522] [7.20] [+15 DLC].part3.rar/DLC/[CUSA18522][The Way of the Berserker Quest][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -503458,7 +503506,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Assassins%20Creed%20Valhalla%20%5BCUSA18522%5D%20%5B7.20%5D%20%5B%2B15%20DLC%5D.part3.rar/DLC%2F%5BCUSA18522%5D%5BWrath%20of%20the%20Druids%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Assassins Creed Valhalla [CUSA18522] [7.20] [+15 DLC].part3.rar/DLC/[CUSA18522][Wrath of the Druids][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -503584,7 +503632,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Atomic%20Heart%20%5BCUSA37321%5D%20%5B1.29%5D%20%5B%2B7%20DLC%5D.rar/%5BCUSA37321%5D%5BAtomicHeart%5D%5BPatch%5D%5B1.29%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Atomic Heart [CUSA37321] [1.29] [+7 DLC].rar/[CUSA37321][AtomicHeart][Patch][1.29].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -503947,7 +503995,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/BLEACH%20Rebirth%20of%20Souls%20%5BCUSA25090%5D%20%5B1.04%5D%20%5B%2B9%20DLC%5D.rar/%5BCUSA25090%5D%5BBLEACH%20Rebirth%20of%20Souls%5D%5BPatch%5D%5B1.04%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "BLEACH Rebirth of Souls [CUSA25090] [1.04] [+9 DLC].rar/[CUSA25090][BLEACH Rebirth of Souls][Patch][1.04].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504025,7 +504073,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/BLEACH%20Rebirth%20of%20Souls%20%5BCUSA25090%5D%20%5B1.04%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA25090%5D%5BRebirth%20of%20Souls%20Costume%20Set%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "BLEACH Rebirth of Souls [CUSA25090] [1.04] [+9 DLC].rar/DLC/[CUSA25090][Rebirth of Souls Costume Set][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504033,7 +504081,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/BLEACH%20Rebirth%20of%20Souls%20%5BCUSA25090%5D%20%5B1.04%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA25090%5D%5BSeason%20Pass%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "BLEACH Rebirth of Souls [CUSA25090] [1.04] [+9 DLC].rar/DLC/[CUSA25090][Season Pass][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504041,7 +504089,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/BLEACH%20Rebirth%20of%20Souls%20%5BCUSA25090%5D%20%5B1.04%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA25090%5D%5BThousand-Year%20Blood%20War%20Costume%20Set%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "BLEACH Rebirth of Souls [CUSA25090] [1.04] [+9 DLC].rar/DLC/[CUSA25090][Thousand-Year Blood War Costume Set][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504049,7 +504097,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/BLEACH%20Rebirth%20of%20Souls%20%5BCUSA25090%5D%20%5B1.04%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA25090%5D%5BThousand-Year%20Blood%20War%20Toshiro%20Hitsugaya%20%26%20Yoruichi%20Shihoin%20Costume%20Set%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "BLEACH Rebirth of Souls [CUSA25090] [1.04] [+9 DLC].rar/DLC/[CUSA25090][Thousand-Year Blood War Toshiro Hitsugaya & Yoruichi Shihoin Costume Set][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504057,7 +504105,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/BLEACH%20Rebirth%20of%20Souls%20%5BCUSA25090%5D%20%5B1.04%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA25090%5D%5BTwo-Type%20Soul%20Crystal%20Set%201%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "BLEACH Rebirth of Souls [CUSA25090] [1.04] [+9 DLC].rar/DLC/[CUSA25090][Two-Type Soul Crystal Set 1][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504065,7 +504113,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/BLEACH%20Rebirth%20of%20Souls%20%5BCUSA25090%5D%20%5B1.04%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA25090%5D%5BTwo-Type%20Soul%20Crystal%20Set%202%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "BLEACH Rebirth of Souls [CUSA25090] [1.04] [+9 DLC].rar/DLC/[CUSA25090][Two-Type Soul Crystal Set 2][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504073,7 +504121,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/BLEACH%20Rebirth%20of%20Souls%20%5BCUSA25090%5D%20%5B1.04%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA25090%5D%5BTwo-Type%20Soul%20Crystal%20Set%203%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "BLEACH Rebirth of Souls [CUSA25090] [1.04] [+9 DLC].rar/DLC/[CUSA25090][Two-Type Soul Crystal Set 3][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504158,7 +504206,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Battlefield%201%20%5BCUSA02429%5D%20%5B1.27%5D.part1.rar/%5BCUSA02429%5D%5BBattlefield%E2%84%A2%201%5D%5BPatch%5D%5B1.27%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Battlefield 1 [CUSA02429] [1.27].part1.rar/[CUSA02429][Battlefield™ 1][Patch][1.27].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504181,7 +504229,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Battlefield%201%20%5BCUSA02429%5D%20%5B1.27%5D.part2.rar/%5BCUSA02429%5D%5BBattlefield%E2%84%A2%201%5D%5BPatch%5D%5B1.27%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Battlefield 1 [CUSA02429] [1.27].part2.rar/[CUSA02429][Battlefield™ 1][Patch][1.27].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504305,7 +504353,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Battlefield%20V%20%5BCUSA08724%5D%20%5B1.33%5D%20%5B%2B9%20DLC%5D.part1.rar/%5BCUSA08724%5D%5BBattlefield%E2%84%A2%20V%5D%5BPatch%5D%5B1.33%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Battlefield V [CUSA08724] [1.33] [+9 DLC].part1.rar/[CUSA08724][Battlefield™ V][Patch][1.33].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504313,7 +504361,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Battlefield%20V%20%5BCUSA08724%5D%20%5B1.33%5D%20%5B%2B9%20DLC%5D.part1.rar/DLC%2F%5BCUSA08724%5D%5BBattlefield%20V%20Battlefield%20Currency%201050%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Battlefield V [CUSA08724] [1.33] [+9 DLC].part1.rar/DLC/[CUSA08724][Battlefield V Battlefield Currency 1050][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504321,7 +504369,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Battlefield%20V%20%5BCUSA08724%5D%20%5B1.33%5D%20%5B%2B9%20DLC%5D.part1.rar/DLC%2F%5BCUSA08724%5D%5BBattlefield%20V%20Battlefield%20Currency%2012500%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Battlefield V [CUSA08724] [1.33] [+9 DLC].part1.rar/DLC/[CUSA08724][Battlefield V Battlefield Currency 12500][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504329,7 +504377,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Battlefield%20V%20%5BCUSA08724%5D%20%5B1.33%5D%20%5B%2B9%20DLC%5D.part1.rar/DLC%2F%5BCUSA08724%5D%5BBattlefield%20V%20Battlefield%20Currency%202200%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Battlefield V [CUSA08724] [1.33] [+9 DLC].part1.rar/DLC/[CUSA08724][Battlefield V Battlefield Currency 2200][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504337,7 +504385,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Battlefield%20V%20%5BCUSA08724%5D%20%5B1.33%5D%20%5B%2B9%20DLC%5D.part1.rar/DLC%2F%5BCUSA08724%5D%5BBattlefield%20V%20Battlefield%20Currency%203500%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Battlefield V [CUSA08724] [1.33] [+9 DLC].part1.rar/DLC/[CUSA08724][Battlefield V Battlefield Currency 3500][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504345,7 +504393,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Battlefield%20V%20%5BCUSA08724%5D%20%5B1.33%5D%20%5B%2B9%20DLC%5D.part1.rar/DLC%2F%5BCUSA08724%5D%5BBattlefield%20V%20Battlefield%20Currency%20500%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Battlefield V [CUSA08724] [1.33] [+9 DLC].part1.rar/DLC/[CUSA08724][Battlefield V Battlefield Currency 500][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504353,7 +504401,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Battlefield%20V%20%5BCUSA08724%5D%20%5B1.33%5D%20%5B%2B9%20DLC%5D.part1.rar/DLC%2F%5BCUSA08724%5D%5BBattlefield%20V%20Battlefield%20Currency%206000%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 503: Service Unavailable",
-    "failures": 2,
+    "failures": 3,
     "filename": "Battlefield V [CUSA08724] [1.33] [+9 DLC].part1.rar/DLC/[CUSA08724][Battlefield V Battlefield Currency 6000][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504481,7 +504529,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Battlefield%20V%20%5BCUSA08724%5D%20%5B1.33%5D%20%5B%2B9%20DLC%5D.part2.rar/%5BCUSA08724%5D%5BBattlefield%E2%84%A2%20V%5D%5BPatch%5D%5B1.33%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Battlefield V [CUSA08724] [1.33] [+9 DLC].part2.rar/[CUSA08724][Battlefield™ V][Patch][1.33].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504563,7 +504611,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Bloodborne%20%5BCUSA03173%5D%20%5B1.09%5D.rar/%5BCUSA03173%5D%5BBloodborne%E2%84%A2%5D%5BPatch%5D%5B1.09%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Bloodborne [CUSA03173] [1.09].rar/[CUSA03173][Bloodborne™][Patch][1.09].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504643,7 +504691,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Cthulhu%20%5BCUSA04850%5D%20%5B1.07%5D.rar/%5BCUSA04850%5D%5BCall%20of%20Cthulhu%5D%5BPatch%5D%5B1.07%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Cthulhu [CUSA04850] [1.07].rar/[CUSA04850][Call of Cthulhu][Patch][1.07].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504717,7 +504765,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part1.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20-%20Campaign%202%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part1.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War - Campaign 2][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504725,7 +504773,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part1.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20-%20Campaign%203%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part1.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War - Campaign 3][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504733,7 +504781,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part1.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20-%20Dead%20Ops%20Arcade%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part1.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War - Dead Ops Arcade Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504741,7 +504789,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part1.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20-%20Multiplayer%20Base%20Install%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part1.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War - Multiplayer Base Install][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504816,7 +504864,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%5D%5BGame%5D%5B1.00%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/[CUSA15010][Call of Duty® - Black Ops Cold War][Game][1.00].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504824,7 +504872,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%5D%5BPatch%5D%5B1.41%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/[CUSA15010][Call of Duty® - Black Ops Cold War][Patch][1.41].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504832,7 +504880,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20-%20Multiplayer%20Base%20Install%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War - Multiplayer Base Install][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504874,8 +504922,8 @@
     "title_id": "CUSA15010"
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20Content%201%20License%5D%5BAddon%5D%5B%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War Content 1 License][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504883,7 +504931,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20Content%202%20License%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War Content 2 License][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504891,7 +504939,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20Content%203%20License%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War Content 3 License][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504899,7 +504947,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20Content%204%20License%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War Content 4 License][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504907,7 +504955,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20Content%205%20License%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War Content 5 License][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504915,39 +504963,39 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20Content%206%20License%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War Content 6 License][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 1048576
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20Content%207%20License%5D%5BAddon%5D%5B%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War Content 7 License][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 1048576
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20Multiplayer%20License%5D%5BAddon%5D%5B%5D.pkg": {
-    "error": "The read operation timed out",
-    "failures": 2,
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War Multiplayer License][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 1048576
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20Single%20Player%20License%5D%5BAddon%5D%5B%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War Single Player License][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 1048576
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part2.rar/DLC%2F%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%20Zombies%20License%5D%5BAddon%5D%5B%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part2.rar/DLC/[CUSA15010][Call of Duty® - Black Ops Cold War Zombies License][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504970,7 +505018,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part3.rar/%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%5D%5BPatch%5D%5B1.41%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part3.rar/[CUSA15010][Call of Duty® - Black Ops Cold War][Patch][1.41].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -504993,7 +505041,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Call%20of%20Duty%20Black%20Ops%20Cold%20War%20%5BCUSA15010%5D%20%5B1.41%5D%20%5B%2B16%20DLC%5D.part4.rar/%5BCUSA15010%5D%5BCall%20of%20Duty%C2%AE%20-%20Black%20Ops%20Cold%20War%5D%5BPatch%5D%5B1.41%5D.pkg": {
     "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "failures": 3,
     "filename": "Call of Duty Black Ops Cold War [CUSA15010] [1.41] [+16 DLC].part4.rar/[CUSA15010][Call of Duty® - Black Ops Cold War][Patch][1.41].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -505116,8 +505164,8 @@
     "title_id": "CUSA11461"
   },
   "https://archive.org/download/ps4-fpkg-collection/Control%20%5BCUSA11461%5D%20%5B1.12%5D%20%5B%2B9%20DLC%5D.rar/%5BCUSA11461%5D%5BControl%5D%5BPatch%5D%5B1.12%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Control [CUSA11461] [1.12] [+9 DLC].rar/[CUSA11461][Control][Patch][1.12].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -505195,7 +505243,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Control%20%5BCUSA11461%5D%20%5B1.12%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA11461%5D%5BCrafting%20Resources%20Pack%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Control [CUSA11461] [1.12] [+9 DLC].rar/DLC/[CUSA11461][Crafting Resources Pack][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -505203,47 +505251,47 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Control%20%5BCUSA11461%5D%20%5B1.12%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA11461%5D%5BExclusive%20Side%20Mission%20Isolation%5D%5BAddon%5D%5B%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Control [CUSA11461] [1.12] [+9 DLC].rar/DLC/[CUSA11461][Exclusive Side Mission Isolation][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 1048576
   },
   "https://archive.org/download/ps4-fpkg-collection/Control%20%5BCUSA11461%5D%20%5B1.12%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA11461%5D%5BRare%20Player%20Mod%5D%5BAddon%5D%5B%5D.pkg": {
-    "error": "The read operation timed out",
-    "failures": 2,
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 3,
     "filename": "Control [CUSA11461] [1.12] [+9 DLC].rar/DLC/[CUSA11461][Rare Player Mod][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 1048576
   },
   "https://archive.org/download/ps4-fpkg-collection/Control%20%5BCUSA11461%5D%20%5B1.12%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA11461%5D%5BRare%20Service%20Weapon%20Mod%5D%5BAddon%5D%5B%5D.pkg": {
-    "error": "The read operation timed out",
-    "failures": 2,
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 3,
     "filename": "Control [CUSA11461] [1.12] [+9 DLC].rar/DLC/[CUSA11461][Rare Service Weapon Mod][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 1048576
   },
   "https://archive.org/download/ps4-fpkg-collection/Control%20%5BCUSA11461%5D%20%5B1.12%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA11461%5D%5BTactical%20Response%20Gear%5D%5BAddon%5D%5B%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Control [CUSA11461] [1.12] [+9 DLC].rar/DLC/[CUSA11461][Tactical Response Gear][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 1048576
   },
   "https://archive.org/download/ps4-fpkg-collection/Control%20%5BCUSA11461%5D%20%5B1.12%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA11461%5D%5BThe%20Foundation%5D%5BAddon%5D%5B%5D.pkg": {
-    "error": "The read operation timed out",
-    "failures": 2,
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 3,
     "filename": "Control [CUSA11461] [1.12] [+9 DLC].rar/DLC/[CUSA11461][The Foundation][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 1048576
   },
   "https://archive.org/download/ps4-fpkg-collection/Control%20%5BCUSA11461%5D%20%5B1.12%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA11461%5D%5BUrban%20Response%20Gear%5D%5BAddon%5D%5B%5D.pkg": {
-    "error": "The read operation timed out",
-    "failures": 2,
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 3,
     "filename": "Control [CUSA11461] [1.12] [+9 DLC].rar/DLC/[CUSA11461][Urban Response Gear][Addon][].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -505333,7 +505381,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Crash%20Team%20Racing%20Nitro-Fueled%20%5BCUSA13795%5D%20%5B1.21%5D%20%5B%2B3%20DLC%5D.rar/%5BCUSA13795%5D%5BCrash%E2%84%A2%20Team%20Racing%20Nitro-Fueled%5D%5BPatch%5D%5B1.21%5D.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "Crash Team Racing Nitro-Fueled [CUSA13795] [1.21] [+3 DLC].rar/[CUSA13795][Crash™ Team Racing Nitro-Fueled][Patch][1.21].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -505652,8 +505700,8 @@
     "title_id": "CUSA07439"
   },
   "https://archive.org/download/ps4-fpkg-collection/DARK%20SOULS%20III%20The%20Fire%20Fades%20Edition%20%5BCUSA07439%5D%20%5B1.03%5D.rar/%5BCUSA07439%5D%5BDARK%20SOULS%E2%84%A2%20III%20-%20The%20Fire%20Fades%E2%84%A2%20Edition%5D%5BPatch%5D%5B1.03%5D.pkg": {
-    "error": "The read operation timed out",
-    "failures": 2,
+    "error": "HTTP Error 502: Bad Gateway",
+    "failures": 3,
     "filename": "DARK SOULS III The Fire Fades Edition [CUSA07439] [1.03].rar/[CUSA07439][DARK SOULS™ III - The Fire Fades™ Edition][Patch][1.03].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -505777,7 +505825,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/DAYS%20GONE%20%5BCUSA08966%5D%20%5B1.00%5D%20%5B%2B2%20DLC%5D.rar/DLC%2F%5BCUSA08966%5D%5BPre-Order%20Bonuses%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "failures": 3,
     "filename": "DAYS GONE [CUSA08966] [1.00] [+2 DLC].rar/DLC/[CUSA08966][Pre-Order Bonuses][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -505892,7 +505940,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/DEATH%20STRANDING%20%5BCUSA11260%5D%20%5B1.13%5D%20%5B%2B9%20DLC%5D.rar/%5BCUSA11260%5D%5BDEATH%20STRANDING%5D%5BPatch%5D%5B1.13%5D.pkg": {
     "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "failures": 3,
     "filename": "DEATH STRANDING [CUSA11260] [1.13] [+9 DLC].rar/[CUSA11260][DEATH STRANDING][Patch][1.13].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -506144,8 +506192,8 @@
     "title_id": "CUSA11260"
   },
   "https://archive.org/download/ps4-fpkg-collection/DEATH%20STRANDING%20%5BCUSA11260%5D%20%5B1.13%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA11260%5D%5BPower%20Skeleton%20-%20Gold%20%28Lv.%201%29%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "DEATH STRANDING [CUSA11260] [1.13] [+9 DLC].rar/DLC/[CUSA11260][Power Skeleton - Gold (Lv. 1)][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -506153,7 +506201,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/DEATH%20STRANDING%20%5BCUSA11260%5D%20%5B1.13%5D%20%5B%2B9%20DLC%5D.rar/DLC%2F%5BCUSA11260%5D%5BSpeed%20Skeleton%20-%20Gold%20%28Lv.%201%29%5D%5BAddon%5D%5B%5D_1_1_1.pkg": {
     "error": "The read operation timed out",
-    "failures": 2,
+    "failures": 3,
     "filename": "DEATH STRANDING [CUSA11260] [1.13] [+9 DLC].rar/DLC/[CUSA11260][Speed Skeleton - Gold (Lv. 1)][Addon][]_1_1_1.pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -506365,7 +506413,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/%5BCUSA33388%5D%5BResident%20Evil%204%5D%5BPatch%5D%5B1.12%5D.pkg": {
     "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/[CUSA33388][Resident Evil 4][Patch][1.12].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -506793,23 +506841,23 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BSeparate%20Ways%5D%5BAddon%5D.pkg": {
     "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Separate Ways][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 6979977216
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BThe%20Mercenaries%5D%5BAddon%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][The Mercenaries][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
     "size": 1048576
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BTreasure%20Map%20-%20Expansion%5D%5BAddon%5D.pkg": {
-    "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "error": "The read operation timed out",
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Treasure Map - Expansion][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
@@ -506817,7 +506865,7 @@
   },
   "https://archive.org/download/ps4-fpkg-collection/Resident%20Evil%204%20%5BCUSA33388%5D%20%5B1.12%5D%20%5B%2B26%20DLC%5D.rar/DLC%2F%5BCUSA33388%5D%5BWeapon%20Exclusive%20Upgrade%20Ticket%20x1%20%28A%29%5D%5BAddon%5D.pkg": {
     "error": "HTTP Error 502: Bad Gateway",
-    "failures": 2,
+    "failures": 3,
     "filename": "Resident Evil 4 [CUSA33388] [1.12] [+26 DLC].rar/DLC/[CUSA33388][Weapon Exclusive Upgrade Ticket x1 (A)][Addon].pkg",
     "item": "ps4-fpkg-collection",
     "result": "failed",
