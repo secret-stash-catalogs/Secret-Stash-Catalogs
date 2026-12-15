@@ -762938,6 +762938,2476 @@
     "sha1": "acbc57959e2e1d926cc56ae099489095aa0c9af8",
     "size": "271706"
   },
+  "https://archive.org/download/thingiverse-4712297/wall_mount_4712297.zip": {
+    "filename": "wall_mount_4712297.zip",
+    "item": "thingiverse-4712297",
+    "md5": "11a5ec8ed68dfb1741200d7f3a4a6518",
+    "members": {},
+    "mtime": "1610156915",
+    "result": "archive",
+    "sha1": "e68c17c5741489d0cd942559f20d1799672b834e",
+    "size": "55234"
+  },
+  "https://archive.org/download/thingiverse-4712564/_Options_Button_4712564.zip": {
+    "filename": "_Options_Button_4712564.zip",
+    "item": "thingiverse-4712564",
+    "md5": "0def99237aa9135ec51574004dc2db1a",
+    "members": {},
+    "mtime": "1610160238",
+    "result": "archive",
+    "sha1": "2e195591a3cf84fd38238055913d911a9b7054e4",
+    "size": "11679"
+  },
+  "https://archive.org/download/thingiverse-4712707/Xbox_One_and_Series_XS_Controller_Stand_4712707.zip": {
+    "filename": "Xbox_One_and_Series_XS_Controller_Stand_4712707.zip",
+    "item": "thingiverse-4712707",
+    "md5": "c11be456ceef2ba1cc085d0491d3ba66",
+    "members": {},
+    "mtime": "1610162572",
+    "result": "archive",
+    "sha1": "189d157c3e8d7b8d57da4f1a2c13e3347191c713",
+    "size": "5170996"
+  },
+  "https://archive.org/download/thingiverse-4713367/PS4_DUAL_CONTROLLER_STAND_4713367.zip": {
+    "filename": "PS4_DUAL_CONTROLLER_STAND_4713367.zip",
+    "item": "thingiverse-4713367",
+    "md5": "8914ce1bc0869bf38b76e270a1bfc57b",
+    "members": {},
+    "mtime": "1610170603",
+    "result": "archive",
+    "sha1": "9164408798d623964ee46ce8a694327dccbd9c41",
+    "size": "1596637"
+  },
+  "https://archive.org/download/thingiverse-4714534/Ps4_Vertical_Wallmount_4714534.zip": {
+    "filename": "Ps4_Vertical_Wallmount_4714534.zip",
+    "item": "thingiverse-4714534",
+    "md5": "028918f4ac1340450cf435d1b4b2d290",
+    "members": {},
+    "mtime": "1615783218",
+    "result": "archive",
+    "sha1": "63e93e1482e165c0b7fe898dbd4bf059959747dc",
+    "size": "280716"
+  },
+  "https://archive.org/download/thingiverse-4715087/PS4_cellulaire_4715087.zip": {
+    "filename": "PS4_cellulaire_4715087.zip",
+    "item": "thingiverse-4715087",
+    "md5": "cf07ee12a0692d12bcfa34fcf00a8a7a",
+    "members": {},
+    "mtime": "1615785127",
+    "result": "archive",
+    "sha1": "d7fad3e7dcbdf45ec2d8bd85406305c4a1154743",
+    "size": "6184899"
+  },
+  "https://archive.org/download/thingiverse-4716065/Couvercle_boitier_DD_ORICO_4716065.zip": {
+    "filename": "Couvercle_boitier_DD_ORICO_4716065.zip",
+    "item": "thingiverse-4716065",
+    "md5": "8414828bd597a1a80ed8254c89a25553",
+    "members": {},
+    "mtime": "1615784865",
+    "result": "archive",
+    "sha1": "f42affeff378369bb9d06751b00e10e7f94a61bb",
+    "size": "1552591"
+  },
+  "https://archive.org/download/thingiverse-4716522/Play_Station_Decorative_Bowls_4716522.zip": {
+    "filename": "Play_Station_Decorative_Bowls_4716522.zip",
+    "item": "thingiverse-4716522",
+    "md5": "3c4416196f760b8ca7fb608e7166c800",
+    "members": {},
+    "mtime": "1610769286",
+    "result": "archive",
+    "sha1": "bb2652c70878f16c54b173a7e6d9837832e5073a",
+    "size": "765289"
+  },
+  "https://archive.org/download/thingiverse-4716765/Spider-Man_Noir_PS4_Web_Shooters_4716765.zip": {
+    "filename": "Spider-Man_Noir_PS4_Web_Shooters_4716765.zip",
+    "item": "thingiverse-4716765",
+    "md5": "3ea0397e8f4f2dcb9c5134da5ddc6388",
+    "members": {},
+    "mtime": "1610769585",
+    "result": "archive",
+    "sha1": "14403c84fb8a5945eaeb34ac50d110a2bedb5e82",
+    "size": "167916"
+  },
+  "https://archive.org/download/thingiverse-4717053/Controller_stand_PS3_XBox_4717053.zip": {
+    "filename": "Controller_stand_PS3_XBox_4717053.zip",
+    "item": "thingiverse-4717053",
+    "md5": "0615d798b208f150badf882603143e63",
+    "members": {},
+    "mtime": "1610770104",
+    "result": "archive",
+    "sha1": "86a700fcabe573458088134de05fc27cdb4951de",
+    "size": "382898"
+  },
+  "https://archive.org/download/thingiverse-4718260/Play_Station_Dual_Shock_4_Thumbstick_cap_4718260.zip": {
+    "filename": "Play_Station_Dual_Shock_4_Thumbstick_cap_4718260.zip",
+    "item": "thingiverse-4718260",
+    "md5": "d87505f6181365288881874d42581c0d",
+    "members": {},
+    "mtime": "1610776422",
+    "result": "archive",
+    "sha1": "067c13871c594d2d9c2b3a3e1ed8fbe85e635e6f",
+    "size": "573045"
+  },
+  "https://archive.org/download/thingiverse-4719196/PS4_PRO_1Tb___PSVR_UNIT_STAND_4719196.zip": {
+    "filename": "PS4_PRO_1Tb___PSVR_UNIT_STAND_4719196.zip",
+    "item": "thingiverse-4719196",
+    "md5": "c830c52a3f651952b7e2921b56ce8bea",
+    "members": {},
+    "mtime": "1610773584",
+    "result": "archive",
+    "sha1": "b42291d32677f914c619822668d241d0f04d25b4",
+    "size": "257529"
+  },
+  "https://archive.org/download/thingiverse-4719257/X-Box_Controller_Holder_4719257.zip": {
+    "filename": "X-Box_Controller_Holder_4719257.zip",
+    "item": "thingiverse-4719257",
+    "md5": "25277f9d39c3de9e49d06560a1642cc4",
+    "members": {},
+    "mtime": "1610773786",
+    "result": "archive",
+    "sha1": "cc610299a32dc2b69a3f56b7cf2e1214817742d6",
+    "size": "186242"
+  },
+  "https://archive.org/download/thingiverse-4721409/DualShock_4_Controller_Stand_4721409.zip": {
+    "filename": "DualShock_4_Controller_Stand_4721409.zip",
+    "item": "thingiverse-4721409",
+    "md5": "703e1eb38b153ffdf373245b191478ee",
+    "members": {},
+    "mtime": "1610779257",
+    "result": "archive",
+    "sha1": "aa9b410894dd0647e1eff321b8e39a39c9da3580",
+    "size": "521508"
+  },
+  "https://archive.org/download/thingiverse-4722378/PS4_Pro_Controller___Headset_holder_4722378.zip": {
+    "filename": "PS4_Pro_Controller___Headset_holder_4722378.zip",
+    "item": "thingiverse-4722378",
+    "md5": "4f1e087992134a1d520648216e21d587",
+    "members": {},
+    "mtime": "1610774547",
+    "result": "archive",
+    "sha1": "ef9999a4196b6c4e976048919f9e9f49945b83bd",
+    "size": "133572"
+  },
+  "https://archive.org/download/thingiverse-4725160/Floating_Headset_-_A_Simple_One-Screw_Headset_Hanger_4725160.zip": {
+    "filename": "Floating_Headset_-_A_Simple_One-Screw_Headset_Hanger_4725160.zip",
+    "item": "thingiverse-4725160",
+    "md5": "9d062738fc46968f5390e07850598d06",
+    "members": {},
+    "mtime": "1615793957",
+    "result": "archive",
+    "sha1": "fda811eebc1f2a19673c7efaaf8b13f0af37f88d",
+    "size": "570587"
+  },
+  "https://archive.org/download/thingiverse-4725978/Hori_Fighting_Edge_Touchpad_Button_Panel_4725978.zip": {
+    "filename": "Hori_Fighting_Edge_Touchpad_Button_Panel_4725978.zip",
+    "item": "thingiverse-4725978",
+    "md5": "539a403952aadad55273bc5e59061c24",
+    "members": {},
+    "mtime": "1615789725",
+    "result": "archive",
+    "sha1": "0b086a7952209399f7b0ced4e5e4a81af15e526c",
+    "size": "249453"
+  },
+  "https://archive.org/download/thingiverse-4726032/ps4_dualshock_4_controller_wall_mount_holder_remixed_4726032.zip": {
+    "filename": "ps4_dualshock_4_controller_wall_mount_holder_remixed_4726032.zip",
+    "item": "thingiverse-4726032",
+    "md5": "6ef83eca5450140ec2de586d922dde25",
+    "members": {},
+    "mtime": "1615789959",
+    "result": "archive",
+    "sha1": "f7e85b68c8e1adfabaad9c955e4596e76fd88fe8",
+    "size": "314300"
+  },
+  "https://archive.org/download/thingiverse-4726214/PS4_Stand_for_Original_PS4__4726214.zip": {
+    "filename": "PS4_Stand_for_Original_PS4__4726214.zip",
+    "item": "thingiverse-4726214",
+    "md5": "4c167d68d629b096cc1a71faa8803ffd",
+    "members": {},
+    "mtime": "1615790724",
+    "result": "archive",
+    "sha1": "eb810f9c2bc438a5fbb6043f09cbc5aaf6521965",
+    "size": "31213"
+  },
+  "https://archive.org/download/thingiverse-4726424/Nacon_PS4_Revolution_Pro_Controller_Thumbstick_Replacement_4726424.zip": {
+    "filename": "Nacon_PS4_Revolution_Pro_Controller_Thumbstick_Replacement_4726424.zip",
+    "item": "thingiverse-4726424",
+    "md5": "16a5ac27ced8c7fa5df9ea7e61bcf99a",
+    "members": {},
+    "mtime": "1615791251",
+    "result": "archive",
+    "sha1": "b528e9fd1f6373b675208aa839f98910017e1b93",
+    "size": "8777686"
+  },
+  "https://archive.org/download/thingiverse-4727068/EDC_pocket_toolbox_4727068.zip": {
+    "filename": "EDC_pocket_toolbox_4727068.zip",
+    "item": "thingiverse-4727068",
+    "md5": "f3580ded24261367c95bad792184be0e",
+    "members": {},
+    "mtime": "1615793996",
+    "result": "archive",
+    "sha1": "681abe6118a0cd4260750fbd2e2d603c5914e47f",
+    "size": "222396"
+  },
+  "https://archive.org/download/thingiverse-4728623/Paddles_for_PS4_or_PS5_Controller._4728623.zip": {
+    "filename": "Paddles_for_PS4_or_PS5_Controller._4728623.zip",
+    "item": "thingiverse-4728623",
+    "md5": "1bd01adf536ea89a1ba7b6ac6c146070",
+    "members": {},
+    "mtime": "1615800870",
+    "result": "archive",
+    "sha1": "4ba85d00158042dbea2d25742abf2c83c870a17a",
+    "size": "287400"
+  },
+  "https://archive.org/download/thingiverse-4728973/fortnite_logo_4728973.zip": {
+    "filename": "fortnite_logo_4728973.zip",
+    "item": "thingiverse-4728973",
+    "md5": "80280dc057d0be00ea28a6d0d8ee0c66",
+    "members": {},
+    "mtime": "1615807949",
+    "result": "archive",
+    "sha1": "6c9ccb8cc7755670c53891cb8bc84ac392bf9ec3",
+    "size": "1512946"
+  },
+  "https://archive.org/download/thingiverse-4729700/Wall_mounted_remote_control_and_PS4_controller_holder_4729700.zip": {
+    "filename": "Wall_mounted_remote_control_and_PS4_controller_holder_4729700.zip",
+    "item": "thingiverse-4729700",
+    "md5": "de260972a478e1b9e32cc1abc8f0d2c4",
+    "members": {},
+    "mtime": "1615822128",
+    "result": "archive",
+    "sha1": "3751597d37f5af5a610563d68300acd335c659a7",
+    "size": "379515"
+  },
+  "https://archive.org/download/thingiverse-4734217/_OLIGHT_i3EOS_Pocket_Holder_4734217.zip": {
+    "filename": "_OLIGHT_i3EOS_Pocket_Holder_4734217.zip",
+    "item": "thingiverse-4734217",
+    "md5": "661d9326ae17e23ff0cc102b536bd5d1",
+    "members": {},
+    "mtime": "1615872639",
+    "result": "archive",
+    "sha1": "73ac980567e902ef4ed20c439b3bb23d4b072ab9",
+    "size": "359843"
+  },
+  "https://archive.org/download/thingiverse-4734628/Basic_PS4_Controller_stand_4734628.zip": {
+    "filename": "Basic_PS4_Controller_stand_4734628.zip",
+    "item": "thingiverse-4734628",
+    "md5": "9314db330206faf20a7ba03480990a11",
+    "members": {},
+    "mtime": "1615860036",
+    "result": "archive",
+    "sha1": "bf40acc4f9e09ca0a04a8208cf262679909dfbbc",
+    "size": "280303"
+  },
+  "https://archive.org/download/thingiverse-4734669/Playstation_Cookie_Cutters_4734669.zip": {
+    "filename": "Playstation_Cookie_Cutters_4734669.zip",
+    "item": "thingiverse-4734669",
+    "md5": "05af57506d164715b8eb2872fd3fe233",
+    "members": {},
+    "mtime": "1615796748",
+    "result": "archive",
+    "sha1": "e9d96e821533c80ebd453773de0e962b58815bca",
+    "size": "397815"
+  },
+  "https://archive.org/download/thingiverse-4734793/Mayflash_Magic-S_Pro_Wireless_Controller_Adapter_USB_Cap_4734793.zip": {
+    "filename": "Mayflash_Magic-S_Pro_Wireless_Controller_Adapter_USB_Cap_4734793.zip",
+    "item": "thingiverse-4734793",
+    "md5": "f023b58816afae934211a3a623fcc6a1",
+    "members": {},
+    "mtime": "1615799387",
+    "result": "archive",
+    "sha1": "dddf199a573f34fc4a1f5f4f441cf8d75ba51a63",
+    "size": "244631"
+  },
+  "https://archive.org/download/thingiverse-4735065/Addons_for_B-ROBOT_EVO_2_4735065.zip": {
+    "filename": "Addons_for_B-ROBOT_EVO_2_4735065.zip",
+    "item": "thingiverse-4735065",
+    "md5": "8688b6a1856a66ab5803d2049aa99819",
+    "members": {},
+    "mtime": "1615801271",
+    "result": "archive",
+    "sha1": "5598bc5ee6610f2559b2aeba8ba1a9799ceb7e71",
+    "size": "1057505"
+  },
+  "https://archive.org/download/thingiverse-473733/Stackable_Controller_Holder_Rack_473733.zip": {
+    "filename": "Stackable_Controller_Holder_Rack_473733.zip",
+    "item": "thingiverse-473733",
+    "md5": "b937d8481a793a7b2b4108f24391ae09",
+    "members": {},
+    "mtime": "1616221526",
+    "result": "archive",
+    "sha1": "8d6c96d0e82a2acd688f2399efb28ff537865b26",
+    "size": "1156517"
+  },
+  "https://archive.org/download/thingiverse-4743324/PS4_controller_stand_with_wireless_charging_4743324.zip": {
+    "filename": "PS4_controller_stand_with_wireless_charging_4743324.zip",
+    "item": "thingiverse-4743324",
+    "md5": "a115dca4ace85fe7de2c747bf45acfd2",
+    "members": {},
+    "mtime": "1615833010",
+    "result": "archive",
+    "sha1": "c84d621b0af83c2e82b264c511c415b7d09a0a18",
+    "size": "162921"
+  },
+  "https://archive.org/download/thingiverse-4745989/PS3_Eye_Camera_wall_mount_4745989.zip": {
+    "filename": "PS3_Eye_Camera_wall_mount_4745989.zip",
+    "item": "thingiverse-4745989",
+    "md5": "a5f3b6cb941b5420bac4e162f2a6423d",
+    "members": {},
+    "mtime": "1615820727",
+    "result": "archive",
+    "sha1": "a52db8fa30ea3b1ef9aa3b725b8903027970c71e",
+    "size": "556432"
+  },
+  "https://archive.org/download/thingiverse-4751347/PlayStation-_Logo_Lampe_V2_4751347.zip": {
+    "filename": "PlayStation-_Logo_Lampe_V2_4751347.zip",
+    "item": "thingiverse-4751347",
+    "md5": "c62aece800d1a43022da3fcb71b70c03",
+    "members": {},
+    "mtime": "1615802265",
+    "result": "archive",
+    "sha1": "481027dbfae7158d9c296abcaa5b22c6f54b80f7",
+    "size": "13285804"
+  },
+  "https://archive.org/download/thingiverse-4753126/Homemade_game_controller_4753126.zip": {
+    "filename": "Homemade_game_controller_4753126.zip",
+    "item": "thingiverse-4753126",
+    "md5": "a07fcba8b47f44497add38fddb71f380",
+    "members": {},
+    "mtime": "1615805088",
+    "result": "archive",
+    "sha1": "0b81a4c8891c7d882d08688e02b9b270a5991f74",
+    "size": "50624065"
+  },
+  "https://archive.org/download/thingiverse-4754376/ps4_case_holder_4754376.zip": {
+    "filename": "ps4_case_holder_4754376.zip",
+    "item": "thingiverse-4754376",
+    "md5": "e518562660a7cccc7353fe5587ce1ef9",
+    "members": {},
+    "mtime": "1615830765",
+    "result": "archive",
+    "sha1": "5d705156593ab238f5c741693936149deb8c4142",
+    "size": "8356"
+  },
+  "https://archive.org/download/thingiverse-4755252/PS4_Controller_Wall_mount_-_double_sided_tape_mount_4755252.zip": {
+    "filename": "PS4_Controller_Wall_mount_-_double_sided_tape_mount_4755252.zip",
+    "item": "thingiverse-4755252",
+    "md5": "f032d4987ed8f332105a6c59c3b9d190",
+    "members": {},
+    "mtime": "1615848476",
+    "result": "archive",
+    "sha1": "b24037cda5f9cabc97f6b05483ce9851da47460a",
+    "size": "80075"
+  },
+  "https://archive.org/download/thingiverse-4756480/controller_holder_for_the_ps4_controller_leaf__4756480.zip": {
+    "filename": "controller_holder_for_the_ps4_controller_leaf__4756480.zip",
+    "item": "thingiverse-4756480",
+    "md5": "e503d2adc7b9433e8325ecf5c3abedab",
+    "members": {},
+    "mtime": "1622959090",
+    "result": "archive",
+    "sha1": "3d9779f20d72fd27e2c2e2b43840c3ea45874b8c",
+    "size": "75333"
+  },
+  "https://archive.org/download/thingiverse-4756497/standing_up_ps4_controller_holder__4756497.zip": {
+    "filename": "standing_up_ps4_controller_holder__4756497.zip",
+    "item": "thingiverse-4756497",
+    "md5": "b28de24b55298c8d7da8f80877ea419a",
+    "members": {},
+    "mtime": "1622959105",
+    "result": "archive",
+    "sha1": "69146498e53c23a3908d13730e8cfb26f772c67a",
+    "size": "587332"
+  },
+  "https://archive.org/download/thingiverse-4756501/controller_holder_ps4_basketball__4756501.zip": {
+    "filename": "controller_holder_ps4_basketball__4756501.zip",
+    "item": "thingiverse-4756501",
+    "md5": "cd7781cae2b6408786fabf0091ff2567",
+    "members": {},
+    "mtime": "1622959112",
+    "result": "archive",
+    "sha1": "d6cb616ed91dedca5d0fbd9e190cacea6509c701",
+    "size": "145118"
+  },
+  "https://archive.org/download/thingiverse-4756583/PS4_controller_holder_my_first_one_ps_logo__4756583.zip": {
+    "filename": "PS4_controller_holder_my_first_one_ps_logo__4756583.zip",
+    "item": "thingiverse-4756583",
+    "md5": "99bfb02820cb25ddfe7413ea4d3b1594",
+    "members": {},
+    "mtime": "1615796239",
+    "result": "archive",
+    "sha1": "58c0cb99e59d5c67f25281f7ffa3a3dbbff35541",
+    "size": "20809"
+  },
+  "https://archive.org/download/thingiverse-4757851/FLICC_Thumbstick_housing_4757851.zip": {
+    "filename": "FLICC_Thumbstick_housing_4757851.zip",
+    "item": "thingiverse-4757851",
+    "md5": "b81bcd5d7c9e9fa11604e4e7e411d5e0",
+    "members": {},
+    "mtime": "1615822797",
+    "result": "archive",
+    "sha1": "6fcc545ccad84c197bb0a118b38198dd0f8bb485",
+    "size": "951248"
+  },
+  "https://archive.org/download/thingiverse-4758051/Basic_throttle_and_knob_panel_4758051.zip": {
+    "filename": "Basic_throttle_and_knob_panel_4758051.zip",
+    "item": "thingiverse-4758051",
+    "md5": "5e21ff9f8eaaa10f75675b51ed29895c",
+    "members": {},
+    "mtime": "1615827027",
+    "result": "archive",
+    "sha1": "b7bb00ae441a926a011634cd11a9a41f1c5246d3",
+    "size": "4628227"
+  },
+  "https://archive.org/download/thingiverse-4760159/HeroTech_ps4_webshooters_2_webshooters_4760159.zip": {
+    "filename": "HeroTech_ps4_webshooters_2_webshooters_4760159.zip",
+    "item": "thingiverse-4760159",
+    "md5": "246953a17db900fe43fa44a8231e089b",
+    "members": {},
+    "mtime": "1615871029",
+    "result": "archive",
+    "sha1": "de44376a024457e455ed68b6a4943eb840f7ed06",
+    "size": "5919647"
+  },
+  "https://archive.org/download/thingiverse-4760533/Iron-Spider_Emblem_Classic_Spider-Man_PS4_4760533.zip": {
+    "filename": "Iron-Spider_Emblem_Classic_Spider-Man_PS4_4760533.zip",
+    "item": "thingiverse-4760533",
+    "md5": "39345a3be740b7316f9a1f6a29f7f3e5",
+    "members": {},
+    "mtime": "1615800000",
+    "result": "archive",
+    "sha1": "c0b77abf99007dee7be0b9dcc46db7d94cb99934",
+    "size": "203071"
+  },
+  "https://archive.org/download/thingiverse-4760707/Under_Desk_Hook_adption_of_Controller_hangers_653651_4760707.zip": {
+    "filename": "Under_Desk_Hook_adption_of_Controller_hangers_653651_4760707.zip",
+    "item": "thingiverse-4760707",
+    "md5": "7f75baa4256feff7f0da6ab489f78f16",
+    "members": {},
+    "mtime": "1615803625",
+    "result": "archive",
+    "sha1": "e7372c541d4af415f9da1d86f4c8df57a3ec80d2",
+    "size": "17556"
+  },
+  "https://archive.org/download/thingiverse-4762581/PS4_UnderShelf_Holder_v1.0__Left_4762581.zip": {
+    "filename": "PS4_UnderShelf_Holder_v1.0__Left_4762581.zip",
+    "item": "thingiverse-4762581",
+    "md5": "7f97353f86201041cb2b4b38b1e49888",
+    "members": {},
+    "mtime": "1615843274",
+    "result": "archive",
+    "sha1": "bf2a3d7bf9afc5ced364393712db7702d3cd2ced",
+    "size": "70314"
+  },
+  "https://archive.org/download/thingiverse-4762862/Undermounted_Controller_Holder_4762862.zip": {
+    "filename": "Undermounted_Controller_Holder_4762862.zip",
+    "item": "thingiverse-4762862",
+    "md5": "a36ea7029f47e6eaf354635df5bbc3ad",
+    "members": {},
+    "mtime": "1615849416",
+    "result": "archive",
+    "sha1": "fc06b46085db72d10bbb7b197368340f21db627f",
+    "size": "412562"
+  },
+  "https://archive.org/download/thingiverse-4763220/Dualshock_under_table_holder_4763220.zip": {
+    "filename": "Dualshock_under_table_holder_4763220.zip",
+    "item": "thingiverse-4763220",
+    "md5": "b5ee6b1efe53fec66a3cabb3928c6917",
+    "members": {},
+    "mtime": "1615857119",
+    "result": "archive",
+    "sha1": "eac458f83d4e5c4e29830b7d203926dc46b02df1",
+    "size": "371154"
+  },
+  "https://archive.org/download/thingiverse-4765974/PS4_Stealth_Controller_Harness_4765974.zip": {
+    "filename": "PS4_Stealth_Controller_Harness_4765974.zip",
+    "item": "thingiverse-4765974",
+    "md5": "a3b451640ccee7c85f5b52e2d819411b",
+    "members": {},
+    "mtime": "1615837810",
+    "result": "archive",
+    "sha1": "466ab22e00456b3f8b907969443c8989f2eac195",
+    "size": "331274"
+  },
+  "https://archive.org/download/thingiverse-4766323/Universal_Controller_Wall_Mount_4766323.zip": {
+    "filename": "Universal_Controller_Wall_Mount_4766323.zip",
+    "item": "thingiverse-4766323",
+    "md5": "f0e69bb399c011a8e0900dc77bb212b0",
+    "members": {},
+    "mtime": "1615844864",
+    "result": "archive",
+    "sha1": "9783ae265bfcb66b11a5417a5fd8ecfaaf348174",
+    "size": "316922"
+  },
+  "https://archive.org/download/thingiverse-4766974/DualShock_4_controller_mount_stand_for_PlayStation_4_PS4_fat_vertical_4766974.zip": {
+    "filename": "DualShock_4_controller_mount_stand_for_PlayStation_4_PS4_fat_vertical_4766974.zip",
+    "item": "thingiverse-4766974",
+    "md5": "d87fc05b1fedf63a6924b22bcc42f6dc",
+    "members": {},
+    "mtime": "1615859191",
+    "result": "archive",
+    "sha1": "676031a9ea38427bb763579e8298ed25923444bb",
+    "size": "281841"
+  },
+  "https://archive.org/download/thingiverse-4767788/Controller_and_Headset_Holder_4767788.zip": {
+    "filename": "Controller_and_Headset_Holder_4767788.zip",
+    "item": "thingiverse-4767788",
+    "md5": "b5a0bbc520dd1cdd824fce3a04eb8ba4",
+    "members": {},
+    "mtime": "1615798145",
+    "result": "archive",
+    "sha1": "d3e39778e32656e6d30702c8fd5cd72608d37920",
+    "size": "652002"
+  },
+  "https://archive.org/download/thingiverse-4768622/IKEA_BILLY_Shelf_label_holder_video_games_4768622.zip": {
+    "filename": "IKEA_BILLY_Shelf_label_holder_video_games_4768622.zip",
+    "item": "thingiverse-4768622",
+    "md5": "bd0cd26b2bbbd6759009066072fc3149",
+    "members": {},
+    "mtime": "1615817569",
+    "result": "archive",
+    "sha1": "a4843527ade3c2ae5e530b98a58f1f5dee1ccb0c",
+    "size": "1165349"
+  },
+  "https://archive.org/download/thingiverse-4768982/Black_Cat_claws_from_spiderman_ps4_game_4768982.zip": {
+    "filename": "Black_Cat_claws_from_spiderman_ps4_game_4768982.zip",
+    "item": "thingiverse-4768982",
+    "md5": "4c9ce4173c7ca834bbd53ee468fd5bea",
+    "members": {},
+    "mtime": "1615825677",
+    "result": "archive",
+    "sha1": "88a48e8f8f45754033e672b83ed30a0d8be18101",
+    "size": "760727"
+  },
+  "https://archive.org/download/thingiverse-4770339/faceplate_4770339.zip": {
+    "filename": "faceplate_4770339.zip",
+    "item": "thingiverse-4770339",
+    "md5": "1d281d7801ece29dc0719e27f8c88abf",
+    "members": {},
+    "mtime": "1615857092",
+    "result": "archive",
+    "sha1": "cc3dd5fc010576b42b41b964648a9ed360e6648b",
+    "size": "7079562"
+  },
+  "https://archive.org/download/thingiverse-4771425/2.5in_drive_case_4771425.zip": {
+    "filename": "2.5in_drive_case_4771425.zip",
+    "item": "thingiverse-4771425",
+    "md5": "9f16e290686577d948af3088241e007c",
+    "members": {},
+    "mtime": "1615804246",
+    "result": "archive",
+    "sha1": "4b4b4a09d17f8f42abe45a22515c25b88b4af4f1",
+    "size": "82295"
+  },
+  "https://archive.org/download/thingiverse-4774241/PS4_PRO_mount_4774241.zip": {
+    "filename": "PS4_PRO_mount_4774241.zip",
+    "item": "thingiverse-4774241",
+    "md5": "961ece83a3b9644ab6f0b80e71c86084",
+    "members": {},
+    "mtime": "1615814498",
+    "result": "archive",
+    "sha1": "81b5f3aea5db799ec2ad56101b07bf4a2f0ad16d",
+    "size": "2920732"
+  },
+  "https://archive.org/download/thingiverse-4774605/Playstation_VR_move_and_Ds_controller_stand_4774605.zip": {
+    "filename": "Playstation_VR_move_and_Ds_controller_stand_4774605.zip",
+    "item": "thingiverse-4774605",
+    "md5": "5c622c4353f33023b41834e58f8aba15",
+    "members": {},
+    "mtime": "1615823329",
+    "result": "archive",
+    "sha1": "264c3703c615d56522c8705a763346a69be9243c",
+    "size": "90237"
+  },
+  "https://archive.org/download/thingiverse-4775803/PS4_Controller_Mount_4775803.zip": {
+    "filename": "PS4_Controller_Mount_4775803.zip",
+    "item": "thingiverse-4775803",
+    "md5": "100f250e4e763e908a627e2a11b64ca4",
+    "members": {},
+    "mtime": "1615854694",
+    "result": "archive",
+    "sha1": "9e6040d1d1be2022b5e10d0233a70a239490310c",
+    "size": "213795"
+  },
+  "https://archive.org/download/thingiverse-4777306/totem_of_undying_keychain_4777306.zip": {
+    "filename": "totem_of_undying_keychain_4777306.zip",
+    "item": "thingiverse-4777306",
+    "md5": "3170bb3ef67a965ca3bcbfb32f4e9971",
+    "members": {},
+    "mtime": "1615796367",
+    "result": "archive",
+    "sha1": "e3e024c3eb1ab8d447482df81003ff56a35dcf80",
+    "size": "6296"
+  },
+  "https://archive.org/download/thingiverse-4779263/PS4_CONTROLLER_WALL_MOUNT_4779263.zip": {
+    "filename": "PS4_CONTROLLER_WALL_MOUNT_4779263.zip",
+    "item": "thingiverse-4779263",
+    "md5": "9cc50b92dd844e3bf335efd8f4a0e48c",
+    "members": {},
+    "mtime": "1615850668",
+    "result": "archive",
+    "sha1": "af618d7224363b8955d717b547842ba24372840d",
+    "size": "697231"
+  },
+  "https://archive.org/download/thingiverse-4783442/PS4_camera_TV_mount_for_VESA_fixing_holes_4783442.zip": {
+    "filename": "PS4_camera_TV_mount_for_VESA_fixing_holes_4783442.zip",
+    "item": "thingiverse-4783442",
+    "md5": "3bba6fe48dd509f55c126b8863fe5d2d",
+    "members": {},
+    "mtime": "1615878971",
+    "result": "archive",
+    "sha1": "9939fb23652189fe9f7ca7f1c258dfd710f3e144",
+    "size": "1061065"
+  },
+  "https://archive.org/download/thingiverse-4784542/Electronics_Riser_4784542.zip": {
+    "filename": "Electronics_Riser_4784542.zip",
+    "item": "thingiverse-4784542",
+    "md5": "2d601b504ae80eef6fad466804857333",
+    "members": {},
+    "mtime": "1615874513",
+    "result": "archive",
+    "sha1": "cd306ded03fdb52d3a10c1c4156f9ec1eddb46a6",
+    "size": "452026"
+  },
+  "https://archive.org/download/thingiverse-4785648/Dualshock4_button_lever_4785648.zip": {
+    "filename": "Dualshock4_button_lever_4785648.zip",
+    "item": "thingiverse-4785648",
+    "md5": "4cbcacd82a3be2e81683fdb36747f08c",
+    "members": {},
+    "mtime": "1615880783",
+    "result": "archive",
+    "sha1": "00afd05fca5fc9b2f8ba69e5adae102242994cd3",
+    "size": "858432"
+  },
+  "https://archive.org/download/thingiverse-4785961/Playstation_Icon_4785961.zip": {
+    "filename": "Playstation_Icon_4785961.zip",
+    "item": "thingiverse-4785961",
+    "md5": "73e9c8f55e200f517700bf7862c3a809",
+    "members": {},
+    "mtime": "1615882244",
+    "result": "archive",
+    "sha1": "e47fa0a8081339bee4a397ebb5fae46ef1193141",
+    "size": "119038"
+  },
+  "https://archive.org/download/thingiverse-4786427/zero_two_controller_holder_ps4_4786427.zip": {
+    "filename": "zero_two_controller_holder_ps4_4786427.zip",
+    "item": "thingiverse-4786427",
+    "md5": "d50e3aeed930170d4f7b81b2991505b7",
+    "members": {},
+    "mtime": "1615884791",
+    "result": "archive",
+    "sha1": "f1bb8b6f47f060a30fc3b7c2e904992c9c6e693c",
+    "size": "561323"
+  },
+  "https://archive.org/download/thingiverse-4788623/PS4_Slim_Vertical_controller_double_mount_earphones_joypad_4788623.zip": {
+    "filename": "PS4_Slim_Vertical_controller_double_mount_earphones_joypad_4788623.zip",
+    "item": "thingiverse-4788623",
+    "md5": "fc88b5e0d9aa518cf0e454f978c3f056",
+    "members": {},
+    "mtime": "1615883862",
+    "result": "archive",
+    "sha1": "8caa54ea17c5954c069d07eff51e609a603098ae",
+    "size": "12552930"
+  },
+  "https://archive.org/download/thingiverse-4789249/PS4_Simulator_StickEnds_4789249.zip": {
+    "filename": "PS4_Simulator_StickEnds_4789249.zip",
+    "item": "thingiverse-4789249",
+    "md5": "c66608306ceb818c8e9b6e30ed4fba88",
+    "members": {},
+    "mtime": "1623351393",
+    "result": "archive",
+    "sha1": "94df4ddc4eb007c83fb9a1077d20569105df7236",
+    "size": "94580"
+  },
+  "https://archive.org/download/thingiverse-4791381/Cat_Ears_for_Pulse_3D_4791381.zip": {
+    "filename": "Cat_Ears_for_Pulse_3D_4791381.zip",
+    "item": "thingiverse-4791381",
+    "md5": "3b31bb73668d31a68327eb7e32948ed6",
+    "members": {},
+    "mtime": "1619842886",
+    "result": "archive",
+    "sha1": "a0278c14af3bfeff2ef55877f6f53fdd0dfc4945",
+    "size": "3668119"
+  },
+  "https://archive.org/download/thingiverse-4795347/PS4_mini_wheel._with_supports._4795347.zip": {
+    "filename": "PS4_mini_wheel._with_supports._4795347.zip",
+    "item": "thingiverse-4795347",
+    "md5": "21118b4a7679f12c2e116253106a24c4",
+    "members": {},
+    "mtime": "1619837278",
+    "result": "archive",
+    "sha1": "9cf398a3e26cbb0bdf4c7aea16de16910d02167b",
+    "size": "204216"
+  },
+  "https://archive.org/download/thingiverse-4795867/PS4_Slim_feet_4795867.zip": {
+    "filename": "PS4_Slim_feet_4795867.zip",
+    "item": "thingiverse-4795867",
+    "md5": "b1649b3fc20b27b15edb6a89268e9106",
+    "members": {},
+    "mtime": "1619840428",
+    "result": "archive",
+    "sha1": "cdf83a7b93404a3f42e8112fec8f97a61cfc5cfb",
+    "size": "279924"
+  },
+  "https://archive.org/download/thingiverse-4796051/PS4_controller__4796051.zip": {
+    "filename": "PS4_controller__4796051.zip",
+    "item": "thingiverse-4796051",
+    "md5": "cfd03523d43e4a38cb849182b1d62b51",
+    "members": {},
+    "mtime": "1619841701",
+    "result": "archive",
+    "sha1": "c48e33908b03b7a760a1fe6cc18885fa380d095e",
+    "size": "1168555"
+  },
+  "https://archive.org/download/thingiverse-4796771/PS5_Case_Holder_4796771.zip": {
+    "filename": "PS5_Case_Holder_4796771.zip",
+    "item": "thingiverse-4796771",
+    "md5": "5218538b0cb5dba62f79c32c0f420617",
+    "members": {},
+    "mtime": "1619856435",
+    "result": "archive",
+    "sha1": "cba510e2b047b496be4b3612b361b3b350ac45be",
+    "size": "22057"
+  },
+  "https://archive.org/download/thingiverse-4797120/Controller_Stick_PS4_Aim_Hex_nut_4797120.zip": {
+    "filename": "Controller_Stick_PS4_Aim_Hex_nut_4797120.zip",
+    "item": "thingiverse-4797120",
+    "md5": "78c8acc08a5d49f2ee6d9181ddea7241",
+    "members": {},
+    "mtime": "1619860198",
+    "result": "archive",
+    "sha1": "c5addb5c977d7c7d4b7c0e05a1ac8f0bd29efe38",
+    "size": "268345"
+  },
+  "https://archive.org/download/thingiverse-4797204/PS4_Case_Holder_4797204.zip": {
+    "filename": "PS4_Case_Holder_4797204.zip",
+    "item": "thingiverse-4797204",
+    "md5": "57548155a35ef2c9be866db3be96f649",
+    "members": {},
+    "mtime": "1619861201",
+    "result": "archive",
+    "sha1": "cd047a8480d0f06e1a3cd01569c0085311469431",
+    "size": "18452"
+  },
+  "https://archive.org/download/thingiverse-4797654/Xbox_Game_Case_-_Soporte_para_juegos_4797654.zip": {
+    "filename": "Xbox_Game_Case_-_Soporte_para_juegos_4797654.zip",
+    "item": "thingiverse-4797654",
+    "md5": "beaa017f0d97b14aaae4be4a574411c5",
+    "members": {},
+    "mtime": "1619866019",
+    "result": "archive",
+    "sha1": "ba71d4a9c651009c05d86b4895d29059af27b798",
+    "size": "2618859"
+  },
+  "https://archive.org/download/thingiverse-4801451/3d_printed_ps4_controller_stand_DualShock_4_%D0%BF%D0%BE%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0_2_%D0%B4%D0%B6%D0%BE%D0%B9%D1%81%D1%82%D0%B8%D0%BA%D0%B0_4801451.zip": {
+    "filename": "3d_printed_ps4_controller_stand_DualShock_4_подставка_на_2_джойстика_4801451.zip",
+    "item": "thingiverse-4801451",
+    "md5": "0ca50f817f22c4c0aa0d42fef245d27a",
+    "members": {},
+    "mtime": "1619833279",
+    "result": "archive",
+    "sha1": "ba5776d9b3bd35c0dad8c22af19b20765815e969",
+    "size": "234952"
+  },
+  "https://archive.org/download/thingiverse-4802375/ps4_dualshock_charging_station_mount_over__4802375.zip": {
+    "filename": "ps4_dualshock_charging_station_mount_over__4802375.zip",
+    "item": "thingiverse-4802375",
+    "md5": "7b632489e6cfa62b9cbf271d3f17f3f0",
+    "members": {},
+    "mtime": "1619868364",
+    "result": "archive",
+    "sha1": "a838a74e700dfd5f8f49cd6b4bad2ee4071214db",
+    "size": "349686"
+  },
+  "https://archive.org/download/thingiverse-4804713/PS4_Thumbstick_Add_on._4804713.zip": {
+    "filename": "PS4_Thumbstick_Add_on._4804713.zip",
+    "item": "thingiverse-4804713",
+    "md5": "2b2346f27125b0c78b5c9bdd7c739e25",
+    "members": {},
+    "mtime": "1619862797",
+    "result": "archive",
+    "sha1": "820529e7c5e060d18d83f4227435831ddfd98b1a",
+    "size": "1346010"
+  },
+  "https://archive.org/download/thingiverse-4805266/Crash_Bandicoot_-_Controller_Stand_REMIX_Less_support_and_straight_joints_4805266.zip": {
+    "filename": "Crash_Bandicoot_-_Controller_Stand_REMIX_Less_support_and_straight_joints_4805266.zip",
+    "item": "thingiverse-4805266",
+    "md5": "5acc9260c6b4ffeed0b2d6fc15c8ddbe",
+    "members": {},
+    "mtime": "1619868271",
+    "result": "archive",
+    "sha1": "3121d637804574bf8ea840c9150be47eb8ba6651",
+    "size": "16513278"
+  },
+  "https://archive.org/download/thingiverse-4805889/Ornament__4805889.zip": {
+    "filename": "Ornament__4805889.zip",
+    "item": "thingiverse-4805889",
+    "md5": "cbcfe68f66960e6712fa768fdbeee492",
+    "members": {},
+    "mtime": "1619847434",
+    "result": "archive",
+    "sha1": "0472b0b92fcb3e3faf3a97a9b761e9dc47c3acd3",
+    "size": "3587330"
+  },
+  "https://archive.org/download/thingiverse-4805897/Monster_Hunter_Rise_-_Kamura_mark_wall_decoration_4805897.zip": {
+    "filename": "Monster_Hunter_Rise_-_Kamura_mark_wall_decoration_4805897.zip",
+    "item": "thingiverse-4805897",
+    "md5": "69ecf605caab85f4e9cceca2fdba2c2c",
+    "members": {},
+    "mtime": "1619847568",
+    "result": "archive",
+    "sha1": "ad75c6c5027ec923ce533afaecb1816d4241cec6",
+    "size": "1045941"
+  },
+  "https://archive.org/download/thingiverse-4806254/Dual_Shock_4_Stand_4806254.zip": {
+    "filename": "Dual_Shock_4_Stand_4806254.zip",
+    "item": "thingiverse-4806254",
+    "md5": "ae3c43d966818562dae2775e10d82a01",
+    "members": {},
+    "mtime": "1619852063",
+    "result": "archive",
+    "sha1": "2aab6cd1a2a6569c1692696c125675b4f39c5439",
+    "size": "1690146"
+  },
+  "https://archive.org/download/thingiverse-4806767/PS4_Controller_Dualshock_4_Stand_with_Charging_Cable_Holder_4806767.zip": {
+    "filename": "PS4_Controller_Dualshock_4_Stand_with_Charging_Cable_Holder_4806767.zip",
+    "item": "thingiverse-4806767",
+    "md5": "140d6982547d283966eeaa34c01967ff",
+    "members": {},
+    "mtime": "1619856314",
+    "result": "archive",
+    "sha1": "6368c9e0c0262aa4d19ba1cf241e2766c8a2fedb",
+    "size": "14000982"
+  },
+  "https://archive.org/download/thingiverse-4807117/PS4_Slim_Bluray_Disc_Drive_Plastic_Piece_4807117.zip": {
+    "filename": "PS4_Slim_Bluray_Disc_Drive_Plastic_Piece_4807117.zip",
+    "item": "thingiverse-4807117",
+    "md5": "9ceab4eeb1f713e74a1718d8a8e84c8a",
+    "members": {},
+    "mtime": "1619859546",
+    "result": "archive",
+    "sha1": "4642b8d5a81bdb0e094a23955a1c9b2d0ae6d5ea",
+    "size": "73807"
+  },
+  "https://archive.org/download/thingiverse-4808768/ds4_sony_ps4_controller_with_back_buttons_wall_mount_4808768.zip": {
+    "filename": "ds4_sony_ps4_controller_with_back_buttons_wall_mount_4808768.zip",
+    "item": "thingiverse-4808768",
+    "md5": "bf8608f20c568c805ac5dccaf2cb730b",
+    "members": {},
+    "mtime": "1619849965",
+    "result": "archive",
+    "sha1": "3a434cdde4e9c21189fde6f4a8d19506080a8874",
+    "size": "131531"
+  },
+  "https://archive.org/download/thingiverse-4808862/PS4_controller_stand___wirelles_charger_4808862.zip": {
+    "filename": "PS4_controller_stand___wirelles_charger_4808862.zip",
+    "item": "thingiverse-4808862",
+    "md5": "aee2a83e3477486d6ac85f6c83390682",
+    "members": {},
+    "mtime": "1619850911",
+    "result": "archive",
+    "sha1": "b3bb6385ff639d8d52aa398285337da8db86f022",
+    "size": "413806"
+  },
+  "https://archive.org/download/thingiverse-4810540/Disc_Holder_for_PS4_PS5_4810540.zip": {
+    "filename": "Disc_Holder_for_PS4_PS5_4810540.zip",
+    "item": "thingiverse-4810540",
+    "md5": "0384c4093f0956d56b29177cf22f8d5b",
+    "members": {},
+    "mtime": "1619867850",
+    "result": "archive",
+    "sha1": "c1cd7447ecc2db6b8f6c68db5dde5a24f044c066",
+    "size": "82074"
+  },
+  "https://archive.org/download/thingiverse-4811368/Ps4_PRO_Fan_Cooling_4811368.zip": {
+    "filename": "Ps4_PRO_Fan_Cooling_4811368.zip",
+    "item": "thingiverse-4811368",
+    "md5": "f9b37c356058c85a411a724e765c3a88",
+    "members": {},
+    "mtime": "1619848863",
+    "result": "archive",
+    "sha1": "0ffeed1805270bf6e8da108988d5fd0aa75ecd74",
+    "size": "1073399"
+  },
+  "https://archive.org/download/thingiverse-4811786/Controller_Storage_4811786.zip": {
+    "filename": "Controller_Storage_4811786.zip",
+    "item": "thingiverse-4811786",
+    "md5": "b19eebfb292f006ef9a71f3d47751a99",
+    "members": {},
+    "mtime": "1619853321",
+    "result": "archive",
+    "sha1": "3ea12cce2e0998a4a2607dea3f1fc40e5195fb04",
+    "size": "1349445"
+  },
+  "https://archive.org/download/thingiverse-4812601/Concept_for_a_Marvel_spaceship_4812601.zip": {
+    "filename": "Concept_for_a_Marvel_spaceship_4812601.zip",
+    "item": "thingiverse-4812601",
+    "md5": "911dcd30f0c2e6a035835dae02ba6cf4",
+    "members": {},
+    "mtime": "1619845977",
+    "result": "archive",
+    "sha1": "b23cc59e51ef808fc81197a53aeb4b320a6199fd",
+    "size": "10255358"
+  },
+  "https://archive.org/download/thingiverse-4813143/stand_headset_4813143.zip": {
+    "filename": "stand_headset_4813143.zip",
+    "item": "thingiverse-4813143",
+    "md5": "55296c373bec2d4adb03a35cf8677366",
+    "members": {},
+    "mtime": "1623355579",
+    "result": "archive",
+    "sha1": "888959a9f7e5846a6a1f062d29860e1be735167b",
+    "size": "1371517"
+  },
+  "https://archive.org/download/thingiverse-4814650/Playstation_LED_Light_Xbox_also_available_I_guess_4814650.zip": {
+    "filename": "Playstation_LED_Light_Xbox_also_available_I_guess_4814650.zip",
+    "item": "thingiverse-4814650",
+    "md5": "7ebb55af85c89633b8a1d2d3dd1434d7",
+    "members": {},
+    "mtime": "1619861132",
+    "result": "archive",
+    "sha1": "ca7a582f0d2766895a31def85e773b5ea94da867",
+    "size": "2933590"
+  },
+  "https://archive.org/download/thingiverse-4814798/Bedside_Table_Remote_and_Controller_Organizer_V3_4814798.zip": {
+    "filename": "Bedside_Table_Remote_and_Controller_Organizer_V3_4814798.zip",
+    "item": "thingiverse-4814798",
+    "md5": "c709e1ad6940a55cad030fe7529d42ab",
+    "members": {},
+    "mtime": "1619863803",
+    "result": "archive",
+    "sha1": "db4fb4a9f7e5d49d38dfe04f9b99a91066d4fcf1",
+    "size": "1098795"
+  },
+  "https://archive.org/download/thingiverse-4814878/PlayStation_4_Controller_Wall_Mount_4814878.zip": {
+    "filename": "PlayStation_4_Controller_Wall_Mount_4814878.zip",
+    "item": "thingiverse-4814878",
+    "md5": "795088d37fd26cca44823f7ee46b6ca5",
+    "members": {},
+    "mtime": "1619865535",
+    "result": "archive",
+    "sha1": "3af0fa3fc447dd4a36252da3b45166050388f242",
+    "size": "445410"
+  },
+  "https://archive.org/download/thingiverse-4817076/Multicolour_Spider-Man_PS4_Bust_-_Advanced_Suit_MMU_4817076.zip": {
+    "filename": "Multicolour_Spider-Man_PS4_Bust_-_Advanced_Suit_MMU_4817076.zip",
+    "item": "thingiverse-4817076",
+    "md5": "4e703da0cedfb01e872bea68c2a4e359",
+    "members": {},
+    "mtime": "1619879084",
+    "result": "archive",
+    "sha1": "8906215b3ab0eea85db0aff28a41d744a78c3167",
+    "size": "11010421"
+  },
+  "https://archive.org/download/thingiverse-4817634/Support_Play_4_4817634.zip": {
+    "filename": "Support_Play_4_4817634.zip",
+    "item": "thingiverse-4817634",
+    "md5": "4938d7df0df18c42fecb34b4be62f3bd",
+    "members": {},
+    "mtime": "1623364088",
+    "result": "archive",
+    "sha1": "ad66983f0418a0d8139f8734d6a8653b64728ee6",
+    "size": "261612"
+  },
+  "https://archive.org/download/thingiverse-4821406/Dual_PS4_and_Xbox_One_Controller_Stand_4821406.zip": {
+    "filename": "Dual_PS4_and_Xbox_One_Controller_Stand_4821406.zip",
+    "item": "thingiverse-4821406",
+    "md5": "5e75220821d767c7d32d1387a1e26958",
+    "members": {},
+    "mtime": "1619871004",
+    "result": "archive",
+    "sha1": "4bcd69bd184dd6caa073a7be95a28b1e2d2a0620",
+    "size": "339724"
+  },
+  "https://archive.org/download/thingiverse-4821477/Rhino_from_Spider-man_PS4_4821477.zip": {
+    "filename": "Rhino_from_Spider-man_PS4_4821477.zip",
+    "item": "thingiverse-4821477",
+    "md5": "0b0206222ed66b45a108768dab68019f",
+    "members": {},
+    "mtime": "1619871560",
+    "result": "archive",
+    "sha1": "acf827a4d50351b1f57977cadf8bcb3b7a0b93e5",
+    "size": "3010396"
+  },
+  "https://archive.org/download/thingiverse-4821674/GTA_Deluxo_Delorean_4821674.zip": {
+    "filename": "GTA_Deluxo_Delorean_4821674.zip",
+    "item": "thingiverse-4821674",
+    "md5": "c9775e345de73c98874bc816ac7034cf",
+    "members": {},
+    "mtime": "1619872801",
+    "result": "archive",
+    "sha1": "a480bf838000e6324001afb0281be8e7ff423994",
+    "size": "3602603"
+  },
+  "https://archive.org/download/thingiverse-4823067/PlayStation_icon_with_stand_4823067.zip": {
+    "filename": "PlayStation_icon_with_stand_4823067.zip",
+    "item": "thingiverse-4823067",
+    "md5": "ed6d0dc193aa829e9d83c3eb3d302039",
+    "members": {},
+    "mtime": "1619883302",
+    "result": "archive",
+    "sha1": "c4ed1b3e0c5531939574d14924fd005aaab7eae1",
+    "size": "1305029"
+  },
+  "https://archive.org/download/thingiverse-4823928/Switch_Game_Bookend_4823928.zip": {
+    "filename": "Switch_Game_Bookend_4823928.zip",
+    "item": "thingiverse-4823928",
+    "md5": "0e5bce8858395f5c973b0707c01fff7e",
+    "members": {},
+    "mtime": "1619872998",
+    "result": "archive",
+    "sha1": "d2c29d9292283dc05fcbe50c8cab419c55e546fb",
+    "size": "5094673"
+  },
+  "https://archive.org/download/thingiverse-4824340/audi_s-line_logo_4824340.zip": {
+    "filename": "audi_s-line_logo_4824340.zip",
+    "item": "thingiverse-4824340",
+    "md5": "31fe60acda08c17200cb2a985c1e0c1d",
+    "members": {},
+    "mtime": "1619875675",
+    "result": "archive",
+    "sha1": "72a16f81683b0465f0dd88fbae5d5cef13ddf2fc",
+    "size": "552544"
+  },
+  "https://archive.org/download/thingiverse-4824468/PlayStation_PS4_controller_stand_for_shelf__4824468.zip": {
+    "filename": "PlayStation_PS4_controller_stand_for_shelf__4824468.zip",
+    "item": "thingiverse-4824468",
+    "md5": "0ec9f0fdac112ef94eb20c94a62c4713",
+    "members": {},
+    "mtime": "1619876485",
+    "result": "archive",
+    "sha1": "66450576f6ada20cb77415f02c47072d4b909c67",
+    "size": "678717"
+  },
+  "https://archive.org/download/thingiverse-4824746/Minimalist_Playstation_Games_Holder__4824746.zip": {
+    "filename": "Minimalist_Playstation_Games_Holder__4824746.zip",
+    "item": "thingiverse-4824746",
+    "md5": "2ac00dbfbd367b5067c318177579cff5",
+    "members": {},
+    "mtime": "1619878543",
+    "result": "archive",
+    "sha1": "3b6c1bea9ee2d185808e9f4a888bd40e332beeb1",
+    "size": "1402141"
+  },
+  "https://archive.org/download/thingiverse-4824790/Modular_controller_stands_for_multiple_consoles_remix_4824790.zip": {
+    "filename": "Modular_controller_stands_for_multiple_consoles_remix_4824790.zip",
+    "item": "thingiverse-4824790",
+    "md5": "a9fc6e44dd4e4cf3fcefab403c04403a",
+    "members": {},
+    "mtime": "1619878918",
+    "result": "archive",
+    "sha1": "e921cc66246efb18069963f06135642506a3eb5e",
+    "size": "6925745"
+  },
+  "https://archive.org/download/thingiverse-4827404/Single_DVD_Holder_4827404.zip": {
+    "filename": "Single_DVD_Holder_4827404.zip",
+    "item": "thingiverse-4827404",
+    "md5": "ccb76724a82716fecd880faa99e76089",
+    "members": {},
+    "mtime": "1619884438",
+    "result": "archive",
+    "sha1": "67067bf8d5d0a4d3b6b4623c1dbd7e9eda47451e",
+    "size": "237702"
+  },
+  "https://archive.org/download/thingiverse-4827734/Concept_for_a_Marvel_spaceship_4827734.zip": {
+    "filename": "Concept_for_a_Marvel_spaceship_4827734.zip",
+    "item": "thingiverse-4827734",
+    "md5": "6a8014fe9835b8efc74e6289ccebf493",
+    "members": {},
+    "mtime": "1619887259",
+    "result": "archive",
+    "sha1": "0f45c7bb8045ca68734a5cabb14b5baa2e740b0a",
+    "size": "7885487"
+  },
+  "https://archive.org/download/thingiverse-4827849/Reaching_Hand_PS4_Controller_stand_4827849.zip": {
+    "filename": "Reaching_Hand_PS4_Controller_stand_4827849.zip",
+    "item": "thingiverse-4827849",
+    "md5": "c64125fb0a0c73a18dc56f15239b54f1",
+    "members": {},
+    "mtime": "1619887985",
+    "result": "archive",
+    "sha1": "ceaa6098632f5469d0a0d62dfdf274d447da4509",
+    "size": "5058838"
+  },
+  "https://archive.org/download/thingiverse-4828465/Meshtastic_Slim_Case_4828465.zip": {
+    "filename": "Meshtastic_Slim_Case_4828465.zip",
+    "item": "thingiverse-4828465",
+    "md5": "a9e831b5150214f94c7db562567e9fff",
+    "members": {},
+    "mtime": "1623359904",
+    "result": "archive",
+    "sha1": "5442059085f4edf22f193e31cab7ad18f6df342c",
+    "size": "3247882"
+  },
+  "https://archive.org/download/thingiverse-4828574/Spacers_Abtstandhalter_f%C3%BCr_L%C3%BCfter_Fan_Nocuta_120_mm_PS4_4828574.zip": {
+    "filename": "Spacers_Abtstandhalter_für_Lüfter_Fan_Nocuta_120_mm_PS4_4828574.zip",
+    "item": "thingiverse-4828574",
+    "md5": "628a9938b2eb6630d9bc6939a12b5f6a",
+    "members": {},
+    "mtime": "1619874554",
+    "result": "archive",
+    "sha1": "4f3459c4e87c909a2d65eaf781bc3cf07820ca4f",
+    "size": "39185"
+  },
+  "https://archive.org/download/thingiverse-4829867/Universal_device_console_stackable_stand_for_PS4_PS5_XBOX_ONE_etc._4829867.zip": {
+    "filename": "Universal_device_console_stackable_stand_for_PS4_PS5_XBOX_ONE_etc._4829867.zip",
+    "item": "thingiverse-4829867",
+    "md5": "13dc62b9d3bb5342fb0d05a88b1b1ef5",
+    "members": {},
+    "mtime": "1619893625",
+    "result": "archive",
+    "sha1": "f5b9b679ae2a3a2e8aae05af7b4836222e7f4802",
+    "size": "91768"
+  },
+  "https://archive.org/download/thingiverse-4831109/PS4_Thumbstick__-_grips_caps_4831109.zip": {
+    "filename": "PS4_Thumbstick__-_grips_caps_4831109.zip",
+    "item": "thingiverse-4831109",
+    "md5": "94ac06ac5e73a29029c30f38cc32f9b6",
+    "members": {},
+    "mtime": "1619902192",
+    "result": "archive",
+    "sha1": "7db540d0eab70dc2f0d8690a274157ad130299f3",
+    "size": "602799"
+  },
+  "https://archive.org/download/thingiverse-4831318/PS4_Joystick_Under_Desk_Stand_4831318.zip": {
+    "filename": "PS4_Joystick_Under_Desk_Stand_4831318.zip",
+    "item": "thingiverse-4831318",
+    "md5": "b48fc6e51f9f271bbb4d5571f2174e33",
+    "members": {},
+    "mtime": "1619903320",
+    "result": "archive",
+    "sha1": "454048d49a014bb567689072b76d332378208c8c",
+    "size": "229502"
+  },
+  "https://archive.org/download/thingiverse-4832357/Ps4__Xbox_One_Controller_Wall_Mount__One_Of_Each_V1.1_4832357.zip": {
+    "filename": "Ps4__Xbox_One_Controller_Wall_Mount__One_Of_Each_V1.1_4832357.zip",
+    "item": "thingiverse-4832357",
+    "md5": "53078e01643ddb74733b7d77ac6d4d15",
+    "members": {},
+    "mtime": "1619891002",
+    "result": "archive",
+    "sha1": "ba851dd0c7d2b62de933d2cceefdc10cc3ab5fc2",
+    "size": "600692"
+  },
+  "https://archive.org/download/thingiverse-4832924/DRIVING_STATION_4832924.zip": {
+    "filename": "DRIVING_STATION_4832924.zip",
+    "item": "thingiverse-4832924",
+    "md5": "18bab6e96701149cb0e09e4ddf21e4fd",
+    "members": {},
+    "mtime": "1619895560",
+    "result": "archive",
+    "sha1": "670da73ddb6d706e52a371434cdcc71398571bbe",
+    "size": "606399"
+  },
+  "https://archive.org/download/thingiverse-4834673/Rc_style_sticks_for_xbox_one_and_ps4_4834673.zip": {
+    "filename": "Rc_style_sticks_for_xbox_one_and_ps4_4834673.zip",
+    "item": "thingiverse-4834673",
+    "md5": "5a1c7c41586a21568796a40c34168c9e",
+    "members": {},
+    "mtime": "1619899827",
+    "result": "archive",
+    "sha1": "d9b0148b2e6d7195c8930db51f0a9571162dab55",
+    "size": "137193"
+  },
+  "https://archive.org/download/thingiverse-4835370/PlayStation_4_Pro_HDD_or_SSD_holder_4835370.zip": {
+    "filename": "PlayStation_4_Pro_HDD_or_SSD_holder_4835370.zip",
+    "item": "thingiverse-4835370",
+    "md5": "e50adfb5fe9c0a9a1e9cdb8fc8b00136",
+    "members": {},
+    "mtime": "1619901126",
+    "result": "archive",
+    "sha1": "b8fde7bac13b593dc6bf4609fb71ee341e5d84a2",
+    "size": "603023"
+  },
+  "https://archive.org/download/thingiverse-4835833/ps4_web-shooter_accessories._4835833.zip": {
+    "filename": "ps4_web-shooter_accessories._4835833.zip",
+    "item": "thingiverse-4835833",
+    "md5": "04727d151df4a20e42d61085e6ac34eb",
+    "members": {},
+    "mtime": "1619903639",
+    "result": "archive",
+    "sha1": "d6ed5960827a3c8a23b3e37927c8a38a637244fb",
+    "size": "143043"
+  },
+  "https://archive.org/download/thingiverse-4838802/Ps4_Controller_Button_4838802.zip": {
+    "filename": "Ps4_Controller_Button_4838802.zip",
+    "item": "thingiverse-4838802",
+    "md5": "2cf5b33e40aa32b1585628c3bccaa3b6",
+    "members": {},
+    "mtime": "1619906321",
+    "result": "archive",
+    "sha1": "7d555211491f7e4e84bb814149e1b5c5d3fd2afa",
+    "size": "430810"
+  },
+  "https://archive.org/download/thingiverse-4839108/Bed_Holder__4839108.zip": {
+    "filename": "Bed_Holder__4839108.zip",
+    "item": "thingiverse-4839108",
+    "md5": "b0a313570dea9512a0ec198aa96a6c95",
+    "members": {},
+    "mtime": "1619892271",
+    "result": "archive",
+    "sha1": "ffb55be4a9db7fc5fcbe5b07469b3b54002af661",
+    "size": "24337"
+  },
+  "https://archive.org/download/thingiverse-4839113/PS4_Logo_4839113.zip": {
+    "filename": "PS4_Logo_4839113.zip",
+    "item": "thingiverse-4839113",
+    "md5": "44cd919e5a1ec7dccd1049f9e1d23da9",
+    "members": {},
+    "mtime": "1619892338",
+    "result": "archive",
+    "sha1": "5c238e93c90b714b0075daf09fe84ecd5a223efe",
+    "size": "7400"
+  },
+  "https://archive.org/download/thingiverse-4839429/Dual_Shock_4_desk_mount_4839429.zip": {
+    "filename": "Dual_Shock_4_desk_mount_4839429.zip",
+    "item": "thingiverse-4839429",
+    "md5": "e12a8b1f12e4b3b11a59a6a510ccdb01",
+    "members": {},
+    "mtime": "1619896149",
+    "result": "archive",
+    "sha1": "d1b4be80a338ae084d05dc710378a9ae9f976e00",
+    "size": "293918"
+  },
+  "https://archive.org/download/thingiverse-4840780/Spider-Tracer_4840780.zip": {
+    "filename": "Spider-Tracer_4840780.zip",
+    "item": "thingiverse-4840780",
+    "md5": "9c69c314113f866064bc048e0d23b1c5",
+    "members": {},
+    "mtime": "1619899444",
+    "result": "archive",
+    "sha1": "8c6c301615f3b1ddfc0dc751c418ceee39095e86",
+    "size": "587838"
+  },
+  "https://archive.org/download/thingiverse-4844484/Controller_Stand_4844484.zip": {
+    "filename": "Controller_Stand_4844484.zip",
+    "item": "thingiverse-4844484",
+    "md5": "cae4c7b5a1b392a92b5c8b4e2c943d46",
+    "members": {},
+    "mtime": "1623387026",
+    "result": "archive",
+    "sha1": "0cef7ba143553acf3d411d42040d750c5061823c",
+    "size": "218659"
+  },
+  "https://archive.org/download/thingiverse-4847600/Controller_Wall_Mount_4847600.zip": {
+    "filename": "Controller_Wall_Mount_4847600.zip",
+    "item": "thingiverse-4847600",
+    "md5": "a92e8d4badbcadf7f6f000ee55278534",
+    "members": {},
+    "mtime": "1623378051",
+    "result": "archive",
+    "sha1": "b45b2d1ecd59fb9d964d0612847959cc02efd9da",
+    "size": "524186"
+  },
+  "https://archive.org/download/thingiverse-4847816/PS4_Fat_Foot_-_35mm_clearance__4847816.zip": {
+    "filename": "PS4_Fat_Foot_-_35mm_clearance__4847816.zip",
+    "item": "thingiverse-4847816",
+    "md5": "caf0c5bc42018aec108669bb2fd5208e",
+    "members": {},
+    "mtime": "1623379831",
+    "result": "archive",
+    "sha1": "1055c3f9efe3fb09888577ec72a6e6c75a82b936",
+    "size": "227427"
+  },
+  "https://archive.org/download/thingiverse-4848298/_Holder_PS4_PS5_Xbox_Switch_4848298.zip": {
+    "filename": "_Holder_PS4_PS5_Xbox_Switch_4848298.zip",
+    "item": "thingiverse-4848298",
+    "md5": "b9458deb6fd27149d5c9d20848e40125",
+    "members": {},
+    "mtime": "1623384303",
+    "result": "archive",
+    "sha1": "56b2fe58f251502e02bcd34b86e94abb55c95e48",
+    "size": "637469"
+  },
+  "https://archive.org/download/thingiverse-4850233/Ps4_vertical_stand_4850233.zip": {
+    "filename": "Ps4_vertical_stand_4850233.zip",
+    "item": "thingiverse-4850233",
+    "md5": "b607cd778b600406b358da581c9f74b5",
+    "members": {},
+    "mtime": "1623400984",
+    "result": "archive",
+    "sha1": "a188190a8ab2b27163db0d425df8b6282b8f30ec",
+    "size": "4721"
+  },
+  "https://archive.org/download/thingiverse-4851654/Original_PS4_Vertical_Stand__4851654.zip": {
+    "filename": "Original_PS4_Vertical_Stand__4851654.zip",
+    "item": "thingiverse-4851654",
+    "md5": "07d4358a3344ef65ee58b8f265052e16",
+    "members": {},
+    "mtime": "1623374390",
+    "result": "archive",
+    "sha1": "5e2a2d7d72e4f1dcd42b616778c2235a27c7a24b",
+    "size": "518304"
+  },
+  "https://archive.org/download/thingiverse-4851676/Spiderman_Raimi_Movie_from_PS4_Game_4851676.zip": {
+    "filename": "Spiderman_Raimi_Movie_from_PS4_Game_4851676.zip",
+    "item": "thingiverse-4851676",
+    "md5": "78693b8304294bc637edde24aff0445c",
+    "members": {},
+    "mtime": "1623374637",
+    "result": "archive",
+    "sha1": "5d93ac4422c8947f35bf91ca1fc42d6b9489f352",
+    "size": "7207308"
+  },
+  "https://archive.org/download/thingiverse-4852004/Soras_Keyblade_4852004.zip": {
+    "filename": "Soras_Keyblade_4852004.zip",
+    "item": "thingiverse-4852004",
+    "md5": "fe41464698c29fb76a3be735cdd1d31c",
+    "members": {},
+    "mtime": "1623377733",
+    "result": "archive",
+    "sha1": "1f7f647952de04faf596a4969ce724c4a13f7013",
+    "size": "500717"
+  },
+  "https://archive.org/download/thingiverse-4856587/PS4_Pro_Dual_HDD_Holder_4856587.zip": {
+    "filename": "PS4_Pro_Dual_HDD_Holder_4856587.zip",
+    "item": "thingiverse-4856587",
+    "md5": "0e4c3230b502fd6bb131230be27dc039",
+    "members": {},
+    "mtime": "1623382373",
+    "result": "archive",
+    "sha1": "8f7e7e6b8a72bdc303d7eeba95b1bfcd2d1b01dd",
+    "size": "456446"
+  },
+  "https://archive.org/download/thingiverse-4856642/StickRemover_4856642.zip": {
+    "filename": "StickRemover_4856642.zip",
+    "item": "thingiverse-4856642",
+    "md5": "6b6ae831e7052ecfab160560efd61c17",
+    "members": {},
+    "mtime": "1623382872",
+    "result": "archive",
+    "sha1": "a9d128f97ea196309448509789c5b20a3343d57b",
+    "size": "196708"
+  },
+  "https://archive.org/download/thingiverse-4856919/Single_PS4_Pro_Controller_Mount_with_cable_hole_4856919.zip": {
+    "filename": "Single_PS4_Pro_Controller_Mount_with_cable_hole_4856919.zip",
+    "item": "thingiverse-4856919",
+    "md5": "138a3ebf27e73b5fd960d16cca0a48fc",
+    "members": {},
+    "mtime": "1623385714",
+    "result": "archive",
+    "sha1": "c20539901989a462a19415e6928e4e991beecea6",
+    "size": "66171"
+  },
+  "https://archive.org/download/thingiverse-4858767/PS4_dualshock_joystick_guides_4858767.zip": {
+    "filename": "PS4_dualshock_joystick_guides_4858767.zip",
+    "item": "thingiverse-4858767",
+    "md5": "788204a282d167f2987be5835cc6fd29",
+    "members": {},
+    "mtime": "1623405386",
+    "result": "archive",
+    "sha1": "88f7affb0c0d201d7a07bc1b1083ba999252655f",
+    "size": "886529"
+  },
+  "https://archive.org/download/thingiverse-4859133/PS4_Camera_Ring_Light_4859133.zip": {
+    "filename": "PS4_Camera_Ring_Light_4859133.zip",
+    "item": "thingiverse-4859133",
+    "md5": "089fa1bf5e2475c791028769e854c074",
+    "members": {},
+    "mtime": "1623410449",
+    "result": "archive",
+    "sha1": "ad716881d703ba01441261b3014d85b470d6ef36",
+    "size": "269638"
+  },
+  "https://archive.org/download/thingiverse-4862060/PS4_Slim_Support__4862060.zip": {
+    "filename": "PS4_Slim_Support__4862060.zip",
+    "item": "thingiverse-4862060",
+    "md5": "2c4446afa40e46c819a360e1f2c07b36",
+    "members": {},
+    "mtime": "1623413244",
+    "result": "archive",
+    "sha1": "a6ee289810bc989802a4c8ed4de470250e62a744",
+    "size": "250688"
+  },
+  "https://archive.org/download/thingiverse-4862142/ps4_button_circle_square_triangle_x_4862142.zip": {
+    "filename": "ps4_button_circle_square_triangle_x_4862142.zip",
+    "item": "thingiverse-4862142",
+    "md5": "b418e0fe214658fa7eca98049e04a937",
+    "members": {},
+    "mtime": "1623374590",
+    "result": "archive",
+    "sha1": "f0d41c35c660e65d6772992733c28f32372228aa",
+    "size": "283278"
+  },
+  "https://archive.org/download/thingiverse-4864931/Sony_logo_playstation4_4864931.zip": {
+    "filename": "Sony_logo_playstation4_4864931.zip",
+    "item": "thingiverse-4864931",
+    "md5": "741dc297275e77f2f1d9f549b9e47e70",
+    "members": {},
+    "mtime": "1623352095",
+    "result": "archive",
+    "sha1": "ef91ce4a48e896c557449a4073e87c3a595cfeb5",
+    "size": "515148"
+  },
+  "https://archive.org/download/thingiverse-4866878/PS4_Pro_PSVR_Processor_Unit_and_HDD_mount_4866878.zip": {
+    "filename": "PS4_Pro_PSVR_Processor_Unit_and_HDD_mount_4866878.zip",
+    "item": "thingiverse-4866878",
+    "md5": "e701b269e963f9f3fcecd5af25154b73",
+    "members": {},
+    "mtime": "1623350494",
+    "result": "archive",
+    "sha1": "cf3bd411b35496311335c7d372b210a09d835d15",
+    "size": "923969"
+  },
+  "https://archive.org/download/thingiverse-4867718/PS4_Vertical_Stand_With_USB_Hub_4867718.zip": {
+    "filename": "PS4_Vertical_Stand_With_USB_Hub_4867718.zip",
+    "item": "thingiverse-4867718",
+    "md5": "5fd1216ddb5150a52e26412a94e9ded9",
+    "members": {},
+    "mtime": "1623354575",
+    "result": "archive",
+    "sha1": "4cb619e358c4c2e32fa4f06c10c924c85e607719",
+    "size": "729827"
+  },
+  "https://archive.org/download/thingiverse-4867726/PS4_WD_HDD_Side_Mount_4867726.zip": {
+    "filename": "PS4_WD_HDD_Side_Mount_4867726.zip",
+    "item": "thingiverse-4867726",
+    "md5": "0ce7939b5ec17d2c63cf2487f78e3f64",
+    "members": {},
+    "mtime": "1623354607",
+    "result": "archive",
+    "sha1": "99a1fa2a4884605734e6a32a99de2a81b7191df5",
+    "size": "177865"
+  },
+  "https://archive.org/download/thingiverse-4868812/Seagate_Playstation_2tb_HDD_Vertical_Stand_4868812.zip": {
+    "filename": "Seagate_Playstation_2tb_HDD_Vertical_Stand_4868812.zip",
+    "item": "thingiverse-4868812",
+    "md5": "b33ff92ae3023209312c80c081dde2b8",
+    "members": {},
+    "mtime": "1623359255",
+    "result": "archive",
+    "sha1": "9acabd1d5521c6361d99d962dea487bb741f82c2",
+    "size": "724935"
+  },
+  "https://archive.org/download/thingiverse-4869174/Wallmount_for_Homer_Head_PS4_Controller_stand_4869174.zip": {
+    "filename": "Wallmount_for_Homer_Head_PS4_Controller_stand_4869174.zip",
+    "item": "thingiverse-4869174",
+    "md5": "695a976b92d0cd1bf593acaf3451d9a4",
+    "members": {},
+    "mtime": "1623360066",
+    "result": "archive",
+    "sha1": "1464093289178ea7717446c66aeb79d0c47abc09",
+    "size": "118886"
+  },
+  "https://archive.org/download/thingiverse-4869755/PS4_STANDER_4869755.zip": {
+    "filename": "PS4_STANDER_4869755.zip",
+    "item": "thingiverse-4869755",
+    "md5": "6a9ea8e0e693993f71085d5b2a249989",
+    "members": {},
+    "mtime": "1623361380",
+    "result": "archive",
+    "sha1": "0b29ebb92efc9e6a6919f4aa3bc41c976c9087f4",
+    "size": "85203"
+  },
+  "https://archive.org/download/thingiverse-4869886/_Kopfh%C3%B6rer_FRENCH_CLEAT_HALTER_4869886.zip": {
+    "filename": "_Kopfhörer_FRENCH_CLEAT_HALTER_4869886.zip",
+    "item": "thingiverse-4869886",
+    "md5": "8f19cdb8773e243d5848fb2916f5de92",
+    "members": {},
+    "mtime": "1623361781",
+    "result": "archive",
+    "sha1": "f24c1dbddfef48860f7058c6dd8d4b0f1e674795",
+    "size": "373670"
+  },
+  "https://archive.org/download/thingiverse-4870516/Oddworld_Soulstorm_Skull_SavePoint_4870516.zip": {
+    "filename": "Oddworld_Soulstorm_Skull_SavePoint_4870516.zip",
+    "item": "thingiverse-4870516",
+    "md5": "1e09ffa5edbd61065b4be84eeb96fd31",
+    "members": {},
+    "mtime": "1623363429",
+    "result": "archive",
+    "sha1": "746e3d0b19acf35b42ef6234e54c8f01500bbeac",
+    "size": "5343700"
+  },
+  "https://archive.org/download/thingiverse-4871169/RaceRoom_Sitzkonsolenerweiterung_4871169.zip": {
+    "filename": "RaceRoom_Sitzkonsolenerweiterung_4871169.zip",
+    "item": "thingiverse-4871169",
+    "md5": "d1ef8081f4a21d7714f35fed7357881a",
+    "members": {},
+    "mtime": "1623365254",
+    "result": "archive",
+    "sha1": "8a9789392c447552712ef1d382c2ed5f2cca0a7b",
+    "size": "146430"
+  },
+  "https://archive.org/download/thingiverse-4872015/_Switch_Controller_Wall-mount_Bracket_with_Thumbtacks_4872015.zip": {
+    "filename": "_Switch_Controller_Wall-mount_Bracket_with_Thumbtacks_4872015.zip",
+    "item": "thingiverse-4872015",
+    "md5": "df9344ff3bdd3ff724179fa0430fd355",
+    "members": {},
+    "mtime": "1623363116",
+    "result": "archive",
+    "sha1": "34783c4035e8908d553feb55ed9f2ddc533510ed",
+    "size": "738279"
+  },
+  "https://archive.org/download/thingiverse-4873715/PS4_Controller_Wall_Mount_charger_slot_4873715.zip": {
+    "filename": "PS4_Controller_Wall_Mount_charger_slot_4873715.zip",
+    "item": "thingiverse-4873715",
+    "md5": "fb7391c876ae1cd52520e0ed39862e65",
+    "members": {},
+    "mtime": "1623368558",
+    "result": "archive",
+    "sha1": "504f527df7eb194c8e82e08cbf33f2acbf32fe2d",
+    "size": "287858"
+  },
+  "https://archive.org/download/thingiverse-4873802/Spider-man_Dark_Suit_PS4_Inspired_Face_Shell_4873802.zip": {
+    "filename": "Spider-man_Dark_Suit_PS4_Inspired_Face_Shell_4873802.zip",
+    "item": "thingiverse-4873802",
+    "md5": "77497eef2065524dc53b527994672b1d",
+    "members": {},
+    "mtime": "1623368925",
+    "result": "archive",
+    "sha1": "b43fd989ced7591f7de9790aadcfc52baf9dc227",
+    "size": "30445676"
+  },
+  "https://archive.org/download/thingiverse-4875202/PS4_Remote_Holder_-_Wall_Mount_4875202.zip": {
+    "filename": "PS4_Remote_Holder_-_Wall_Mount_4875202.zip",
+    "item": "thingiverse-4875202",
+    "md5": "d3a01eb982c6060e233a8e04ceea4dd5",
+    "members": {},
+    "mtime": "1623404872",
+    "result": "archive",
+    "sha1": "4ccb7370832367c71ed60227f1167dc89d8c275a",
+    "size": "50200"
+  },
+  "https://archive.org/download/thingiverse-4875271/Pro_Stand_4875271.zip": {
+    "filename": "Pro_Stand_4875271.zip",
+    "item": "thingiverse-4875271",
+    "md5": "16c17a129bb14a6c0a6cbcbb6fc7af4d",
+    "members": {},
+    "mtime": "1623405767",
+    "result": "archive",
+    "sha1": "3692728cf9891baa90e122eb337bc845a4a59458",
+    "size": "694445"
+  },
+  "https://archive.org/download/thingiverse-4877382/Full_detailed_Destiny_Ghost_model_led_illuminated_4877382.zip": {
+    "filename": "Full_detailed_Destiny_Ghost_model_led_illuminated_4877382.zip",
+    "item": "thingiverse-4877382",
+    "md5": "224fd29169b309284b5d0e4941c8472c",
+    "members": {},
+    "mtime": "1623397422",
+    "result": "archive",
+    "sha1": "0099362162cb5edbad0c594e6070fa2a9f53f079",
+    "size": "3211346"
+  },
+  "https://archive.org/download/thingiverse-4877695/PS4_Games_Stand_4877695.zip": {
+    "filename": "PS4_Games_Stand_4877695.zip",
+    "item": "thingiverse-4877695",
+    "md5": "1d73531130b6689bd99e246624891f11",
+    "members": {},
+    "mtime": "1623402256",
+    "result": "archive",
+    "sha1": "cd4348ea14be38a1ce6f8d43abdb51983c12822f",
+    "size": "243246"
+  },
+  "https://archive.org/download/thingiverse-4878222/Headphone_and_Dualshock_PS4_Controller_Holder_Desk_Clamp_4878222.zip": {
+    "filename": "Headphone_and_Dualshock_PS4_Controller_Holder_Desk_Clamp_4878222.zip",
+    "item": "thingiverse-4878222",
+    "md5": "c1988b3c489f6174e2b9936bb6286db1",
+    "members": {},
+    "mtime": "1623409206",
+    "result": "archive",
+    "sha1": "fe0a9e90753f7e06ec1e7814bda53a18ca88722f",
+    "size": "3303492"
+  },
+  "https://archive.org/download/thingiverse-4878885/Knobby_-_Controller_Stick_Extension_4878885.zip": {
+    "filename": "Knobby_-_Controller_Stick_Extension_4878885.zip",
+    "item": "thingiverse-4878885",
+    "md5": "78ee51669449cce61d2320420cb0d95e",
+    "members": {},
+    "mtime": "1623380103",
+    "result": "archive",
+    "sha1": "25485579152e4b03d20b9d4ac0dd2afe6ca1db0d",
+    "size": "8554267"
+  },
+  "https://archive.org/download/thingiverse-4880617/PS4_Controller_with_3.6mm_Cable_Zip_Tie_holes__4880617.zip": {
+    "filename": "PS4_Controller_with_3.6mm_Cable_Zip_Tie_holes__4880617.zip",
+    "item": "thingiverse-4880617",
+    "md5": "6c19471977a08e0067be0b07d7dd027c",
+    "members": {},
+    "mtime": "1624295410",
+    "result": "archive",
+    "sha1": "7252f5e1b0f1691d7c498d33104e2654e7384a1a",
+    "size": "305115"
+  },
+  "https://archive.org/download/thingiverse-4880694/PS4_Controller_Stand_4880694.zip": {
+    "filename": "PS4_Controller_Stand_4880694.zip",
+    "item": "thingiverse-4880694",
+    "md5": "df5fec396dc48c8606f8acc89343a055",
+    "members": {},
+    "mtime": "1624295664",
+    "result": "archive",
+    "sha1": "145be288822901baeb919f9cd4bc34157994b939",
+    "size": "38551"
+  },
+  "https://archive.org/download/thingiverse-4880918/Ps4_Controller_rack_for_under_desk_4880918.zip": {
+    "filename": "Ps4_Controller_rack_for_under_desk_4880918.zip",
+    "item": "thingiverse-4880918",
+    "md5": "ace825fdafa0b1c43e359b79e383d3b2",
+    "members": {},
+    "mtime": "1624296528",
+    "result": "archive",
+    "sha1": "8ae62bceda5cf4268d6d6c348dd9f65c8c539e99",
+    "size": "578597"
+  },
+  "https://archive.org/download/thingiverse-4881890/Cover_for_ps4_stick_4881890.zip": {
+    "filename": "Cover_for_ps4_stick_4881890.zip",
+    "item": "thingiverse-4881890",
+    "md5": "479765c12eee6f6ada66683c652ffc4c",
+    "members": {},
+    "mtime": "1624303547",
+    "result": "archive",
+    "sha1": "cfa9ce63a70683b0f8f9d46b391a0075395be4f7",
+    "size": "15137"
+  },
+  "https://archive.org/download/thingiverse-4883287/PS4_Bottom_Table_Mount_4883287.zip": {
+    "filename": "PS4_Bottom_Table_Mount_4883287.zip",
+    "item": "thingiverse-4883287",
+    "md5": "ab089b4c126c7a0dd498b203b384f0cd",
+    "members": {},
+    "mtime": "1624306138",
+    "result": "archive",
+    "sha1": "eeca9aad83518371b72b499019f7183892cb782f",
+    "size": "192971"
+  },
+  "https://archive.org/download/thingiverse-4884330/fight_stick_4884330.zip": {
+    "filename": "fight_stick_4884330.zip",
+    "item": "thingiverse-4884330",
+    "md5": "305b1bac0f2c08d7d0fd4d18b0ae9d71",
+    "members": {},
+    "mtime": "1624309993",
+    "result": "archive",
+    "sha1": "80c699c0e47d79dadaf33eacd8c3d3f1ce2d07d0",
+    "size": "17824"
+  },
+  "https://archive.org/download/thingiverse-4884493/Playstation_4_VR_Processor_shelf_mount_4884493.zip": {
+    "filename": "Playstation_4_VR_Processor_shelf_mount_4884493.zip",
+    "item": "thingiverse-4884493",
+    "md5": "56d4757b74c6f5a82074a0c60641fca8",
+    "members": {},
+    "mtime": "1624310553",
+    "result": "archive",
+    "sha1": "36061f46a91a6f1f3e41af10c1a862ab6b1b12d1",
+    "size": "7435"
+  },
+  "https://archive.org/download/thingiverse-4890187/Playstation_4_Pro_cooler_4890187.zip": {
+    "filename": "Playstation_4_Pro_cooler_4890187.zip",
+    "item": "thingiverse-4890187",
+    "md5": "b4b0a4772229289113912f817107580f",
+    "members": {},
+    "mtime": "1625324613",
+    "result": "archive",
+    "sha1": "723da11dcaa544db30987fcaf606cca827070eec",
+    "size": "180376"
+  },
+  "https://archive.org/download/thingiverse-4895031/joystick_ps4_taranis_adapter_gimball_protector_4895031.zip": {
+    "filename": "joystick_ps4_taranis_adapter_gimball_protector_4895031.zip",
+    "item": "thingiverse-4895031",
+    "md5": "1ddeb0a4285db87d9e9b5eb040cf6d24",
+    "members": {},
+    "mtime": "1625341239",
+    "result": "archive",
+    "sha1": "0408ea5a5bb4b0e98581f5eee619dfcfafbcf57f",
+    "size": "390611"
+  },
+  "https://archive.org/download/thingiverse-4897073/Suporte_Articulado_com_acess%C3%B3rios__4897073.zip": {
+    "filename": "Suporte_Articulado_com_acessórios__4897073.zip",
+    "item": "thingiverse-4897073",
+    "md5": "5950f552946be4b916e384891eb98d6d",
+    "members": {},
+    "mtime": "1625329621",
+    "result": "archive",
+    "sha1": "8005aa97dba72dbcd173f57fbf61aff00125b662",
+    "size": "1179067"
+  },
+  "https://archive.org/download/thingiverse-4897172/PS4_camera_rotatable_wall_mount_4897172.zip": {
+    "filename": "PS4_camera_rotatable_wall_mount_4897172.zip",
+    "item": "thingiverse-4897172",
+    "md5": "27fbe5d731c0f3f7f978fd9c8e481e8c",
+    "members": {},
+    "mtime": "1625330342",
+    "result": "archive",
+    "sha1": "5def2b5c866d9da261ed52c9c357ba889ede0e6c",
+    "size": "763176"
+  },
+  "https://archive.org/download/thingiverse-4898421/PS4_Controller_Under_Desk_Mount_4898421.zip": {
+    "filename": "PS4_Controller_Under_Desk_Mount_4898421.zip",
+    "item": "thingiverse-4898421",
+    "md5": "40031b0858a368ae32f4a912609eb6ed",
+    "members": {},
+    "mtime": "1626990106",
+    "result": "archive",
+    "sha1": "e8dad49dc8bd0bdf104bfe0dca427c085623443a",
+    "size": "663151"
+  },
+  "https://archive.org/download/thingiverse-489997/PS4_Controller_holder_489997.zip": {
+    "filename": "PS4_Controller_holder_489997.zip",
+    "item": "thingiverse-489997",
+    "md5": "3952daea870751fae1db47fea2f387e7",
+    "members": {},
+    "mtime": "1617922302",
+    "result": "archive",
+    "sha1": "38ac594c07ddb7194eff85fbbfc1074838c2a5c6",
+    "size": "172222"
+  },
+  "https://archive.org/download/thingiverse-4900926/Soporte_control_PS4_4900926.zip": {
+    "filename": "Soporte_control_PS4_4900926.zip",
+    "item": "thingiverse-4900926",
+    "md5": "ba88c35264a60717dd29fbfb34567e60",
+    "members": {},
+    "mtime": "1626974781",
+    "result": "archive",
+    "sha1": "3d064bdf9eecd505114b7f5fbe7b05f68865c2f5",
+    "size": "25190142"
+  },
+  "https://archive.org/download/thingiverse-4901453/SNES_wireless_controller_USB_charging_stand_4901453.zip": {
+    "filename": "SNES_wireless_controller_USB_charging_stand_4901453.zip",
+    "item": "thingiverse-4901453",
+    "md5": "2b235c2f659164259ab9fd5b281823db",
+    "members": {},
+    "mtime": "1626980331",
+    "result": "archive",
+    "sha1": "27c6325e0bc4ccd09461f04c789aa3a80b993dbb",
+    "size": "340656"
+  },
+  "https://archive.org/download/thingiverse-4902823/Headphone_and_Controller_Stand_4902823.zip": {
+    "filename": "Headphone_and_Controller_Stand_4902823.zip",
+    "item": "thingiverse-4902823",
+    "md5": "2ee185d06d5e984e10faee5cdb36c59d",
+    "members": {},
+    "mtime": "1626995349",
+    "result": "archive",
+    "sha1": "3fcf47300db3be9bc70a0bdeba700d615324defd",
+    "size": "513398"
+  },
+  "https://archive.org/download/thingiverse-4902828/EQUERRE_D%C3%89TAG%C3%88RE_LOGO_SONY_PLAYSTATION_4902828.zip": {
+    "filename": "EQUERRE_DÉTAGÈRE_LOGO_SONY_PLAYSTATION_4902828.zip",
+    "item": "thingiverse-4902828",
+    "md5": "0b92c6575c0bde97d4f878ee5d4530ee",
+    "members": {},
+    "mtime": "1626995390",
+    "result": "archive",
+    "sha1": "9dd0521cc3535bfd059079b12fc3afc18a86a06b",
+    "size": "340784"
+  },
+  "https://archive.org/download/thingiverse-4904467/PS4_Controller_Stand_4904467.zip": {
+    "filename": "PS4_Controller_Stand_4904467.zip",
+    "item": "thingiverse-4904467",
+    "md5": "b336f8b36c1e4f0b9dfaaf3529441066",
+    "members": {},
+    "mtime": "1626967777",
+    "result": "archive",
+    "sha1": "17a9dcf4a04b1f63214e1069c9beb7beac8d0bdf",
+    "size": "296686"
+  },
+  "https://archive.org/download/thingiverse-4905090/gbaHD_case_PS4_controller_4905090.zip": {
+    "filename": "gbaHD_case_PS4_controller_4905090.zip",
+    "item": "thingiverse-4905090",
+    "md5": "b582ca89c16d97271aba049ca4f3029d",
+    "members": {},
+    "mtime": "1626976465",
+    "result": "archive",
+    "sha1": "8fea0bd301f70c133eb85fa792926a75bde36b3a",
+    "size": "1366578"
+  },
+  "https://archive.org/download/thingiverse-4905828/iPhone_12_Magsafe_PS4_Controller_dock_4905828.zip": {
+    "filename": "iPhone_12_Magsafe_PS4_Controller_dock_4905828.zip",
+    "item": "thingiverse-4905828",
+    "md5": "a1ced7bdfa105060107b5d867064575d",
+    "members": {},
+    "mtime": "1626983759",
+    "result": "archive",
+    "sha1": "44d4fd606b9352f665ed8000754e18a831cde9b1",
+    "size": "551491"
+  },
+  "https://archive.org/download/thingiverse-4906860/Dualshock_4_stand_4906860.zip": {
+    "filename": "Dualshock_4_stand_4906860.zip",
+    "item": "thingiverse-4906860",
+    "md5": "f4b146533ec4919956831d1723a1e2e2",
+    "members": {},
+    "mtime": "1626995525",
+    "result": "archive",
+    "sha1": "cefec3fa3acc6f12e27fbb4eea018ad9b77d7b99",
+    "size": "352930"
+  },
+  "https://archive.org/download/thingiverse-4908350/PS4_pro_raiser__4908350.zip": {
+    "filename": "PS4_pro_raiser__4908350.zip",
+    "item": "thingiverse-4908350",
+    "md5": "76b5cefd9dfa5293cd40dc70aaf4b1bc",
+    "members": {},
+    "mtime": "1626966264",
+    "result": "archive",
+    "sha1": "e7834955a5d3a86ade7ca67d9752299d519cec9d",
+    "size": "204574"
+  },
+  "https://archive.org/download/thingiverse-4908851/PS4_%E7%AB%8B%E5%BC%8F%E5%BA%95%E5%BA%A7_4908851.zip": {
+    "filename": "PS4_立式底座_4908851.zip",
+    "item": "thingiverse-4908851",
+    "md5": "6752a0fda1973aa890cbc8c681f870e9",
+    "members": {},
+    "mtime": "1626973105",
+    "result": "archive",
+    "sha1": "683a9a3824cb8ccfb297afad858817ccbdf22362",
+    "size": "229555"
+  },
+  "https://archive.org/download/thingiverse-4909069/TBS_Tango_2_PS4_Stick_ends_4909069.zip": {
+    "filename": "TBS_Tango_2_PS4_Stick_ends_4909069.zip",
+    "item": "thingiverse-4909069",
+    "md5": "e81319bb247c659c8a7cdebb7cbc6f21",
+    "members": {},
+    "mtime": "1626976005",
+    "result": "archive",
+    "sha1": "aeb5faa2efa5ba3ab29aca33a5f0cf7e3699e6f7",
+    "size": "151881"
+  },
+  "https://archive.org/download/thingiverse-4909687/Universal_Controller_Mount_-_gamepad_wall_holder_4909687.zip": {
+    "filename": "Universal_Controller_Mount_-_gamepad_wall_holder_4909687.zip",
+    "item": "thingiverse-4909687",
+    "md5": "4badd73b2b6e44c4134a67f6e9d055c1",
+    "members": {},
+    "mtime": "1626982136",
+    "result": "archive",
+    "sha1": "2ad7f6f38358597e2d56a802759e6113cbf1ca34",
+    "size": "1278109"
+  },
+  "https://archive.org/download/thingiverse-4913558/PS4_Camera_Mount_Peg_Remix_4913558.zip": {
+    "filename": "PS4_Camera_Mount_Peg_Remix_4913558.zip",
+    "item": "thingiverse-4913558",
+    "md5": "577bc9353557e684c0e3fcf663248335",
+    "members": {},
+    "mtime": "1627242390",
+    "result": "archive",
+    "sha1": "623739ae0ba7e2728b888cc4f05e907581b5d67e",
+    "size": "147350"
+  },
+  "https://archive.org/download/thingiverse-4913785/Lock_for_XBOX_One_and_Some_Switch_Pro_Controller_4913785.zip": {
+    "filename": "Lock_for_XBOX_One_and_Some_Switch_Pro_Controller_4913785.zip",
+    "item": "thingiverse-4913785",
+    "md5": "dc4320328dd70732e478465616d1802c",
+    "members": {},
+    "mtime": "1627243214",
+    "result": "archive",
+    "sha1": "d0b5f2f73bd79f16b84917f29913e8e073a37162",
+    "size": "418148"
+  },
+  "https://archive.org/download/thingiverse-4914375/Playstation_Riser_Cooling_Feet_with_Embossed_Icons_4914375.zip": {
+    "filename": "Playstation_Riser_Cooling_Feet_with_Embossed_Icons_4914375.zip",
+    "item": "thingiverse-4914375",
+    "md5": "4b7afb6be567e381fb9f1566cc2ae691",
+    "members": {},
+    "mtime": "1627245340",
+    "result": "archive",
+    "sha1": "2c25197ce49fd95ceb204fe141e5a5eea5e24ece",
+    "size": "13955192"
+  },
+  "https://archive.org/download/thingiverse-4914557/Simple_AFK_Stick_PS4_4914557.zip": {
+    "filename": "Simple_AFK_Stick_PS4_4914557.zip",
+    "item": "thingiverse-4914557",
+    "md5": "50da8b1c255098ce60fefd9da807c203",
+    "members": {},
+    "mtime": "1628473750",
+    "result": "archive",
+    "sha1": "5e1d39b2b007155df70b27a070bcb1bac49467a0",
+    "size": "583411"
+  },
+  "https://archive.org/download/thingiverse-4917114/PSVR_Headset_lenses_protector_for_glasses_4917114.zip": {
+    "filename": "PSVR_Headset_lenses_protector_for_glasses_4917114.zip",
+    "item": "thingiverse-4917114",
+    "md5": "d39efc33dd4511e8e39cfd29ef2b096e",
+    "members": {},
+    "mtime": "1628451631",
+    "result": "archive",
+    "sha1": "8c4b820ceeb6bb1c23078e910da4ba4b1860df0b",
+    "size": "289304"
+  },
+  "https://archive.org/download/thingiverse-4917143/Tripod_PS4_VR_camera_holder_4917143.zip": {
+    "filename": "Tripod_PS4_VR_camera_holder_4917143.zip",
+    "item": "thingiverse-4917143",
+    "md5": "942299ea41dd4a6d6b118866343354e8",
+    "members": {},
+    "mtime": "1628451916",
+    "result": "archive",
+    "sha1": "88a6e59f8b6df40c05c0af9ecd53a6c0328c4ba2",
+    "size": "569599"
+  },
+  "https://archive.org/download/thingiverse-4919594/HeadPhone_PS4_Vertical_4919594.zip": {
+    "filename": "HeadPhone_PS4_Vertical_4919594.zip",
+    "item": "thingiverse-4919594",
+    "md5": "b32a53e915bba3d9687e0b28c825ee90",
+    "members": {},
+    "mtime": "1628476014",
+    "result": "archive",
+    "sha1": "ce25bdc5687f39a0130572d54efb3e169601484e",
+    "size": "427762"
+  },
+  "https://archive.org/download/thingiverse-4919853/PS4_Pro_feet_4919853.zip": {
+    "filename": "PS4_Pro_feet_4919853.zip",
+    "item": "thingiverse-4919853",
+    "md5": "cf88824beaba6cce07b43fa644a334df",
+    "members": {},
+    "mtime": "1628479410",
+    "result": "archive",
+    "sha1": "7bea7e7aee62622209befe162a49a65901e65a2f",
+    "size": "10186"
+  },
+  "https://archive.org/download/thingiverse-4922464/PS_4_PRO_COVER_4922464.zip": {
+    "filename": "PS_4_PRO_COVER_4922464.zip",
+    "item": "thingiverse-4922464",
+    "md5": "bdafe9ede045e046e1315db5e7820818",
+    "members": {},
+    "mtime": "1628464058",
+    "result": "archive",
+    "sha1": "349dbbc0a111a8f3327259862e5c32a5a9702958",
+    "size": "291584"
+  },
+  "https://archive.org/download/thingiverse-4922608/PS_PRO_4_COVER_4922608.zip": {
+    "filename": "PS_PRO_4_COVER_4922608.zip",
+    "item": "thingiverse-4922608",
+    "md5": "cb65ed6878865fc084939568f87ed8da",
+    "members": {},
+    "mtime": "1628465405",
+    "result": "archive",
+    "sha1": "8a6d62540a15aa11110a0a998d8d4d7b5f463cad",
+    "size": "126732"
+  },
+  "https://archive.org/download/thingiverse-4923828/Support_manette_PS4_pour_PS4_PRO_4923828.zip": {
+    "filename": "Support_manette_PS4_pour_PS4_PRO_4923828.zip",
+    "item": "thingiverse-4923828",
+    "md5": "058f7815eb5a4a7b0d99d5b5f3086e32",
+    "members": {},
+    "mtime": "1628479295",
+    "result": "archive",
+    "sha1": "c5634712e01bd9038c13c094266f7440be1b953f",
+    "size": "274272"
+  },
+  "https://archive.org/download/thingiverse-4924520/playstation_4_pro_cover_4924520.zip": {
+    "filename": "playstation_4_pro_cover_4924520.zip",
+    "item": "thingiverse-4924520",
+    "md5": "21eb88ae5c7eece55a0907f6a445f7ea",
+    "members": {},
+    "mtime": "1628446212",
+    "result": "archive",
+    "sha1": "feddb77d0c6355dbd91692eebe3d0a965ecc657c",
+    "size": "291595"
+  },
+  "https://archive.org/download/thingiverse-4925509/minecraft_bee_4925509.zip": {
+    "filename": "minecraft_bee_4925509.zip",
+    "item": "thingiverse-4925509",
+    "md5": "9eb7a1638fa585826089972dbd065085",
+    "members": {},
+    "mtime": "1628455512",
+    "result": "archive",
+    "sha1": "9da6f892e515142e1f117ce722324245f3d0b02a",
+    "size": "7129"
+  },
+  "https://archive.org/download/thingiverse-4927178/PS5_Stand_for_PSTV_4927178.zip": {
+    "filename": "PS5_Stand_for_PSTV_4927178.zip",
+    "item": "thingiverse-4927178",
+    "md5": "e4eaf01d0322faa9d5a57fc7a8cc9a83",
+    "members": {},
+    "mtime": "1628471106",
+    "result": "archive",
+    "sha1": "b76f4e230460b3acd88db556ad2981e24e538814",
+    "size": "899106"
+  },
+  "https://archive.org/download/thingiverse-4927911/Huawei_P20_Case_and_Mount_for_Simracing_-_Simhub_4927911.zip": {
+    "filename": "Huawei_P20_Case_and_Mount_for_Simracing_-_Simhub_4927911.zip",
+    "item": "thingiverse-4927911",
+    "md5": "60f6cb70e16f6b888a56f7fbb4aaeb22",
+    "members": {},
+    "mtime": "1629649879",
+    "result": "archive",
+    "sha1": "7ff8cbdc3a99b1874752e38b0635e9b73817f817",
+    "size": "987854"
+  },
+  "https://archive.org/download/thingiverse-4933269/Cigarette_Holder_attachment_for_source_object_4933269.zip": {
+    "filename": "Cigarette_Holder_attachment_for_source_object_4933269.zip",
+    "item": "thingiverse-4933269",
+    "md5": "d3e550490f68e840115de0f63c82954a",
+    "members": {},
+    "mtime": "1629658402",
+    "result": "archive",
+    "sha1": "32e722eb0bc9918e5f94cd3814aaec57c46bb5c6",
+    "size": "189591"
+  },
+  "https://archive.org/download/thingiverse-4934801/PS4_Controller_for_Wall_4934801.zip": {
+    "filename": "PS4_Controller_for_Wall_4934801.zip",
+    "item": "thingiverse-4934801",
+    "md5": "31ce5d89c059fbe9e5b1e8c0b0e590b3",
+    "members": {},
+    "mtime": "1629668113",
+    "result": "archive",
+    "sha1": "de4c6ce4ae4a33edc9705af7f26ecd022ad65c22",
+    "size": "4940463"
+  },
+  "https://archive.org/download/thingiverse-4937475/PS4_Holder_Leg_4937475.zip": {
+    "filename": "PS4_Holder_Leg_4937475.zip",
+    "item": "thingiverse-4937475",
+    "md5": "bf7f2b77a0a141ac586a9273722db824",
+    "members": {},
+    "mtime": "1631572265",
+    "result": "archive",
+    "sha1": "54340e32122515c0d746f93e9467e2fb3889dc2d",
+    "size": "97717"
+  },
+  "https://archive.org/download/thingiverse-4939550/Replacement_Button_for_a_dualshock_4_4939550.zip": {
+    "filename": "Replacement_Button_for_a_dualshock_4_4939550.zip",
+    "item": "thingiverse-4939550",
+    "md5": "58b3eacb796f23d8d2dfc7232e41a47e",
+    "members": {},
+    "mtime": "1631604167",
+    "result": "archive",
+    "sha1": "51191b8cda4d2c664d27e097c7f134e8bd7577f1",
+    "size": "7694500"
+  },
+  "https://archive.org/download/thingiverse-4940486/Super_Simple_PS4_Controller_Stand_4940486.zip": {
+    "filename": "Super_Simple_PS4_Controller_Stand_4940486.zip",
+    "item": "thingiverse-4940486",
+    "md5": "ef10d7deb3f1f0acd70d8562fd33cd84",
+    "members": {},
+    "mtime": "1631558242",
+    "result": "archive",
+    "sha1": "86ddaba1ce87b9786277333ac58dc7a2c6b0e674",
+    "size": "213370"
+  },
+  "https://archive.org/download/thingiverse-4942111/Mando_Ps4_con_botones_4942111.zip": {
+    "filename": "Mando_Ps4_con_botones_4942111.zip",
+    "item": "thingiverse-4942111",
+    "md5": "11879706f7b845f92d506d5d3b2ef75b",
+    "members": {},
+    "mtime": "1631583487",
+    "result": "archive",
+    "sha1": "48042e6a6b4e5f95ea12aad4b69b770a19471448",
+    "size": "385750"
+  },
+  "https://archive.org/download/thingiverse-4944404/ThrustMaster_HOTA_PS4_Ace_Combat_-_GamingChair_Support_4944404.zip": {
+    "filename": "ThrustMaster_HOTA_PS4_Ace_Combat_-_GamingChair_Support_4944404.zip",
+    "item": "thingiverse-4944404",
+    "md5": "8a8e36c0a6555615766a5986d9f48ee5",
+    "members": {},
+    "mtime": "1631558031",
+    "result": "archive",
+    "sha1": "e38e87d7ca1d13551405fd731d8307890c33917a",
+    "size": "1639042"
+  },
+  "https://archive.org/download/thingiverse-4950137/Controller_Addon_for_Disabled_Gamers_4950137.zip": {
+    "filename": "Controller_Addon_for_Disabled_Gamers_4950137.zip",
+    "item": "thingiverse-4950137",
+    "md5": "b8c8d73a1f92c69e98308b6960f526ad",
+    "members": {},
+    "mtime": "1631586991",
+    "result": "archive",
+    "sha1": "138ed973fc86d0d5401abafe53b952c64dbea53e",
+    "size": "17024636"
+  },
+  "https://archive.org/download/thingiverse-4957265/Playstation_Stick_Tool_4957265.zip": {
+    "filename": "Playstation_Stick_Tool_4957265.zip",
+    "item": "thingiverse-4957265",
+    "md5": "ecdf5537a544f50ce80d8a07d766c8c3",
+    "members": {},
+    "mtime": "1631574368",
+    "result": "archive",
+    "sha1": "bc67c0efdd7bbe78a335e99ad5ade7942cd8edcb",
+    "size": "159844"
+  },
+  "https://archive.org/download/thingiverse-4960360/Playstation_4PS4_Fat_Vertical_Stand__4960360.zip": {
+    "filename": "Playstation_4PS4_Fat_Vertical_Stand__4960360.zip",
+    "item": "thingiverse-4960360",
+    "md5": "afc09801f63f5765ccdfe36bbfcfa3ae",
+    "members": {},
+    "mtime": "1634240648",
+    "result": "archive",
+    "sha1": "8305f35028accea597a0cb98b8931dfd3f607896",
+    "size": "22382"
+  },
+  "https://archive.org/download/thingiverse-4960362/Playstation_4PS4_Pro_Vertical_Stand_4960362.zip": {
+    "filename": "Playstation_4PS4_Pro_Vertical_Stand_4960362.zip",
+    "item": "thingiverse-4960362",
+    "md5": "24d2522ee3dbcc665f5a60c95b498cf1",
+    "members": {},
+    "mtime": "1634240655",
+    "result": "archive",
+    "sha1": "90577a0a2794a345840b29a23a78c9b87a97d94b",
+    "size": "18964"
+  },
+  "https://archive.org/download/thingiverse-4960365/Playstation_4PS4_Slim_Vertical_Stand_4960365.zip": {
+    "filename": "Playstation_4PS4_Slim_Vertical_Stand_4960365.zip",
+    "item": "thingiverse-4960365",
+    "md5": "f2ceab3fef790208b3d677fa812de6dd",
+    "members": {},
+    "mtime": "1634240708",
+    "result": "archive",
+    "sha1": "9d6125f3d8b1c3b9d767433e91f4810241da3e1d",
+    "size": "14741"
+  },
+  "https://archive.org/download/thingiverse-4960746/Galaxy_Z_Fold_3_Upper_4960746.zip": {
+    "filename": "Galaxy_Z_Fold_3_Upper_4960746.zip",
+    "item": "thingiverse-4960746",
+    "md5": "d57b9150f24b290c05194d045f103d53",
+    "members": {},
+    "mtime": "1634247693",
+    "result": "archive",
+    "sha1": "b6c98b63463e175199444b4969641c28779e56ea",
+    "size": "178089"
+  },
+  "https://archive.org/download/thingiverse-4963026/Videogame_Shelf_Labels_4963026.zip": {
+    "filename": "Videogame_Shelf_Labels_4963026.zip",
+    "item": "thingiverse-4963026",
+    "md5": "6a2b6b48cd85323a622c3c3ff4c8e82c",
+    "members": {},
+    "mtime": "1634289441",
+    "result": "archive",
+    "sha1": "acc3252a9e2d29f7bdfc61cc23650d94ec826113",
+    "size": "4769503"
+  },
+  "https://archive.org/download/thingiverse-4963956/PS4_Controller_Stand_perfect_fit_4963956.zip": {
+    "filename": "PS4_Controller_Stand_perfect_fit_4963956.zip",
+    "item": "thingiverse-4963956",
+    "md5": "4ff9a3b365e19d28ee4c4d4fed342c34",
+    "members": {},
+    "mtime": "1634236013",
+    "result": "archive",
+    "sha1": "de599883adea972cedfc614415b66e27ab44f80c",
+    "size": "1315883"
+  },
+  "https://archive.org/download/thingiverse-4967602/PS4_Inverted_Xtander_Clip_4967602.zip": {
+    "filename": "PS4_Inverted_Xtander_Clip_4967602.zip",
+    "item": "thingiverse-4967602",
+    "md5": "e36abccbff29f3f86c7e97d6a77f51ec",
+    "members": {},
+    "mtime": "1634233907",
+    "result": "archive",
+    "sha1": "490504bbaae0b2f3999b6a891e8c992070ffe264",
+    "size": "303822"
+  },
+  "https://archive.org/download/thingiverse-4969193/Batman_Support_Free_Remix_4969193.zip": {
+    "filename": "Batman_Support_Free_Remix_4969193.zip",
+    "item": "thingiverse-4969193",
+    "md5": "bd92d9c8d31005afd074561c5b5f488f",
+    "members": {},
+    "mtime": "1634233445",
+    "result": "archive",
+    "sha1": "3c5ef26ebccdf2299e1ab658e124ed9e97342d04",
+    "size": "42231999"
+  },
+  "https://archive.org/download/thingiverse-4970264/_soporte_control_y_audifonos_ps4_4970264.zip": {
+    "filename": "_soporte_control_y_audifonos_ps4_4970264.zip",
+    "item": "thingiverse-4970264",
+    "md5": "4cbc4d88cc95f91d5058ab4938085ceb",
+    "members": {},
+    "mtime": "1634255420",
+    "result": "archive",
+    "sha1": "73f4cee656db63e5cd01aeb60000e834a1abc143",
+    "size": "354420"
+  },
+  "https://archive.org/download/thingiverse-4972337/Playstation_VR_FarPoint_gun_handle_4972337.zip": {
+    "filename": "Playstation_VR_FarPoint_gun_handle_4972337.zip",
+    "item": "thingiverse-4972337",
+    "md5": "befaa714be8a6a1ea4f31c10285aca37",
+    "members": {},
+    "mtime": "1634224870",
+    "result": "archive",
+    "sha1": "6e7c8645e683552f8680e0250e393c001e12b502",
+    "size": "840805"
+  },
+  "https://archive.org/download/thingiverse-4972505/Escadron_Variante_Alpha_du_OpenActionFigures-19_4972505.zip": {
+    "filename": "Escadron_Variante_Alpha_du_OpenActionFigures-19_4972505.zip",
+    "item": "thingiverse-4972505",
+    "md5": "8521eae976726cc25e229e03a01de8ff",
+    "members": {},
+    "mtime": "1634227956",
+    "result": "archive",
+    "sha1": "55f33340e4efb6754208ba856b8c5af6eb61423e",
+    "size": "1083476"
+  },
+  "https://archive.org/download/thingiverse-4973431/Under_desk_Headphone_Mount_4973431.zip": {
+    "filename": "Under_desk_Headphone_Mount_4973431.zip",
+    "item": "thingiverse-4973431",
+    "md5": "bf25e25cfec312519598f85e87ef2872",
+    "members": {},
+    "mtime": "1634250413",
+    "result": "archive",
+    "sha1": "1e248efb892333c273e7fcd90d0ea5e8a2d16b44",
+    "size": "217758"
+  },
+  "https://archive.org/download/thingiverse-4974091/Xbox_Buttons_for_PS4_Controller_4974091.zip": {
+    "filename": "Xbox_Buttons_for_PS4_Controller_4974091.zip",
+    "item": "thingiverse-4974091",
+    "md5": "564e40061e9fac884e6da59f072fdd84",
+    "members": {},
+    "mtime": "1634261189",
+    "result": "archive",
+    "sha1": "1f41b37a519e9fe5769c72e5b5c6f3197acf24dc",
+    "size": "1042355"
+  },
+  "https://archive.org/download/thingiverse-4974384/Playstation_4_Pro_L%C3%BCfter_Abdeckung_4974384.zip": {
+    "filename": "Playstation_4_Pro_Lüfter_Abdeckung_4974384.zip",
+    "item": "thingiverse-4974384",
+    "md5": "feeb6fd58141753feb14be096ae2124b",
+    "members": {},
+    "mtime": "1634266770",
+    "result": "archive",
+    "sha1": "fe4a06be11e196798e593a776132e633b96b0fdd",
+    "size": "209272"
+  },
+  "https://archive.org/download/thingiverse-4974598/4_Ps_Move_holder_4974598.zip": {
+    "filename": "4_Ps_Move_holder_4974598.zip",
+    "item": "thingiverse-4974598",
+    "md5": "9fc3b17eb15bdda3fe27f013427a1d99",
+    "members": {},
+    "mtime": "1634270535",
+    "result": "archive",
+    "sha1": "1954c75077d2c2df37b1a1a10452f847a17a8d7d",
+    "size": "276026"
+  },
+  "https://archive.org/download/thingiverse-4976062/drivehub_holder_for_fanatec_clubsport_base_4976062.zip": {
+    "filename": "drivehub_holder_for_fanatec_clubsport_base_4976062.zip",
+    "item": "thingiverse-4976062",
+    "md5": "39b14fa87e0512d0dcf2ed7803555de4",
+    "members": {},
+    "mtime": "1634229410",
+    "result": "archive",
+    "sha1": "52ea0cd4c31910b99dba56bfd6304d725c7d7835",
+    "size": "471039"
+  },
+  "https://archive.org/download/thingiverse-4979167/PS4_HDD_Bracket_4979167.zip": {
+    "filename": "PS4_HDD_Bracket_4979167.zip",
+    "item": "thingiverse-4979167",
+    "md5": "162323ca46201889e3049c9fc01d068d",
+    "members": {},
+    "mtime": "1634222800",
+    "result": "archive",
+    "sha1": "c05f39923d7d13df557a100f85022953f2a33854",
+    "size": "573828"
+  },
+  "https://archive.org/download/thingiverse-4980673/Ultimaker_3__S3_Cover_mit_HEPA_Filter_4980673.zip": {
+    "filename": "Ultimaker_3__S3_Cover_mit_HEPA_Filter_4980673.zip",
+    "item": "thingiverse-4980673",
+    "md5": "1c34854e36ffc020638ee25a25bd842d",
+    "members": {},
+    "mtime": "1634256536",
+    "result": "archive",
+    "sha1": "73e547132f3b134c4cf3fc99951ca8c9ad10a2b3",
+    "size": "5438669"
+  },
+  "https://archive.org/download/thingiverse-4987345/Spider-Man_Nor_PS4_mask_4987345.zip": {
+    "filename": "Spider-Man_Nor_PS4_mask_4987345.zip",
+    "item": "thingiverse-4987345",
+    "md5": "e3d0501c5b5c899c55af946d158b82ae",
+    "members": {},
+    "mtime": "1635282848",
+    "result": "archive",
+    "sha1": "ffbf7f9cc96293e99d6a4bb4d93dc13b22c4f9a3",
+    "size": "1475919"
+  },
+  "https://archive.org/download/thingiverse-5008507/Castle_Crashers_Costume_Helmet_5008507.zip": {
+    "filename": "Castle_Crashers_Costume_Helmet_5008507.zip",
+    "item": "thingiverse-5008507",
+    "md5": "271be56381db2186569979cdf89febc6",
+    "members": {},
+    "mtime": "1635286246",
+    "result": "archive",
+    "sha1": "6f4ca5c55c5c8dfcc090afd4f16688ee868b1be1",
+    "size": "956153"
+  },
+  "https://archive.org/download/thingiverse-5014127/DS4_holder_for_modular_mounting_system_5014127.zip": {
+    "filename": "DS4_holder_for_modular_mounting_system_5014127.zip",
+    "item": "thingiverse-5014127",
+    "md5": "fac4ff2ecb44176563a5fb9843f30a0f",
+    "members": {},
+    "mtime": "1635290514",
+    "result": "archive",
+    "sha1": "c51454c4b62bb9c0ab6c0254769997334b315e6a",
+    "size": "7929877"
+  },
+  "https://archive.org/download/thingiverse-5014484/Tojo_Clan_Crest_Coin_Yakuza_5014484.zip": {
+    "filename": "Tojo_Clan_Crest_Coin_Yakuza_5014484.zip",
+    "item": "thingiverse-5014484",
+    "md5": "7980a7f564e34fbf61d5817da2163e58",
+    "members": {},
+    "mtime": "1635290755",
+    "result": "archive",
+    "sha1": "15be2f3b6336ec158cc7141c433d7eb5ad2d026f",
+    "size": "256958"
+  },
+  "https://archive.org/download/thingiverse-5016086/Tojo_Clan_Coin_Yakuza_5016086.zip": {
+    "filename": "Tojo_Clan_Coin_Yakuza_5016086.zip",
+    "item": "thingiverse-5016086",
+    "md5": "f465b43d285a288b5627917efc338da6",
+    "members": {},
+    "mtime": "1635286950",
+    "result": "archive",
+    "sha1": "5ca66b665cce993251f99251bd3fe3680aa2b713",
+    "size": "78051"
+  },
+  "https://archive.org/download/thingiverse-5020613/_PS4_fat_wall_mount_5020613.zip": {
+    "filename": "_PS4_fat_wall_mount_5020613.zip",
+    "item": "thingiverse-5020613",
+    "md5": "e0fcd1bb1794adbff5c88d11f485e405",
+    "members": {},
+    "mtime": "1635537634",
+    "result": "archive",
+    "sha1": "2035427ddbe42b8d9d24948270ad7e86795a4e64",
+    "size": "1568818"
+  },
+  "https://archive.org/download/thingiverse-5021889/PS4_Pro_vertical_support_5021889.zip": {
+    "filename": "PS4_Pro_vertical_support_5021889.zip",
+    "item": "thingiverse-5021889",
+    "md5": "b83326d623f9c68c8642ff475ae3366d",
+    "members": {},
+    "mtime": "1635526815",
+    "result": "archive",
+    "sha1": "da3e351e28a4c7bd85330038bb5ca11f277f5360",
+    "size": "949067"
+  },
+  "https://archive.org/download/thingiverse-5022419/Seagate_HDD_Holder_PS5_5022419.zip": {
+    "filename": "Seagate_HDD_Holder_PS5_5022419.zip",
+    "item": "thingiverse-5022419",
+    "md5": "d91898f203af81c118387ad26699a3fa",
+    "members": {},
+    "mtime": "1635531590",
+    "result": "archive",
+    "sha1": "255f0896554a3500d2c72beffce7cc6e26161da3",
+    "size": "208832"
+  },
+  "https://archive.org/download/thingiverse-5023151/PS4_Tab_5023151.zip": {
+    "filename": "PS4_Tab_5023151.zip",
+    "item": "thingiverse-5023151",
+    "md5": "6979baea90912138c6301a156176712a",
+    "members": {},
+    "mtime": "1635539574",
+    "result": "archive",
+    "sha1": "1e616ede884209f2d4dc35ad979f8d74fb59d73f",
+    "size": "15227302"
+  },
+  "https://archive.org/download/thingiverse-5023363/PS4_Camera_mount_-_fits_LG_5023363.zip": {
+    "filename": "PS4_Camera_mount_-_fits_LG_5023363.zip",
+    "item": "thingiverse-5023363",
+    "md5": "462dc14be3a4946b96a33d6a6539ba8d",
+    "members": {},
+    "mtime": "1635541426",
+    "result": "archive",
+    "sha1": "c6f8e770bc585a9d71c1c57332417cc1a0eea961",
+    "size": "45042"
+  },
+  "https://archive.org/download/thingiverse-5027892/DualShock_4_PS4_Controller_Wall_Holder_-_Command_Strip_Mount_5027892.zip": {
+    "filename": "DualShock_4_PS4_Controller_Wall_Holder_-_Command_Strip_Mount_5027892.zip",
+    "item": "thingiverse-5027892",
+    "md5": "62840cb393d4d0fc1b215e7b450ffb51",
+    "members": {},
+    "mtime": "1635550837",
+    "result": "archive",
+    "sha1": "04027c5a77597b90f08b28d47dd0569e1091284c",
+    "size": "194061"
+  },
+  "https://archive.org/download/thingiverse-5030623/Higgs_Mask_5030623.zip": {
+    "filename": "Higgs_Mask_5030623.zip",
+    "item": "thingiverse-5030623",
+    "md5": "4a2828029997d55892db117cc451408d",
+    "members": {},
+    "mtime": "1635545857",
+    "result": "archive",
+    "sha1": "b49d00590baa8d6413c2887d81fa717b495c96b6",
+    "size": "148588"
+  },
+  "https://archive.org/download/thingiverse-5031587/Ps4_Pro_Wall_Mount_v2_5031587.zip": {
+    "filename": "Ps4_Pro_Wall_Mount_v2_5031587.zip",
+    "item": "thingiverse-5031587",
+    "md5": "28571383a7c4320e76da7bdb5a3b071a",
+    "members": {},
+    "mtime": "1636383048",
+    "result": "archive",
+    "sha1": "aba4cc340299e89c30b3bb15378813ecf5f93bf6",
+    "size": "354256"
+  },
+  "https://archive.org/download/thingiverse-5033887/Controller_holder_for_Ps4_charging_display_5033887.zip": {
+    "filename": "Controller_holder_for_Ps4_charging_display_5033887.zip",
+    "item": "thingiverse-5033887",
+    "md5": "81beff1f3072d6fd596d8dc6552fb8a5",
+    "members": {},
+    "mtime": "1636397750",
+    "result": "archive",
+    "sha1": "8b16e5d8ea7388be4182aca43bbfd13155eab3ff",
+    "size": "776620"
+  },
+  "https://archive.org/download/thingiverse-5034806/PS4_AFK_with_logo_5034806.zip": {
+    "filename": "PS4_AFK_with_logo_5034806.zip",
+    "item": "thingiverse-5034806",
+    "md5": "4a72442da75777f2995f9a84cade31e7",
+    "members": {},
+    "mtime": "1636382879",
+    "result": "archive",
+    "sha1": "e86b44bca17594cc2f7bc04bed941620e2d9984c",
+    "size": "333362"
+  },
+  "https://archive.org/download/thingiverse-5041780/PS4_Controller_Stand_5041780.zip": {
+    "filename": "PS4_Controller_Stand_5041780.zip",
+    "item": "thingiverse-5041780",
+    "md5": "992e1ac0ba378feda151879ba601ee18",
+    "members": {},
+    "mtime": "1636389687",
+    "result": "archive",
+    "sha1": "5149ae767a54fb4701f7ca61a168c61e15087149",
+    "size": "44133"
+  },
+  "https://archive.org/download/thingiverse-5072365/5072365.zip": {
+    "filename": "5072365.zip",
+    "item": "thingiverse-5072365",
+    "md5": "afa787629a33a66c49de054d7f815ce4",
+    "members": {},
+    "mtime": "1636383599",
+    "result": "archive",
+    "sha1": "a7c4a62a6cf91a574b4dacef7a134d3482c14e04",
+    "size": "27350"
+  },
+  "https://archive.org/download/thingiverse-5072747/5072747.zip": {
+    "filename": "5072747.zip",
+    "item": "thingiverse-5072747",
+    "md5": "5f85666856f20a773b407a745a6481a2",
+    "members": {},
+    "mtime": "1636388302",
+    "result": "archive",
+    "sha1": "61363b53e7bd4f09dc8f0ff67e29915c5c2ab66c",
+    "size": "25834"
+  },
+  "https://archive.org/download/thingiverse-507827/Destinycrucible_Autoplaying_robot_507827.zip": {
+    "filename": "Destinycrucible_Autoplaying_robot_507827.zip",
+    "item": "thingiverse-507827",
+    "md5": "6403b46301e0ae8bc5152229f5d13e6b",
+    "members": {},
+    "mtime": "1617930826",
+    "result": "archive",
+    "sha1": "c412585dc3a9a2b810a38a0f8ce5381b7bb5e759",
+    "size": "37523"
+  },
+  "https://archive.org/download/thingiverse-5081783/5081783.zip": {
+    "filename": "5081783.zip",
+    "item": "thingiverse-5081783",
+    "md5": "54ef08b74d77e0a44904ad1d78f3e6be",
+    "members": {},
+    "mtime": "1636386569",
+    "result": "archive",
+    "sha1": "31518ecd2d9c0d7ae66aed2d119d746d084508b7",
+    "size": "5603412"
+  },
+  "https://archive.org/download/thingiverse-5087077/5087077.zip": {
+    "filename": "5087077.zip",
+    "item": "thingiverse-5087077",
+    "md5": "11ccf097d0f3644e46ff06cf18e2b590",
+    "members": {},
+    "mtime": "1636403117",
+    "result": "archive",
+    "sha1": "be65b9eaa2de1afb93fec2087329505dfe45b6c8",
+    "size": "207354"
+  },
+  "https://archive.org/download/thingiverse-5087577/5087577.zip": {
+    "filename": "5087577.zip",
+    "item": "thingiverse-5087577",
+    "md5": "6752817f1fe75c4f8f4586af36c63e5a",
+    "members": {},
+    "mtime": "1636391913",
+    "result": "archive",
+    "sha1": "efd5ce1b97eb3e6124ba49b41669956f2c03eff0",
+    "size": "664252"
+  },
   "https://archive.org/download/tmnt-shredder-ps-4-mod-pack/AprilModsUP1482-CUSA30991_00-TMNTSRDOTEMUSIEA-A0102-V0100.pkg": {
     "filename": "AprilModsUP1482-CUSA30991_00-TMNTSRDOTEMUSIEA-A0102-V0100.pkg",
     "header": {
