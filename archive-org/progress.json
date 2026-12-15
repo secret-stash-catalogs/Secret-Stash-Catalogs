@@ -1,6 +1,6 @@
 {
   "((mediatype:software OR mediatype:data) AND (ps4 OR fpkg OR \"PlayStation 4\")) OR subject:PS4 OR subject:FPKG OR title:\"PS4 PKG\" OR format:PKG OR identifier:ps4* OR identifier:cusa*": {
-    "after": "under-defeat-jp-2006-shoot-em-up-bin-cdi-chd-gdi-dreamcast",
+    "after": "wiki-marvel-spiderman-ps4.fandom.com-20261125",
     "retry": [
       "libretro-thumbnails_archive",
       "minecraft-stuff_202603",
