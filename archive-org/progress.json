@@ -1,11 +1,10 @@
 {
   "((mediatype:software OR mediatype:data) AND (ps4 OR fpkg OR \"PlayStation 4\")) OR subject:PS4 OR subject:FPKG OR title:\"PS4 PKG\" OR format:PKG OR identifier:ps4* OR identifier:cusa*": {
-    "after": "PS4-Patch-Firmwares",
+    "after": "ps4-permanent-themes-archive",
     "retry": [
       "libretro-thumbnails_archive",
       "minecraft-stuff_202603",
-      "ps-4-retroarch-usbpart-1",
-      "ps4-games-part1"
+      "ps-4-retroarch-usbpart-1"
     ],
     "since": null,
     "until": "2026-12-11T17:58:23Z"
