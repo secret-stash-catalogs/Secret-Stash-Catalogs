@@ -63359,6 +63359,16 @@
     "sha1": "a53c54805fc5046e5c6dc108c5304f7ac3861370",
     "size": "3291"
   },
+  "https://archive.org/download/CUSA-40400/CUSA-40400_logs.zip": {
+    "filename": "CUSA-40400_logs.zip",
+    "item": "CUSA-40400",
+    "md5": "fc26a69e59f55e7c7842dd2a1be9af2b",
+    "members": {},
+    "mtime": "1797440737",
+    "result": "archive",
+    "sha1": "81c8d97afb1db2fdc0a25580f327350b799b0529",
+    "size": "3314"
+  },
   "https://archive.org/download/CUSA0-1715/CUSA01715_00-0000-A0100-V0101.pkg": {
     "filename": "CUSA01715_00-0000-A0100-V0101.pkg",
     "header": {
@@ -260370,6 +260380,16 @@
     "sha1": "3201a22d05426c122866e9ff53554e1eb6b73005",
     "size": "9988473631"
   },
+  "https://archive.org/download/gundambreaker3destructionedition/GB3-Enhanced.zip": {
+    "filename": "GB3-Enhanced.zip",
+    "item": "gundambreaker3destructionedition",
+    "md5": "0a50ad2073bd9809dd367dfd6960fef9",
+    "members": {},
+    "mtime": "1797473298",
+    "result": "archive",
+    "sha1": "767c8018f425c7ba95dc3fb2aa867ed252c361dd",
+    "size": "786159968"
+  },
   "https://archive.org/download/gunvolt-chronicles-luminous-avenger-i-x-i-x-2-japanese-famitsu-strategy-guide/Gunvolt%20Chronicles%20Luminous%20Avenger%20iX%20%26%20iX%202%20Japanese%20Famitsu%20Strategy%20Guide%20%28English%20Translated%29_daisy.zip": {
     "filename": "Gunvolt Chronicles Luminous Avenger iX & iX 2 Japanese Famitsu Strategy Guide (English Translated)_daisy.zip",
     "item": "gunvolt-chronicles-luminous-avenger-i-x-i-x-2-japanese-famitsu-strategy-guide",
@@ -345993,6 +346013,54 @@
     "result": "archive",
     "sha1": "2f8a87fad0cc6a6e3a875133ff85d1abffd9c1a6",
     "size": "6867"
+  },
+  "https://archive.org/download/new-super-mario-bros.-wii-eng-ps-4/New%20Super%20Mario%20Bros.%20Wii%20%5BEng%2B%5D_PS4.pkg": {
+    "filename": "New Super Mario Bros. Wii [Eng+]_PS4.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "IV0000-DLPH00010_00-NEWSUPERMARIOBRO",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 579796992
+    },
+    "images": {
+      "cover": "images/eeb7bb99ef44bfa830023fac33921f297bc138544bea1a6dbe24205490583aaa.jpg"
+    },
+    "item": "new-super-mario-bros.-wii-eng-ps-4",
+    "kind": "game",
+    "md5": "80d6b9084d98738029b02e634cae5d68",
+    "min_fw": "1.00",
+    "mtime": "1797457481",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 2,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "IV0000-DLPH00010_00-NEWSUPERMARIOBRO",
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20261216,st_type=digital50,img0_l0_size=553,img0_l1_size=0,img0_sc_ksize=1024,img0_pc_ksize=960",
+      "PUBTOOLVER": 59179008,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 16777216,
+      "TITLE": "New Super Mario Bros. Wii",
+      "TITLE_ID": "DLPH00010",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "78f0ef3dc7ba55c1a4a03a00fb83fcdf6e470c96",
+    "size": 579796992,
+    "status": "cataloged",
+    "system_firmware": "1.00",
+    "title_id": "DLPH00010"
   },
   "https://archive.org/download/nfs-carbon-meta-reccion-v-4.2/NFS%20Carbon%20Meta%20Reccion%20v4.2.pkg": {
     "filename": "NFS Carbon Meta Reccion v4.2.pkg",
@@ -728259,6 +728327,56 @@
     "result": "archive",
     "sha1": "28f57b44e4080bf66f40d6d3f3587d97ec19b829",
     "size": "648674231"
+  },
+  "https://archive.org/download/ruina-ps2-the-simpsons-hit-and-run-slus20624/The-simpsons-hit-and-run_SLUS20624.pkg": {
+    "filename": "The-simpsons-hit-and-run_SLUS20624.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP9000-SLUS20624_00-SLUS206240000001",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 927072256
+    },
+    "images": {
+      "cover": "images/2032fe3fb2bc09148b99b34fa9eaa0f89cba0d5857cf441b4725e0fa791b9a8b.jpg"
+    },
+    "item": "ruina-ps2-the-simpsons-hit-and-run-slus20624",
+    "kind": "game",
+    "md5": "efb2b0471c1b9aedcfa047afa4cc87ee",
+    "min_fw": "2.00",
+    "mtime": "1797472098",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 0,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "UP9000-SLUS20624_00-SLUS206240000001",
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 5,
+      "PUBTOOLINFO": "c_date=20250722,st_type=digital50,img0_l0_size=885,img0_l1_size=0,img0_sc_ksize=4096,img0_pc_ksize=1344",
+      "PUBTOOLVER": 59179008,
+      "REMOTE_PLAY_KEY_ASSIGN": 0,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 33554432,
+      "TITLE": "The Simpsons Hit and Run",
+      "TITLE_ID": "SLUS20624",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "54cca9ceb6e8d0dbdb2c88b8e90c0446aa3890a8",
+    "size": 927072256,
+    "status": "cataloged",
+    "system_firmware": "2.00",
+    "title_id": "SLUS20624"
   },
   "https://archive.org/download/rule-of-rose-usa_202210/Rule%20of%20rose%20USA.pkg": {
     "backport_evidence": [
