@@ -87588,6 +87588,56 @@
     "system_firmware": null,
     "title_id": "APOL00004"
   },
+  "https://archive.org/download/app_20261217/app.pkg": {
+    "filename": "app.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP8902-CUSA02394_00-WEAREDOOMED00000",
+      "content_type": 26,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 34013184
+    },
+    "images": {
+      "cover": "images/9eeb4c8d598a6a0511e05e280203476c41290684399b8954798a424f136d8366.jpg"
+    },
+    "item": "app_20261217",
+    "kind": "game",
+    "md5": "36247b9cb60fb0809579ba50a0066512",
+    "min_fw": "2.00",
+    "mtime": "1797526310",
+    "param_sfo": {
+      "APP_TYPE": 1,
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 2,
+      "CATEGORY": "gd",
+      "CONTENT_ID": "EP8902-CUSA02394_00-WEAREDOOMED00000",
+      "DOWNLOAD_DATA_SIZE": 0,
+      "FORMAT": "obs",
+      "PARENTAL_LEVEL": 3,
+      "PUBTOOLINFO": "c_date=20181010,sdk_ver=02000000,st_type=digital50,img0_l0_size=33,img0_l1_size=0,img0_sc_ksize=2560,img0_pc_ksize=576",
+      "PUBTOOLVER": 54001664,
+      "REMOTE_PLAY_KEY_ASSIGN": 1,
+      "SERVICE_ID_ADDCONT_ADD_1": "",
+      "SERVICE_ID_ADDCONT_ADD_2": "",
+      "SERVICE_ID_ADDCONT_ADD_3": "",
+      "SERVICE_ID_ADDCONT_ADD_4": "",
+      "SERVICE_ID_ADDCONT_ADD_5": "",
+      "SERVICE_ID_ADDCONT_ADD_6": "",
+      "SERVICE_ID_ADDCONT_ADD_7": "",
+      "SYSTEM_VER": 33554432,
+      "TITLE": "WE ARE DOOMED",
+      "TITLE_ID": "CUSA02394",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": "2.00",
+    "sha1": "c2064c243ac2a040f31888b3c075aab705f55bd2",
+    "size": 34013184,
+    "status": "cataloged",
+    "system_firmware": "2.00",
+    "title_id": "CUSA02394"
+  },
   "https://archive.org/download/arcade_mpatrol/mpatrol.zip": {
     "filename": "mpatrol.zip",
     "item": "arcade_mpatrol",
@@ -107045,6 +107095,228 @@
     "status": "cataloged",
     "system_firmware": "5.05",
     "title_id": "CUSA11628"
+  },
+  "https://archive.org/download/cusa-12112-persona-4-dancing-all-night-video-best-friends-dlc-fxd/CUSA12112_PERSONA_4_DANCING_ALL_NIGHT_NAOTOS_GIRL_UNIFORM_SET_DLC_FXD.pkg": {
+    "filename": "CUSA12112_PERSONA_4_DANCING_ALL_NIGHT_NAOTOS_GIRL_UNIFORM_SET_DLC_FXD.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP2611-CUSA12112_00-ADDCONTDLCF00001",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/74a9f0960cf0e953a4b4d7f1fdb198e64f60ae4ed03737812ccb8babcb97cbbe.jpg"
+    },
+    "item": "cusa-12112-persona-4-dancing-all-night-video-best-friends-dlc-fxd",
+    "kind": "dlc",
+    "md5": "56d978dffc37998494eedb92cc7827c9",
+    "min_fw": null,
+    "mtime": "1797540291",
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP2611-CUSA12112_00-ADDCONTDLCF00001",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20180904,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "P4D: Naoto's Girl Uniform Set",
+      "TITLE_ID": "CUSA12112",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "99e505f10079380648463b24e20f73cb620b839f",
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12112"
+  },
+  "https://archive.org/download/cusa-12112-persona-4-dancing-all-night-video-best-friends-dlc-fxd/CUSA12112_PERSONA_4_DANCING_ALL_NIGHT_ORIGINAL_STAGE_COSTUME_SET_A_DLC_FXD.pkg": {
+    "filename": "CUSA12112_PERSONA_4_DANCING_ALL_NIGHT_ORIGINAL_STAGE_COSTUME_SET_A_DLC_FXD.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP2611-CUSA12112_00-ADDCONTDLCF00002",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/5132c4176af68fb78ae80653704299dd8a2978651ec639000f9d1e56cfe383bd.jpg"
+    },
+    "item": "cusa-12112-persona-4-dancing-all-night-video-best-friends-dlc-fxd",
+    "kind": "dlc",
+    "md5": "a9e8dab009193ca20fdf4d2b87588ca6",
+    "min_fw": null,
+    "mtime": "1797540356",
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP2611-CUSA12112_00-ADDCONTDLCF00002",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20180904,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "P4D: Original Stage Costume Set A",
+      "TITLE_ID": "CUSA12112",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "41debc7365f0c88e66d40ea4e9875a56931b401d",
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12112"
+  },
+  "https://archive.org/download/cusa-12112-persona-4-dancing-all-night-video-best-friends-dlc-fxd/CUSA12112_PERSONA_4_DANCING_ALL_NIGHT_ORIGINAL_STAGE_COSTUME_SET_B_DLC_FXD.pkg": {
+    "filename": "CUSA12112_PERSONA_4_DANCING_ALL_NIGHT_ORIGINAL_STAGE_COSTUME_SET_B_DLC_FXD.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP2611-CUSA12112_00-ADDCONTDLCF00013",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/f93a7ccb1bee6119c183d37e60606fdc46dc8199748be79c2025554112e160c6.jpg"
+    },
+    "item": "cusa-12112-persona-4-dancing-all-night-video-best-friends-dlc-fxd",
+    "kind": "dlc",
+    "md5": "043dfbc53610749a7b346bb271ae321a",
+    "min_fw": null,
+    "mtime": "1797540361",
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP2611-CUSA12112_00-ADDCONTDLCF00013",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20180904,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "P4D: Original Stage Costume Set B",
+      "TITLE_ID": "CUSA12112",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "ab39a6191cebbabdc724726cfe7aa590d7034fed",
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12112"
+  },
+  "https://archive.org/download/cusa-12112-persona-4-dancing-all-night-video-best-friends-dlc-fxd/CUSA12112_PERSONA_4_DANCING_ALL_NIGHT_ORIGINAL_STAGE_COSTUME_SET_C_DLC_FXD.pkg": {
+    "filename": "CUSA12112_PERSONA_4_DANCING_ALL_NIGHT_ORIGINAL_STAGE_COSTUME_SET_C_DLC_FXD.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP2611-CUSA12112_00-ADDCONTDLCF00014",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/c226568782a1ab4b5bb724115d66239088a43e4acd110ba775c00f64086b0874.jpg"
+    },
+    "item": "cusa-12112-persona-4-dancing-all-night-video-best-friends-dlc-fxd",
+    "kind": "dlc",
+    "md5": "c3b40687566a43d77f527848602eb891",
+    "min_fw": null,
+    "mtime": "1797540366",
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP2611-CUSA12112_00-ADDCONTDLCF00014",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20180904,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "P4D: Original Stage Costume Set C",
+      "TITLE_ID": "CUSA12112",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "5e66aeac776922e05886f5b299798f2369c37eeb",
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12112"
+  },
+  "https://archive.org/download/cusa-12112-persona-4-dancing-all-night-video-best-friends-dlc-fxd/CUSA12112_PERSONA_4_DANCING_ALL_NIGHT_P_COLOR_SELECTION_SET_1_DLC_FXD.pkg": {
+    "filename": "CUSA12112_PERSONA_4_DANCING_ALL_NIGHT_P_COLOR_SELECTION_SET_1_DLC_FXD.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP2611-CUSA12112_00-ADDCONTDLCF00015",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/3097446dfa9df9ed88fea3709e54f5ec781c9cb22c3f5029e75d76138ba4e974.jpg"
+    },
+    "item": "cusa-12112-persona-4-dancing-all-night-video-best-friends-dlc-fxd",
+    "kind": "dlc",
+    "md5": "ac833575e9cbd0fd9adfc14f1b36b697",
+    "min_fw": null,
+    "mtime": "1797540400",
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP2611-CUSA12112_00-ADDCONTDLCF00015",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20180904,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "P4D: P Color Selection Set",
+      "TITLE_ID": "CUSA12112",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "e865034fccbb38e9e4bdd19a7b5246817f163220",
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12112"
+  },
+  "https://archive.org/download/cusa-12112-persona-4-dancing-all-night-video-best-friends-dlc-fxd/CUSA12112_PERSONA_4_DANCING_ALL_NIGHT_P_COLOR_SELECTION_SET_2_DLC_FXD.pkg": {
+    "filename": "CUSA12112_PERSONA_4_DANCING_ALL_NIGHT_P_COLOR_SELECTION_SET_2_DLC_FXD.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP2611-CUSA12112_00-ADDCONTDLCF00016",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/87254bf2a1b3913bb95f905244f2c33b670a2f8e52f5ac9a0e4a17bbd184a0a8.jpg"
+    },
+    "item": "cusa-12112-persona-4-dancing-all-night-video-best-friends-dlc-fxd",
+    "kind": "dlc",
+    "md5": "c233f5e5ab5ae6c1478b973a9226a5da",
+    "min_fw": null,
+    "mtime": "1797540436",
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP2611-CUSA12112_00-ADDCONTDLCF00016",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20180904,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "P4D: P Color Selection Set 2",
+      "TITLE_ID": "CUSA12112",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "faf0c361ee003f1950899cef781320044737a339",
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA12112"
   },
   "https://archive.org/download/cusa-12540-patch-1.40.7z/CUSA12540-patch-1.40.7z": {
     "filename": "CUSA12540-patch-1.40.7z",
@@ -245703,6 +245975,16 @@
     "status": "cataloged",
     "system_firmware": "6.50",
     "title_id": "CUSA17418"
+  },
+  "https://archive.org/download/euro-truck-simulator-ps-4-wineps-4/Euro%20Truck%20Simulator%20PS4%20WINEPS4.zip": {
+    "filename": "Euro Truck Simulator PS4 WINEPS4.zip",
+    "item": "euro-truck-simulator-ps-4-wineps-4",
+    "md5": "9e7dbdb382bc06e87a97d4ab8a8fdaa2",
+    "members": {},
+    "mtime": "1797551237",
+    "result": "archive",
+    "sha1": "7192e46193efc3d83eba967a04b9dff6091aa491",
+    "size": "182080719"
   },
   "https://archive.org/download/exclusive-japanese-ps4-p5r-themes/Persona%205%20The%20Royal%20Amazon%20Bundle%20Theme-20260322T070445Z-1-001.zip": {
     "filename": "Persona 5 The Royal Amazon Bundle Theme-20260322T070445Z-1-001.zip",
@@ -528478,6 +528760,95 @@
     "status": "cataloged",
     "system_firmware": null,
     "title_id": "PSGR00002"
+  },
+  "https://archive.org/download/ps4-fpkg_202612/CUSA28561_HORIZON_FORBIDDEN_WEST_DELUXE_BONUS_PACK_DLC_FIX.pkg": {
+    "filename": "CUSA28561_HORIZON_FORBIDDEN_WEST_DELUXE_BONUS_PACK_DLC_FIX.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "UP9000-CUSA28561_00-PS4INGAMEADDONS0",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/f3b0e242aeeddb42cda56d010660b8317b643e545845b081be21add7fe600833.jpg"
+    },
+    "item": "ps4-fpkg_202612",
+    "kind": "dlc",
+    "md5": "85b8988dd5f795755e2fac7bbe27dc69",
+    "min_fw": null,
+    "mtime": "1797544754",
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "UP9000-CUSA28561_00-PS4INGAMEADDONS0",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20220218,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "In-Game Bonus Content",
+      "TITLE_ID": "CUSA28561",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "d8a5b2ad4f9305d4a00bc9e6440fdbb9dfc85939",
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA28561"
+  },
+  "https://archive.org/download/ps4-fpkg_202612/Mafia.III_CUSA03617_Family.Kick-Back_OPOISSO893.pkg": {
+    "filename": "Mafia.III_CUSA03617_Family.Kick-Back_OPOISSO893.pkg",
+    "header": {
+      "content_flags": 167772160,
+      "content_id": "EP1001-CUSA03617_00-WHISKEYPREORDERS",
+      "content_type": 27,
+      "drm_type": 15,
+      "iro_tag": 0,
+      "package_size": 1048576
+    },
+    "images": {
+      "cover": "images/8be3968765b7c15fec701a449a30e34216894e4755d9b906f66adbea394d2b60.jpg"
+    },
+    "item": "ps4-fpkg_202612",
+    "kind": "dlc",
+    "md5": "c5bcfd585997c65f74e9bf079059af94",
+    "min_fw": null,
+    "mtime": "1797545034",
+    "param_sfo": {
+      "ATTRIBUTE": 0,
+      "CATEGORY": "ac",
+      "CONTENT_ID": "EP1001-CUSA03617_00-WHISKEYPREORDERS",
+      "FORMAT": "obs",
+      "PUBTOOLINFO": "c_date=20160809,c_time=080903,img0_l0_size=1,img0_l1_size=0,img0_sc_ksize=512,img0_pc_ksize=512",
+      "PUBTOOLVER": 54001664,
+      "TITLE": "Family Kick-Back",
+      "TITLE_01": "Family Kick-Back",
+      "TITLE_02": "Détente en Famille",
+      "TITLE_03": "Apoyo Familiar",
+      "TITLE_04": "Familien-Rabatt",
+      "TITLE_05": "Riunione familiare",
+      "TITLE_07": "Family Kick-Back",
+      "TITLE_08": "Семейный откат",
+      "TITLE_09": "패밀리 킥백",
+      "TITLE_10": "家族回扣",
+      "TITLE_11": "家族返利",
+      "TITLE_16": "Pakiet Rodzinny",
+      "TITLE_17": "Reunião de família",
+      "TITLE_18": "Family Kick-Back",
+      "TITLE_20": "Apoyo Familiar",
+      "TITLE_22": "Détente en Famille",
+      "TITLE_ID": "CUSA03617",
+      "VERSION": "01.00"
+    },
+    "result": "ok",
+    "sdk_firmware": null,
+    "sha1": "490665b8317fab2db3a2a833ae25b1644ccbacbd",
+    "size": 1048576,
+    "status": "cataloged",
+    "system_firmware": null,
+    "title_id": "CUSA03617"
   },
   "https://archive.org/download/ps4-games-part1/BLEACH%20Rebirth%20of%20Souls%20Ultimate%20Edition%20%5BCUSA25090%5D%20%5B01.43v%5D.zip": {
     "filename": "BLEACH Rebirth of Souls Ultimate Edition [CUSA25090] [01.43v].zip",
