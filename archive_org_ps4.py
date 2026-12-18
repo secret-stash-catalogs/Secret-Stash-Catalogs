@@ -53,9 +53,8 @@ PREFIX = 16 * 1024
 # and the icon usually lie within the first megabyte; what lies further (a long changeinfo) is skipped.
 STREAM_LIMIT = 4 * 1024 * 1024
 ARCHIVES = (".zip", ".rar")
-# Images are stored as JPEG: about a quarter of the PNG size. Full chroma (4:4:4) keeps coloured text sharp; at
-# quality 90 covers measured 42 dB PSNR on average (no visible difference) at 63 KB instead of 234 KB.
-JPEG_QUALITY = 90
+# Match Secret Stash and the registry, including full chroma for coloured text.
+JPEG_QUALITY = 85
 # Results of reading a file that never lead to a catalog entry.
 UNAVAILABLE = "unavailable"
 # A file whose read keeps failing (Archive.org times out or answers 5xx) is given up after this many scans.
@@ -705,24 +704,32 @@ def store_record(client, job, record, images, output):
 
 def to_jpeg(data):
     image = Image.open(io.BytesIO(data))
+    if image.width * image.height > 4096 * 2304:
+        raise ValueError("Package picture exceeds the Secret Stash pixel limit")
     image.load()
-    if image.mode != "RGB":
-        # Transparent parts become black, like the PS4's own backdrop.
-        image = image.convert("RGBA")
-        image = Image.alpha_composite(Image.new("RGBA", image.size, (0, 0, 0, 255)), image).convert("RGB")
+    if image.mode in ("RGBA", "LA", "PA") or (image.mode == "P" and "transparency" in image.info):
+        rgba = image.convert("RGBA")
+        image = Image.new("RGB", rgba.size, (0, 0, 0))
+        image.paste(rgba, mask=rgba.getchannel("A"))
+    else:
+        image = image.convert("RGB")
     out = io.BytesIO()
     image.save(out, "JPEG", quality=JPEG_QUALITY, subsampling=0, optimize=True)
     return out.getvalue()
 
 
 def save_image(output, data):
-    """Store an image from a PKG as JPEG, named by its hash so identical images share one file. None when the image
-    cannot be decoded (a damaged PNG can still have a valid start and end)."""
+    """Keep the smaller of the original PNG and the JPEG, deduplicated by content."""
     try:
-        data = to_jpeg(data)
-    except (OSError, ValueError, Image.DecompressionBombError):
+        jpeg = to_jpeg(data)
+    except (OSError, ValueError, Image.DecompressionBombError, SyntaxError):
         return None
-    path = Path("images") / (hashlib.sha256(data).hexdigest() + ".jpg")
+    if len(jpeg) < len(data):
+        data = jpeg
+        path = Path("images") / (hashlib.sha256(data).hexdigest() + ".jpg")
+    else:
+        # Original PNGs cached directly under images/ are ignored by Git.
+        path = Path("images/png") / (hashlib.sha256(data).hexdigest() + ".png")
     if not (output / path).exists():
         atomic_write(output / path, data)
     return path.as_posix()
